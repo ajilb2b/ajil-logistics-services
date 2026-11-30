@@ -3,6 +3,7 @@ import { absoluteUrl } from "@/lib/site";
 import { publishedArticles } from "@/lib/content/insights";
 import { publishedIndustries } from "@/lib/content/industries";
 import { publishedCaseStudies } from "@/lib/content/case-studies";
+import { AR_PAGES, AR_PAGES_INDEXABLE, arPathFor } from "@/lib/i18n/ar";
 
 type Entry = {
   path: string;
@@ -55,6 +56,9 @@ function contentEntries(): Entry[] {
       ? [{ path: "/case-studies", updated: newest(caseStudies.map((c) => c.datePublished)), changeFrequency: "monthly" as const, priority: 0.7 }]
       : []),
     ...caseStudies.map((c) => ({ path: `/case-studies/${c.slug}`, updated: c.datePublished, changeFrequency: "yearly" as const, priority: 0.6 })),
+    ...(AR_PAGES_INDEXABLE
+      ? AR_PAGES.map((p) => ({ path: arPathFor(p.enPath), updated: "2026-11-30", changeFrequency: "monthly" as const, priority: 0.6 }))
+      : []),
   ];
 }
 
