@@ -1,4 +1,7 @@
 import { COMPANY, LIVE_MARKETS_LABEL } from '@/lib/company';
+import { publishedArticles } from '@/lib/content/insights';
+import { publishedIndustries } from '@/lib/content/industries';
+import { publishedCaseStudies } from '@/lib/content/case-studies';
 import Image from 'next/image';
 
 export default function Footer() {
@@ -101,6 +104,10 @@ export default function Footer() {
                 { label: 'About', href: '/about' },
                 { label: 'Leadership', href: '/team' },
                 { label: 'FAQ', href: '/faq' },
+                // Content hubs appear only once they have something published.
+                ...(publishedArticles().length ? [{ label: 'Insights', href: '/insights' }] : []),
+                ...(publishedIndustries().length ? [{ label: 'Industries', href: '/industries' }] : []),
+                ...(publishedCaseStudies().length ? [{ label: 'Case Studies', href: '/case-studies' }] : []),
                 { label: 'Why Ajil', href: '/why' },
                 { label: 'Trust & Security', href: '/trust-security' },
               ].map((item) => (
