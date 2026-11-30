@@ -1,35 +1,30 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import Nav from "@/components/Nav";
 import Footer from "@/components/Footer";
 import Link from "next/link";
 import Image from "next/image";
 
-export const metadata: Metadata = {
-  title: "About",
-  description:
-    "Founded in Doha in 2019. 600+ riders, 9 hubs across Qatar & UAE. Ajil Logistics Services started as an in-house logistics operation and became the operating platform for modern commerce.",
-  alternates: { canonical: "https://ajilb2b.com/about" },
-  openGraph: {
-    title: "About Ajil Logistics Services",
-    description:
-      "Founded in Doha in 2019. 600+ riders, 14 hubs, 6 GCC markets. We run logistics before we sell it.",
-    url: "https://ajilb2b.com/about",
-  },
-};
+export const metadata: Metadata = pageMetadata({
+  path: "/about",
+  title: "About Us: Doha Logistics Company Since 2019",
+  description: "Founded in Doha in 2019, Ajil grew from an in-house delivery operation into a logistics platform for modern commerce. Meet the team behind it.",
+  ogTitle: "About Ajil Logistics Services",
+});
 
 const aboutSchema = {
   "@context": "https://schema.org",
   "@type": "AboutPage",
   "name": "About Ajil Logistics Services",
-  "url": "https://ajilb2b.com/about",
+  "url": "https://www.ajilb2b.com/about",
   "description":
     "Ajil Logistics Services was founded in Doha in 2019 as the in-house logistics arm of a holding group. Now serving 6 GCC markets with 600+ riders, 14 hubs and a 24/7 dispatch operation.",
-  "about": { "@id": "https://ajilb2b.com/#organization" },
+  "about": { "@id": "https://www.ajilb2b.com/#organization" },
   "breadcrumb": {
     "@type": "BreadcrumbList",
     "itemListElement": [
-      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://ajilb2b.com" },
-      { "@type": "ListItem", "position": 2, "name": "About", "item": "https://ajilb2b.com/about" },
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.ajilb2b.com" },
+      { "@type": "ListItem", "position": 2, "name": "About", "item": "https://www.ajilb2b.com/about" },
     ],
   },
 };
@@ -46,7 +41,7 @@ const leadershipSchema = {
         "@type": "Person",
         "name": "Umair Naseem Khan",
         "jobTitle": "Chief Executive Officer",
-        "worksFor": { "@id": "https://ajilb2b.com/#organization" },
+        "worksFor": { "@id": "https://www.ajilb2b.com/#organization" },
         "description": "Chief Executive Officer of Ajil Logistics Services, leading the company's operations across Qatar and UAE.",
       },
     },
@@ -57,7 +52,7 @@ const leadershipSchema = {
         "@type": "Person",
         "name": "Kalam Rabbani",
         "jobTitle": "Operations Incharge",
-        "worksFor": { "@id": "https://ajilb2b.com/#organization" },
+        "worksFor": { "@id": "https://www.ajilb2b.com/#organization" },
         "description": "Operations Incharge overseeing fleet, warehouse and dispatch operations for Ajil Logistics Services across Qatar and UAE.",
       },
     },
@@ -68,7 +63,7 @@ const leadershipSchema = {
         "@type": "Person",
         "name": "Abdullah Rao",
         "jobTitle": "Operations Specialist",
-        "worksFor": { "@id": "https://ajilb2b.com/#organization" },
+        "worksFor": { "@id": "https://www.ajilb2b.com/#organization" },
         "description": "Operations Specialist at Ajil Logistics Services.",
       },
     },

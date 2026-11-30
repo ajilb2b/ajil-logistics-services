@@ -1,14 +1,14 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import Nav from "@/components/Nav";
 import Footer from "@/components/Footer";
 import Link from "next/link";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
+  path: "/privacy",
   title: "Privacy Policy",
-  description:
-    "How Ajil Logistics Services collects, uses, stores, and protects personal data across our logistics platforms and delivery operations in Qatar and UAE.",
-  alternates: { canonical: "https://ajilb2b.com/privacy" },
-};
+  description: "How Ajil Logistics Services collects, uses, stores and protects personal data across its logistics platforms and delivery operations.",
+});
 
 const EFFECTIVE = "1 May 2026";
 const COMPANY = "Ajil Logistics Services W.L.L.";

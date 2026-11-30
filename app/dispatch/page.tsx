@@ -1,28 +1,22 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import DispatchClient from "./DispatchClient";
 
-export const metadata: Metadata = {
-  title: "Dispatch",
-  description:
-    "24/7 dispatch management and route optimization built for the GCC. Stacking logic, live re-routing, prayer-time awareness and demand planning. Doha operations centre serving 6 markets.",
-  alternates: { canonical: "https://ajilb2b.com/dispatch" },
-  openGraph: {
-    title: "Dispatch & Route Optimization | Ajil Logistics Services",
-    description:
-      "24/7 dispatch management and route optimization built for the GCC. Stacking logic, live re-routing, prayer-time awareness.",
-    url: "https://ajilb2b.com/dispatch",
-  },
-};
+export const metadata: Metadata = pageMetadata({
+  path: "/dispatch",
+  title: "Managed Dispatch & Route Optimization",
+  description: "24/7 managed dispatch and route optimization from our Doha command centre: stacking logic, live re-routing, prayer-time awareness, demand planning.",
+});
 
 const dispatchServiceSchema = {
   "@context": "https://schema.org",
   "@type": "Service",
-  "@id": "https://ajilb2b.com/dispatch",
+  "@id": "https://www.ajilb2b.com/dispatch",
   "name": "Dispatch & Route Optimization",
   "serviceType": "Dispatch Management",
   "description":
     "24/7 dispatch management with stacking logic, live re-routing, local GCC intelligence and demand planning. Doha-based control room serving 6 markets.",
-  "provider": { "@id": "https://ajilb2b.com/#organization" },
+  "provider": { "@id": "https://www.ajilb2b.com/#organization" },
   "areaServed": [
     { "@type": "Country", "name": "Qatar" },
     { "@type": "Country", "name": "United Arab Emirates" },
@@ -69,8 +63,8 @@ const breadcrumbSchema = {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
   "itemListElement": [
-    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://ajilb2b.com" },
-    { "@type": "ListItem", "position": 2, "name": "Dispatch", "item": "https://ajilb2b.com/dispatch" },
+    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.ajilb2b.com" },
+    { "@type": "ListItem", "position": 2, "name": "Dispatch", "item": "https://www.ajilb2b.com/dispatch" },
   ],
 };
 

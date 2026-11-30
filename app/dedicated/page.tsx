@@ -1,28 +1,22 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import DedicatedClient from "./DedicatedClient";
 
-export const metadata: Metadata = {
-  title: "Dedicated Logistics",
-  description:
-    "Ringfenced fleet, branded riders, dedicated dark stores and a named GM — capacity that operates exclusively for your brand across 6 GCC markets. Same Ajil platform, your colours.",
-  alternates: { canonical: "https://ajilb2b.com/dedicated" },
-  openGraph: {
-    title: "Dedicated Logistics: Branded Fleet & Warehouse | Ajil",
-    description:
-      "Ringfenced fleet, branded riders, dedicated dark stores across the GCC. Capacity that operates exclusively for your brand.",
-    url: "https://ajilb2b.com/dedicated",
-  },
-};
+export const metadata: Metadata = pageMetadata({
+  path: "/dedicated",
+  title: "Dedicated Fleet & Dark Store Logistics",
+  description: "Ringfenced fleet, riders in your brand, dedicated dark stores and a named GM: logistics capacity that runs only for you, on the Ajil platform.",
+});
 
 const dedicatedSchema = {
   "@context": "https://schema.org",
   "@type": "Service",
-  "@id": "https://ajilb2b.com/dedicated",
+  "@id": "https://www.ajilb2b.com/dedicated",
   "name": "Dedicated Logistics",
   "serviceType": "Dedicated Last-Mile Delivery",
   "description":
     "Capacity that operates exclusively for your business — branded riders, ringfenced fleet, dedicated warehouse footprint, dark store hubs and a named General Manager. SLA-bound, custom KPIs.",
-  "provider": { "@id": "https://ajilb2b.com/#organization" },
+  "provider": { "@id": "https://www.ajilb2b.com/#organization" },
   "areaServed": [
     { "@type": "Country", "name": "Qatar" },
     { "@type": "Country", "name": "United Arab Emirates" },
@@ -80,8 +74,8 @@ const breadcrumbSchema = {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
   "itemListElement": [
-    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://ajilb2b.com" },
-    { "@type": "ListItem", "position": 2, "name": "Dedicated Logistics", "item": "https://ajilb2b.com/dedicated" },
+    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.ajilb2b.com" },
+    { "@type": "ListItem", "position": 2, "name": "Dedicated Logistics", "item": "https://www.ajilb2b.com/dedicated" },
   ],
 };
 

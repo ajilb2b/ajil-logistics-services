@@ -1,18 +1,12 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import ProductsClient from "./ProductsClient";
 
-export const metadata: Metadata = {
-  title: "Products",
-  description:
-    "The Ajil platform: Dispatch console, Rider App (iOS & Android), customer tracking, WMS and control tower. TMS software for GCC logistics operations. Multi-tenant, white-label, API-first.",
-  alternates: { canonical: "https://ajilb2b.com/products" },
-  openGraph: {
-    title: "Logistics Products — Dispatch, Rider App, Track & WMS | Ajil",
-    description:
-      "The Ajil platform: Dispatch console, Rider App, customer tracking, WMS and control tower. TMS software for GCC logistics operations.",
-    url: "https://ajilb2b.com/products",
-  },
-};
+export const metadata: Metadata = pageMetadata({
+  path: "/products",
+  title: "Logistics Software: TMS, WMS & Rider App",
+  description: "The Ajil platform: dispatch console, rider app for iOS and Android, customer tracking, WMS and control tower. Multi-tenant, white-label, API-first.",
+});
 
 const productsSchema = {
   "@context": "https://schema.org",
@@ -25,7 +19,7 @@ const productsSchema = {
       "position": 1,
       "item": {
         "@type": "SoftwareApplication",
-        "@id": "https://ajilb2b.com/products/dispatch",
+        "@id": "https://www.ajilb2b.com/products/dispatch",
         "name": "Ajil Dispatch",
         "applicationCategory": "BusinessApplication",
         "operatingSystem": "Web",
@@ -42,7 +36,7 @@ const productsSchema = {
             "unitText": "monthly",
           },
         },
-        "provider": { "@id": "https://ajilb2b.com/#organization" },
+        "provider": { "@id": "https://www.ajilb2b.com/#organization" },
       },
     },
     {
@@ -55,7 +49,7 @@ const productsSchema = {
         "operatingSystem": "iOS, Android",
         "description":
           "The app every rider runs their shift on. Auto-receive orders, photo and signature proof of delivery, earnings dashboard. Offline-first. Multilingual: EN / AR / UR / FR.",
-        "provider": { "@id": "https://ajilb2b.com/#organization" },
+        "provider": { "@id": "https://www.ajilb2b.com/#organization" },
       },
     },
     {
@@ -68,7 +62,7 @@ const productsSchema = {
         "operatingSystem": "Web",
         "description":
           "Real-time delivery tracking for end customers and brand partners. Live map, ETA updates, delivery confirmation and proof-of-delivery documentation.",
-        "provider": { "@id": "https://ajilb2b.com/#organization" },
+        "provider": { "@id": "https://www.ajilb2b.com/#organization" },
       },
     },
   ],
@@ -78,8 +72,8 @@ const breadcrumbSchema = {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
   "itemListElement": [
-    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://ajilb2b.com" },
-    { "@type": "ListItem", "position": 2, "name": "Products", "item": "https://ajilb2b.com/products" },
+    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.ajilb2b.com" },
+    { "@type": "ListItem", "position": 2, "name": "Products", "item": "https://www.ajilb2b.com/products" },
   ],
 };
 

@@ -1,25 +1,19 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import MarketPage from "@/components/MarketPage";
 
-export const metadata: Metadata = {
-  title: "Logistics Services in Bahrain | Ajil Logistics Services",
-  description:
-    "Ajil Logistics Services operates across Manama, Juffair, Adliya and the Capital Governorate. Last-mile delivery, route optimization and dedicated logistics for Bahrain's commerce operators.",
-  alternates: { canonical: "https://ajilb2b.com/bahrain" },
-  openGraph: {
-    title: "Logistics Services in Bahrain | Ajil Logistics Services",
-    description:
-      "Last-mile delivery across Manama, Juffair and the Capital Governorate. On-demand, dedicated and managed logistics for Bahrain's commerce operators.",
-    url: "https://ajilb2b.com/bahrain",
-  },
-};
+export const metadata: Metadata = pageMetadata({
+  path: "/bahrain",
+  title: "Logistics Services in Bahrain",
+  description: "Last-mile delivery, route optimization and dedicated logistics for commerce operators in Manama, Juffair, Adliya and the Capital Governorate.",
+});
 
 const localSchema = {
   "@context": "https://schema.org",
   "@type": "LocalBusiness",
   "name": "Ajil Logistics Services: Bahrain",
-  "@id": "https://ajilb2b.com/#organization",
-  "url": "https://ajilb2b.com/bahrain",
+  "@id": "https://www.ajilb2b.com/#organization",
+  "url": "https://www.ajilb2b.com/bahrain",
   "telephone": "+97441404004",
   "email": "hello@ajilb2b.com",
   "address": {
@@ -36,8 +30,8 @@ const breadcrumbSchema = {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
   "itemListElement": [
-    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://ajilb2b.com" },
-    { "@type": "ListItem", "position": 2, "name": "Bahrain", "item": "https://ajilb2b.com/bahrain" },
+    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.ajilb2b.com" },
+    { "@type": "ListItem", "position": 2, "name": "Bahrain", "item": "https://www.ajilb2b.com/bahrain" },
   ],
 };
 

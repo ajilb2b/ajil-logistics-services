@@ -1,25 +1,19 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import WhyClient from "./WhyClient";
 
-export const metadata: Metadata = {
-  title: "Why Ajil",
-  description:
-    "Operators consolidate three logistics vendors into one Ajil contract, usually within their first year. Built for GCC roads, prayer times and gated compounds, not a European model retrofitted.",
-  alternates: { canonical: "https://ajilb2b.com/why" },
-  openGraph: {
-    title: "Why Operators Choose Ajil | Ajil Logistics Services",
-    description:
-      "Operators consolidate three logistics vendors into one Ajil contract. Built for GCC roads, prayer times and gated compounds.",
-    url: "https://ajilb2b.com/why",
-  },
-};
+export const metadata: Metadata = pageMetadata({
+  path: "/why",
+  title: "Why Operators Choose Ajil for GCC Logistics",
+  description: "Why operators consolidate three logistics vendors into one Ajil contract. Built for GCC roads, prayer times and gated compounds.",
+});
 
 const breadcrumbSchema = {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
   "itemListElement": [
-    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://ajilb2b.com" },
-    { "@type": "ListItem", "position": 2, "name": "Why Ajil", "item": "https://ajilb2b.com/why" },
+    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.ajilb2b.com" },
+    { "@type": "ListItem", "position": 2, "name": "Why Ajil", "item": "https://www.ajilb2b.com/why" },
   ],
 };
 

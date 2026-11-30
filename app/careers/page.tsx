@@ -1,25 +1,19 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import CareersClient from "./CareersClient";
 
-export const metadata: Metadata = {
-  title: "Careers",
-  description:
-    "Join 600+ team members across Qatar & UAE. Operations, technology and commercial roles open now. Operations, tech and sales positions open.",
-  alternates: { canonical: "https://ajilb2b.com/careers" },
-  openGraph: {
-    title: "Careers at Ajil | Ajil Logistics Services",
-    description:
-      "Join 600+ team members across 6 GCC markets. Operations, technology and commercial roles open now.",
-    url: "https://ajilb2b.com/careers",
-  },
-};
+export const metadata: Metadata = pageMetadata({
+  path: "/careers",
+  title: "Careers in Logistics & Technology",
+  description: "Operations, technology and commercial roles at Ajil Logistics Services. Join the team building logistics infrastructure for the GCC.",
+});
 
 const breadcrumbSchema = {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
   "itemListElement": [
-    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://ajilb2b.com" },
-    { "@type": "ListItem", "position": 2, "name": "Careers", "item": "https://ajilb2b.com/careers" },
+    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.ajilb2b.com" },
+    { "@type": "ListItem", "position": 2, "name": "Careers", "item": "https://www.ajilb2b.com/careers" },
   ],
 };
 
