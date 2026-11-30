@@ -1,25 +1,19 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import MarketPage from "@/components/MarketPage";
 
-export const metadata: Metadata = {
-  title: "Qatar",
-  description:
-    "Ajil Logistics Services is headquartered in Doha, Qatar. 9 hubs, 24/7 dispatch command centre. Delivery management software, on-demand network, dedicated fleet and fully managed logistics for Qatar's commerce operators.",
-  alternates: { canonical: "https://ajilb2b.com/qatar" },
-  openGraph: {
-    title: "Logistics Services in Qatar | Ajil Logistics Services",
-    description:
-      "Doha-headquartered, Qatar & UAE deployed. 9 hubs, 24/7 dispatch command centre. Four logistics service models for Qatar's modern commerce operators.",
-    url: "https://ajilb2b.com/qatar",
-  },
-};
+export const metadata: Metadata = pageMetadata({
+  path: "/qatar",
+  title: "Last-Mile Delivery & Logistics in Qatar",
+  description: "Doha-headquartered logistics: 24/7 dispatch command centre, delivery software, on-demand riders, dedicated fleets and managed 3PL across Qatar.",
+});
 
 const localSchema = {
   "@context": "https://schema.org",
   "@type": "LocalBusiness",
   "name": "Ajil Logistics Services: Qatar",
-  "@id": "https://ajilb2b.com/#organization",
-  "url": "https://ajilb2b.com/qatar",
+  "@id": "https://www.ajilb2b.com/#organization",
+  "url": "https://www.ajilb2b.com/qatar",
   "telephone": "+97441404004",
   "email": "hello@ajilb2b.com",
   "address": {
@@ -38,8 +32,8 @@ const breadcrumbSchema = {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
   "itemListElement": [
-    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://ajilb2b.com" },
-    { "@type": "ListItem", "position": 2, "name": "Qatar", "item": "https://ajilb2b.com/qatar" },
+    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.ajilb2b.com" },
+    { "@type": "ListItem", "position": 2, "name": "Qatar", "item": "https://www.ajilb2b.com/qatar" },
   ],
 };
 

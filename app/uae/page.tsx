@@ -1,25 +1,19 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import MarketPage from "@/components/MarketPage";
 
-export const metadata: Metadata = {
-  title: "UAE",
-  description:
-    "Ajil Logistics Services operates across Dubai, Abu Dhabi and Sharjah. Last-mile delivery, route optimization, dedicated fleet and fully managed logistics for UAE commerce operators.",
-  alternates: { canonical: "https://ajilb2b.com/uae" },
-  openGraph: {
-    title: "Logistics Services in UAE | Ajil Logistics Services",
-    description:
-      "Last-mile delivery across Dubai, Abu Dhabi and Sharjah. On-demand, dedicated and managed logistics for UAE's modern commerce operators.",
-    url: "https://ajilb2b.com/uae",
-  },
-};
+export const metadata: Metadata = pageMetadata({
+  path: "/uae",
+  title: "Last-Mile Delivery & Logistics in UAE",
+  description: "Last-mile delivery, route optimization, dedicated fleet and fully managed logistics for commerce operators in Dubai, Abu Dhabi and Sharjah.",
+});
 
 const localSchema = {
   "@context": "https://schema.org",
   "@type": "LocalBusiness",
   "name": "Ajil Logistics Services: UAE",
-  "@id": "https://ajilb2b.com/#organization",
-  "url": "https://ajilb2b.com/uae",
+  "@id": "https://www.ajilb2b.com/#organization",
+  "url": "https://www.ajilb2b.com/uae",
   "telephone": "+97441404004",
   "email": "hello@ajilb2b.com",
   "address": {
@@ -36,8 +30,8 @@ const breadcrumbSchema = {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
   "itemListElement": [
-    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://ajilb2b.com" },
-    { "@type": "ListItem", "position": 2, "name": "UAE", "item": "https://ajilb2b.com/uae" },
+    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.ajilb2b.com" },
+    { "@type": "ListItem", "position": 2, "name": "UAE", "item": "https://www.ajilb2b.com/uae" },
   ],
 };
 

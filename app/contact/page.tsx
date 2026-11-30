@@ -1,27 +1,22 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
+import { LOGO_URL } from "@/lib/site";
 import ContactClient from "./ContactClient";
 
-export const metadata: Metadata = {
-  title: "Contact",
-  description:
-    "Talk to our team in Doha. Sales & partnerships: sonam@ajilb2b.com · +974 71510274. Serving Qatar, UAE, KSA, Kuwait, Bahrain and Oman. Reply within one business day.",
-  alternates: { canonical: "https://ajilb2b.com/contact" },
-  openGraph: {
-    title: "Contact Ajil Logistics Services",
-    description:
-      "Talk to our team in Doha. Sales: sonam@ajilb2b.com · +974 71510274. Serving Qatar, UAE, KSA, Kuwait, Bahrain and Oman.",
-    url: "https://ajilb2b.com/contact",
-  },
-};
+export const metadata: Metadata = pageMetadata({
+  path: "/contact",
+  title: "Contact Ajil: Logistics Sales Team in Doha",
+  description: "Talk to Ajil's team in Doha about delivery, dispatch software or dedicated logistics. Sales: sonam@ajilb2b.com, +974 7151 0274.",
+});
 
 const localBusinessSchema = {
   "@context": "https://schema.org",
   "@type": "LocalBusiness",
-  "@id": "https://ajilb2b.com/#organization",
+  "@id": "https://www.ajilb2b.com/#organization",
   "name": "Ajil Logistics Services",
-  "url": "https://ajilb2b.com",
-  "logo": "https://ajilb2b.com/ajil-logo-transparent.png",
-  "image": "https://ajilb2b.com/ajil-logo-transparent.png",
+  "url": "https://www.ajilb2b.com",
+  "logo": LOGO_URL,
+  "image": LOGO_URL,
   "telephone": "+97441404004",
   "email": "hello@ajilb2b.com",
   "address": {
@@ -59,8 +54,8 @@ const breadcrumbSchema = {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
   "itemListElement": [
-    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://ajilb2b.com" },
-    { "@type": "ListItem", "position": 2, "name": "Contact", "item": "https://ajilb2b.com/contact" },
+    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.ajilb2b.com" },
+    { "@type": "ListItem", "position": 2, "name": "Contact", "item": "https://www.ajilb2b.com/contact" },
   ],
 };
 

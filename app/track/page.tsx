@@ -1,10 +1,12 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import TrackClient from "./TrackClient";
 
-export const metadata: Metadata = {
-  title: "Track Your Delivery | Ajil Logistics Services",
-  description: "Enter your tracking number to get live status updates on your Ajil delivery across Qatar and UAE.",
-};
+export const metadata: Metadata = pageMetadata({
+  path: "/track",
+  title: "Track Your Delivery",
+  description: "Enter your Ajil tracking number to see live delivery status, from pickup to proof of delivery.",
+});
 
 export default async function TrackPage({
   searchParams,

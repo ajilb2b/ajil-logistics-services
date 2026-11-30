@@ -1,25 +1,19 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import Nav from "@/components/Nav";
 import Footer from "@/components/Footer";
 import Link from "next/link";
 
-export const metadata: Metadata = {
-  title: "Ajil Dispatch",
-  description:
-    "Command centre for your entire delivery operation. Auto-routing with stacking logic, live operations map, shift management, client portals and brand integrations. Built for GCC roads.",
-  alternates: { canonical: "https://ajilb2b.com/products/dispatch" },
-  openGraph: {
-    title: "Ajil Dispatch: Delivery Management Software | Ajil Logistics Services",
-    description:
-      "Command centre for your entire delivery operation. Auto-routing, live map, shift management and brand integrations.",
-    url: "https://ajilb2b.com/products/dispatch",
-  },
-};
+export const metadata: Metadata = pageMetadata({
+  path: "/products/dispatch",
+  title: "Ajil Dispatch: Delivery Management Software",
+  description: "Delivery management software built for GCC roads: auto-routing with stacking logic, live ops map, shift management, client portals and open API.",
+});
 
 const dispatchAppSchema = {
   "@context": "https://schema.org",
   "@type": "SoftwareApplication",
-  "@id": "https://ajilb2b.com/products/dispatch",
+  "@id": "https://www.ajilb2b.com/products/dispatch",
   "name": "Ajil Dispatch",
   "applicationCategory": "BusinessApplication",
   "operatingSystem": "Web",
@@ -44,7 +38,7 @@ const dispatchAppSchema = {
     "Multi-tenant & white-label",
     "Local GCC intelligence",
   ],
-  "provider": { "@id": "https://ajilb2b.com/#organization" },
+  "provider": { "@id": "https://www.ajilb2b.com/#organization" },
 };
 
 const faqSchema = {
@@ -98,9 +92,9 @@ const breadcrumbSchema = {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
   "itemListElement": [
-    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://ajilb2b.com" },
-    { "@type": "ListItem", "position": 2, "name": "Products", "item": "https://ajilb2b.com/products" },
-    { "@type": "ListItem", "position": 3, "name": "Ajil Dispatch", "item": "https://ajilb2b.com/products/dispatch" },
+    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.ajilb2b.com" },
+    { "@type": "ListItem", "position": 2, "name": "Products", "item": "https://www.ajilb2b.com/products" },
+    { "@type": "ListItem", "position": 3, "name": "Ajil Dispatch", "item": "https://www.ajilb2b.com/products/dispatch" },
   ],
 };
 

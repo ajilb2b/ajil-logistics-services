@@ -1,161 +1,47 @@
-import { MetadataRoute } from 'next';
+import type { MetadataRoute } from "next";
+import { absoluteUrl } from "@/lib/site";
 
-const BASE_URL = 'https://ajilb2b.com';
+type Entry = {
+  path: string;
+  // Date the page CONTENT last changed. Google ignores lastmod once it sees it change on every
+  // build, so bump this by hand when a page's copy actually changes.
+  updated: string;
+  changeFrequency: NonNullable<MetadataRoute.Sitemap[number]["changeFrequency"]>;
+  priority: number;
+};
+
+const PAGES: Entry[] = [
+  { path: "/", updated: "2026-11-08", changeFrequency: "weekly", priority: 1.0 },
+  { path: "/services", updated: "2026-05-07", changeFrequency: "monthly", priority: 0.9 },
+  { path: "/products", updated: "2026-05-04", changeFrequency: "monthly", priority: 0.9 },
+  { path: "/products/dispatch", updated: "2026-05-04", changeFrequency: "monthly", priority: 0.9 },
+  { path: "/dispatch", updated: "2026-05-04", changeFrequency: "monthly", priority: 0.8 },
+  { path: "/dedicated", updated: "2026-05-04", changeFrequency: "monthly", priority: 0.8 },
+  { path: "/about", updated: "2026-05-04", changeFrequency: "monthly", priority: 0.8 },
+  { path: "/contact", updated: "2026-11-08", changeFrequency: "monthly", priority: 0.8 },
+  { path: "/why", updated: "2026-05-04", changeFrequency: "monthly", priority: 0.7 },
+  { path: "/qatar", updated: "2026-05-04", changeFrequency: "monthly", priority: 0.8 },
+  { path: "/uae", updated: "2026-05-04", changeFrequency: "monthly", priority: 0.8 },
+  { path: "/saudi-arabia", updated: "2026-05-04", changeFrequency: "monthly", priority: 0.6 },
+  { path: "/kuwait", updated: "2026-05-04", changeFrequency: "monthly", priority: 0.6 },
+  { path: "/bahrain", updated: "2026-05-04", changeFrequency: "monthly", priority: 0.6 },
+  { path: "/oman", updated: "2026-05-04", changeFrequency: "monthly", priority: 0.6 },
+  { path: "/team/umair-naseem-khan", updated: "2026-05-04", changeFrequency: "yearly", priority: 0.6 },
+  { path: "/join", updated: "2026-11-08", changeFrequency: "monthly", priority: 0.7 },
+  { path: "/careers", updated: "2026-05-04", changeFrequency: "weekly", priority: 0.6 },
+  { path: "/driver-application", updated: "2026-05-04", changeFrequency: "monthly", priority: 0.6 },
+  { path: "/partner-programme", updated: "2026-05-04", changeFrequency: "monthly", priority: 0.6 },
+  { path: "/trust-security", updated: "2026-05-04", changeFrequency: "yearly", priority: 0.5 },
+  { path: "/track", updated: "2026-07-07", changeFrequency: "yearly", priority: 0.4 },
+  { path: "/privacy", updated: "2026-05-04", changeFrequency: "yearly", priority: 0.3 },
+  { path: "/terms", updated: "2026-05-04", changeFrequency: "yearly", priority: 0.3 },
+];
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const now = new Date();
-
-  return [
-    {
-      url: BASE_URL,
-      lastModified: now,
-      changeFrequency: 'weekly',
-      priority: 1.0,
-    },
-    {
-      url: `${BASE_URL}/about`,
-      lastModified: now,
-      changeFrequency: 'monthly',
-      priority: 0.8,
-    },
-    {
-      url: `${BASE_URL}/dispatch`,
-      lastModified: now,
-      changeFrequency: 'weekly',
-      priority: 0.9,
-    },
-    {
-      url: `${BASE_URL}/products`,
-      lastModified: now,
-      changeFrequency: 'weekly',
-      priority: 0.9,
-    },
-    {
-      url: `${BASE_URL}/products/dispatch`,
-      lastModified: now,
-      changeFrequency: 'weekly',
-      priority: 0.8,
-    },
-    {
-      url: `${BASE_URL}/services`,
-      lastModified: now,
-      changeFrequency: 'monthly',
-      priority: 0.8,
-    },
-    {
-      url: `${BASE_URL}/services/dedicated`,
-      lastModified: now,
-      changeFrequency: 'monthly',
-      priority: 0.8,
-    },
-    {
-      url: `${BASE_URL}/dedicated`,
-      lastModified: now,
-      changeFrequency: 'monthly',
-      priority: 0.8,
-    },
-    {
-      url: `${BASE_URL}/why`,
-      lastModified: now,
-      changeFrequency: 'monthly',
-      priority: 0.7,
-    },
-    {
-      url: `${BASE_URL}/join`,
-      lastModified: now,
-      changeFrequency: 'monthly',
-      priority: 0.7,
-    },
-    {
-      url: `${BASE_URL}/careers`,
-      lastModified: now,
-      changeFrequency: 'weekly',
-      priority: 0.7,
-    },
-    {
-      url: `${BASE_URL}/driver-application`,
-      lastModified: now,
-      changeFrequency: 'monthly',
-      priority: 0.6,
-    },
-    {
-      url: `${BASE_URL}/partner-programme`,
-      lastModified: now,
-      changeFrequency: 'monthly',
-      priority: 0.6,
-    },
-    {
-      url: `${BASE_URL}/team`,
-      lastModified: now,
-      changeFrequency: 'monthly',
-      priority: 0.5,
-    },
-    {
-      url: `${BASE_URL}/track`,
-      lastModified: now,
-      changeFrequency: 'monthly',
-      priority: 0.6,
-    },
-    {
-      url: `${BASE_URL}/contact`,
-      lastModified: now,
-      changeFrequency: 'monthly',
-      priority: 0.8,
-    },
-    {
-      url: `${BASE_URL}/trust-security`,
-      lastModified: now,
-      changeFrequency: 'monthly',
-      priority: 0.5,
-    },
-    {
-      url: `${BASE_URL}/privacy`,
-      lastModified: now,
-      changeFrequency: 'monthly',
-      priority: 0.4,
-    },
-    {
-      url: `${BASE_URL}/terms`,
-      lastModified: now,
-      changeFrequency: 'monthly',
-      priority: 0.4,
-    },
-    // GCC market landing pages
-    {
-      url: `${BASE_URL}/qatar`,
-      lastModified: now,
-      changeFrequency: 'monthly',
-      priority: 0.7,
-    },
-    {
-      url: `${BASE_URL}/uae`,
-      lastModified: now,
-      changeFrequency: 'monthly',
-      priority: 0.7,
-    },
-    {
-      url: `${BASE_URL}/saudi-arabia`,
-      lastModified: now,
-      changeFrequency: 'monthly',
-      priority: 0.7,
-    },
-    {
-      url: `${BASE_URL}/kuwait`,
-      lastModified: now,
-      changeFrequency: 'monthly',
-      priority: 0.7,
-    },
-    {
-      url: `${BASE_URL}/bahrain`,
-      lastModified: now,
-      changeFrequency: 'monthly',
-      priority: 0.7,
-    },
-    {
-      url: `${BASE_URL}/oman`,
-      lastModified: now,
-      changeFrequency: 'monthly',
-      priority: 0.7,
-    },
-  ];
+  return PAGES.map(({ path, updated, changeFrequency, priority }) => ({
+    url: absoluteUrl(path),
+    lastModified: new Date(`${updated}T00:00:00+03:00`),
+    changeFrequency,
+    priority,
+  }));
 }

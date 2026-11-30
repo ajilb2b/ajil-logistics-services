@@ -1,25 +1,19 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import MarketPage from "@/components/MarketPage";
 
-export const metadata: Metadata = {
-  title: "Logistics Services in Kuwait | Ajil Logistics Services",
-  description:
-    "Ajil Logistics Services operates across Kuwait City, Salmiya, Hawally and the greater Kuwait metropolitan area. Last-mile delivery, route optimization and dedicated logistics for Kuwait's commerce operators.",
-  alternates: { canonical: "https://ajilb2b.com/kuwait" },
-  openGraph: {
-    title: "Logistics Services in Kuwait | Ajil Logistics Services",
-    description:
-      "Last-mile delivery across Kuwait City, Salmiya and Hawally. On-demand, dedicated and managed logistics for Kuwait's commerce operators.",
-    url: "https://ajilb2b.com/kuwait",
-  },
-};
+export const metadata: Metadata = pageMetadata({
+  path: "/kuwait",
+  title: "Logistics Services in Kuwait",
+  description: "Last-mile delivery, route optimization and dedicated logistics for commerce operators in Kuwait City, Salmiya, Hawally and the wider metro area.",
+});
 
 const localSchema = {
   "@context": "https://schema.org",
   "@type": "LocalBusiness",
   "name": "Ajil Logistics Services: Kuwait",
-  "@id": "https://ajilb2b.com/#organization",
-  "url": "https://ajilb2b.com/kuwait",
+  "@id": "https://www.ajilb2b.com/#organization",
+  "url": "https://www.ajilb2b.com/kuwait",
   "telephone": "+97441404004",
   "email": "hello@ajilb2b.com",
   "address": {
@@ -36,8 +30,8 @@ const breadcrumbSchema = {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
   "itemListElement": [
-    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://ajilb2b.com" },
-    { "@type": "ListItem", "position": 2, "name": "Kuwait", "item": "https://ajilb2b.com/kuwait" },
+    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.ajilb2b.com" },
+    { "@type": "ListItem", "position": 2, "name": "Kuwait", "item": "https://www.ajilb2b.com/kuwait" },
   ],
 };
 

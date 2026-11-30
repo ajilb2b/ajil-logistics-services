@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import { Fraunces, Geist, Geist_Mono, Instrument_Serif, JetBrains_Mono } from "next/font/google";
 import "./globals.css";
+import { LOGO_URL, SITE_NAME, SITE_URL } from "@/lib/site";
+import { pageMetadata } from "@/lib/seo";
 
 const fraunces = Fraunces({
   variable: "--font-fraunces",
@@ -32,14 +34,27 @@ const jetbrainsMono = JetBrains_Mono({
   weight: ["400", "500", "600"],
 });
 
-export const metadata: Metadata = {
-  title: {
-    default: "Ajil Logistics Services",
-    template: "%s",
-  },
+// Pages override title/description/canonical via pageMetadata(); this is the fallback for
+// routes without their own metadata (e.g. 404) and supplies the title template.
+const fallback = pageMetadata({
+  path: "/",
+  title: SITE_NAME,
+  absoluteTitle: true,
   description:
-    "Ajil Logistics Services is the end-to-end logistics partner for modern commerce in the GCC. Four service models: software, network, dedicated, fully managed. Backed by GCC-built dispatch management. Headquartered in Doha, Qatar.",
-  metadataBase: new URL("https://ajilb2b.com"),
+    "Last-mile delivery, dispatch software, dedicated fleets and fully managed logistics for modern commerce in the GCC. Headquartered in Doha, Qatar.",
+  ogTitle: `${SITE_NAME}: Efficiency in Motion`,
+});
+
+export const metadata: Metadata = {
+  ...fallback,
+  title: {
+    default: SITE_NAME,
+    template: "%s | Ajil Logistics",
+  },
+  // Canonical is per page; inheriting "/" would make every page without one canonicalise to home.
+  alternates: undefined,
+  openGraph: { ...fallback.openGraph, url: undefined },
+  metadataBase: new URL(SITE_URL),
   icons: {
     icon: [
       { url: "/icon.svg", type: "image/svg+xml" },
@@ -47,35 +62,20 @@ export const metadata: Metadata = {
     ],
     apple: { url: "/icon.svg", type: "image/svg+xml" },
   },
-  openGraph: {
-    title: "Ajil Logistics Services: Efficiency in Motion",
-    description: "End-to-end logistics infrastructure for modern commerce. Built in Doha, deployed across the GCC.",
-    url: "https://ajilb2b.com",
-    siteName: "Ajil Logistics Services",
-    locale: "en_US",
-    type: "website",
-    images: [{ url: "/ajil-logo-transparent.png", width: 1200, height: 630, alt: "Ajil Logistics Services" }],
-  },
-  twitter: {
-    card: "summary_large_image",
-    title: "Ajil Logistics Services: Efficiency in Motion",
-    description: "End-to-end logistics infrastructure for modern commerce. Built in Doha, deployed across the GCC.",
-    images: ["/ajil-logo-transparent.png"],
-  },
 };
 
 const orgSchema = {
   "@context": "https://schema.org",
   "@type": "Organization",
-  "@id": "https://ajilb2b.com/#organization",
+  "@id": "https://www.ajilb2b.com/#organization",
   "name": "Ajil Logistics Services",
   "alternateName": "Ajil",
-  "url": "https://ajilb2b.com",
+  "url": "https://www.ajilb2b.com",
   "logo": {
     "@type": "ImageObject",
-    "url": "https://ajilb2b.com/ajil-logo-transparent.png",
-    "width": 140,
-    "height": 46,
+    "url": LOGO_URL,
+    "width": 512,
+    "height": 512,
   },
   "description": "End-to-end logistics infrastructure for modern commerce across 6 GCC markets. Four service models: software, on-demand network, dedicated, and fully managed operations. Headquartered in Doha, Qatar.",
   "address": {

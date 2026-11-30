@@ -59,7 +59,7 @@ const layers = [
     title: "Dedicated Logistics",
     desc: "Capacity that operates exclusively for your business: branded riders, ringfenced fleet, dedicated warehouse footprint, dark store hubs in your target catchments. The same operating platform, but the operation wears your colours.",
     chips: ["Branded Fleet", "Dedicated Warehouse", "Dark Stores", "SLA-Bound", "Custom KPIs"],
-    cta: "Build Dedicated →", href: "/services/dedicated",
+    cta: "Build Dedicated →", href: "/dedicated",
   },
   {
     grad: "linear-gradient(180deg,#5A4BFF,#8775FF)",

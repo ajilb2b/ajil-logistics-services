@@ -1,14 +1,14 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import Nav from "@/components/Nav";
 import Footer from "@/components/Footer";
 import Link from "next/link";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
+  path: "/terms",
   title: "Terms & Conditions",
-  description:
-    "Terms and conditions governing the use of Ajil Logistics Services platforms, delivery services, and logistics software across Qatar and UAE.",
-  alternates: { canonical: "https://ajilb2b.com/terms" },
-};
+  description: "Terms and conditions for using Ajil Logistics Services platforms, delivery services and logistics software.",
+});
 
 const EFFECTIVE = "1 May 2026";
 const COMPANY = "Ajil Logistics Services W.L.L.";

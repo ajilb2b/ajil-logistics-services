@@ -22,6 +22,13 @@ const nextConfig: NextConfig = {
     minimumCacheTTL: 31536000, // 1 year
   },
 
+  async redirects() {
+    return [
+      // Old duplicate of /dedicated; permanent so link equity consolidates on the canonical page.
+      { source: "/services/dedicated", destination: "/dedicated", permanent: true },
+    ];
+  },
+
   async headers() {
     return [
       {

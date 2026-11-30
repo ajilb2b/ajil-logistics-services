@@ -1,30 +1,28 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import Nav from "@/components/Nav";
 import Footer from "@/components/Footer";
 import Link from "next/link";
 import Image from "next/image";
 
-export const metadata: Metadata = {
-  title: "Umair Naseem Khan",
-  description:
-    "Umair Naseem Khan is the Founder and CEO of Ajil Logistics Services. 8+ years building and scaling logistics operations across GCC, from talabat Country Head to founding Ajil.",
-  alternates: { canonical: "https://ajilb2b.com/team/umair-naseem-khan" },
-  openGraph: {
-    title: "Umair Naseem Khan: Founder & CEO | Ajil Logistics Services",
-    description: "Founder and CEO of Ajil Logistics Services. Former Country Head at talabat, COO at Baladi Express.",
-    url: "https://ajilb2b.com/team/umair-naseem-khan",
-    images: [{ url: "/ceo.png", alt: "Umair Naseem Khan" }],
+export const metadata: Metadata = pageMetadata({
+  path: "/team/umair-naseem-khan",
+  title: "Umair Naseem Khan, Founder & CEO",
+  description: "Umair Naseem Khan is Founder and CEO of Ajil Logistics Services, with 8+ years scaling GCC logistics, from talabat Country Head to founding Ajil.",
+  image: {
+    url: "/og-ceo.jpg",
+    alt: "Umair Naseem Khan"
   },
-};
+});
 
 const personSchema = {
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Umair Naseem Khan",
   "jobTitle": "Founder & Chief Executive Officer",
-  "worksFor": { "@id": "https://ajilb2b.com/#organization" },
-  "url": "https://ajilb2b.com/team/umair-naseem-khan",
-  "image": "https://ajilb2b.com/ceo.png",
+  "worksFor": { "@id": "https://www.ajilb2b.com/#organization" },
+  "url": "https://www.ajilb2b.com/team/umair-naseem-khan",
+  "image": "https://www.ajilb2b.com/ceo.png",
   "description": "Founder and CEO of Ajil Logistics Services with 8+ years of experience building and scaling logistics operations across the GCC.",
 };
 
