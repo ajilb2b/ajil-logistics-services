@@ -5,7 +5,7 @@ import JoinClient from "./JoinClient";
 export const metadata: Metadata = pageMetadata({
   path: "/join",
   title: "Delivery Rider & Driver Jobs in the GCC",
-  description: "Ride or drive with Ajil. Weekly pay in QAR, AED or SAR, bikes, cars and vans, performance bonuses, health insurance and visa support.",
+  description: "Ride or drive with Ajil. Weekly pay in QAR or AED, bikes, cars and vans, performance bonuses, health insurance and visa support.",
   ogTitle: "Drive With Ajil: Rider & Driver Jobs",
 });
 

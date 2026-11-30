@@ -58,6 +58,6 @@ export function pageMetadata({
       description: socialDescription,
       images: [ogImage.url],
     },
-    ...(noindex ? { robots: { index: false, follow: false } } : {}),
+    ...(noindex ? { robots: { index: false, follow: true } } : {}),
   };
 }

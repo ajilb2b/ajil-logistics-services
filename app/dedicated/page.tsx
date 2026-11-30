@@ -20,10 +20,6 @@ const dedicatedSchema = {
   "areaServed": [
     { "@type": "Country", "name": "Qatar" },
     { "@type": "Country", "name": "United Arab Emirates" },
-    { "@type": "Country", "name": "Saudi Arabia" },
-    { "@type": "Country", "name": "Kuwait" },
-    { "@type": "Country", "name": "Bahrain" },
-    { "@type": "Country", "name": "Oman" },
   ],
   "hasOfferCatalog": {
     "@type": "OfferCatalog",

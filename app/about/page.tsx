@@ -3,12 +3,13 @@ import { pageMetadata } from "@/lib/seo";
 import Nav from "@/components/Nav";
 import Footer from "@/components/Footer";
 import Link from "next/link";
-import Image from "next/image";
+import LeadershipSection from "@/components/LeadershipSection";
+import { teamSchema } from "@/lib/team";
 
 export const metadata: Metadata = pageMetadata({
   path: "/about",
-  title: "About Us: Doha Logistics Company Since 2019",
-  description: "Founded in Doha in 2019, Ajil grew from an in-house delivery operation into a logistics platform for modern commerce. Meet the team behind it.",
+  title: "About Us: Doha Logistics Company Since 2023",
+  description: "Founded in Doha in 2023, Ajil grew from an in-house delivery operation into a logistics platform for modern commerce. Meet the team behind it.",
   ogTitle: "About Ajil Logistics Services",
 });
 
@@ -18,7 +19,7 @@ const aboutSchema = {
   "name": "About Ajil Logistics Services",
   "url": "https://www.ajilb2b.com/about",
   "description":
-    "Ajil Logistics Services was founded in Doha in 2019 as the in-house logistics arm of a holding group. Now serving 6 GCC markets with 600+ riders, 14 hubs and a 24/7 dispatch operation.",
+    "Ajil Logistics Services was founded in Doha in 2023 as the in-house logistics arm of a holding group. Now serving Qatar and UAE with 600+ riders, 9 hubs and a 24/7 dispatch operation.",
   "about": { "@id": "https://www.ajilb2b.com/#organization" },
   "breadcrumb": {
     "@type": "BreadcrumbList",
@@ -27,47 +28,6 @@ const aboutSchema = {
       { "@type": "ListItem", "position": 2, "name": "About", "item": "https://www.ajilb2b.com/about" },
     ],
   },
-};
-
-const leadershipSchema = {
-  "@context": "https://schema.org",
-  "@type": "ItemList",
-  "name": "Ajil Logistics Services Leadership Team",
-  "itemListElement": [
-    {
-      "@type": "ListItem",
-      "position": 1,
-      "item": {
-        "@type": "Person",
-        "name": "Umair Naseem Khan",
-        "jobTitle": "Chief Executive Officer",
-        "worksFor": { "@id": "https://www.ajilb2b.com/#organization" },
-        "description": "Chief Executive Officer of Ajil Logistics Services, leading the company's operations across Qatar and UAE.",
-      },
-    },
-    {
-      "@type": "ListItem",
-      "position": 2,
-      "item": {
-        "@type": "Person",
-        "name": "Kalam Rabbani",
-        "jobTitle": "Operations Incharge",
-        "worksFor": { "@id": "https://www.ajilb2b.com/#organization" },
-        "description": "Operations Incharge overseeing fleet, warehouse and dispatch operations for Ajil Logistics Services across Qatar and UAE.",
-      },
-    },
-    {
-      "@type": "ListItem",
-      "position": 3,
-      "item": {
-        "@type": "Person",
-        "name": "Abdullah Rao",
-        "jobTitle": "Operations Specialist",
-        "worksFor": { "@id": "https://www.ajilb2b.com/#organization" },
-        "description": "Operations Specialist at Ajil Logistics Services.",
-      },
-    },
-  ],
 };
 
 const pillars = [
@@ -89,16 +49,11 @@ const pillars = [
 ];
 
 const timeline = [
-  { year: "2024", event: "Ajil Logistics Services founded in Doha, Qatar." },
+  { year: "2023", event: "Ajil Logistics Services founded in Doha, Qatar." },
   { year: "2025", event: "Launched Ajil Dispatch, the platform powering our own operations. First external clients onboarded." },
   { year: "2026", event: "Expanding across Qatar & UAE. Building the network, growing the team." },
 ];
 
-const leadership = [
-  { initials: "UN", name: "Umair Naseem Khan", role: "Chief Executive Officer", bg: "" },
-  { initials: "KR", name: "Kalam Rabbani", role: "Operations Incharge", bg: "" },
-  { initials: "AR", name: "Abdullah Rao", role: "Operations Specialist", bg: "" },
-];
 
 export default function AboutPage() {
   return (
@@ -109,7 +64,7 @@ export default function AboutPage() {
       />
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(leadershipSchema) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(teamSchema) }}
       />
       <Nav />
 
@@ -218,58 +173,7 @@ export default function AboutPage() {
         </div>
       </section>
 
-      {/* Leadership */}
-      <section style={{ padding: "120px 0", borderBottom: "1px solid var(--ink-line)" }}>
-        <div className="ajil-container">
-          <div className="section-head-grid" style={{ marginBottom: 64 }}>
-            <div>
-              <div className="ab-section-tag">Leadership</div>
-              <h2 className="ab-h2" style={{ marginTop: 18 }}>
-                The people<br /><span className="ab-accent">accountable</span>.
-              </h2>
-            </div>
-            <p className="lede">
-              A senior team with operating experience across logistics, retail, technology and capital
-              markets in the GCC. Named, accountable, and reachable.
-            </p>
-          </div>
-          {/* CEO — featured card */}
-          <Link href="/team/umair-naseem-khan" className="ab-ceo-card">
-            <div className="ab-ceo-photo-wrap">
-              <Image src="/ceo.png" alt="Umair Naseem Khan" fill style={{ objectFit: "cover", objectPosition: "center top" }} />
-            </div>
-            <div className="ab-ceo-body">
-              <div className="ab-ceo-tag">Founder &amp; Chief Executive Officer</div>
-              <h3 className="ab-ceo-name">Umair Naseem Khan</h3>
-              <p className="ab-ceo-bio">8+ years building and scaling logistics operations across GCC, from talabat country head to founding Ajil.</p>
-              <div className="ab-ceo-track">
-                {["talabat · 5+ yrs", "Baladi Express · COO", "Fetchr · Ops Leader", "PepsiCo · Supply Chain"].map((t) => (
-                  <span key={t} className="ab-ceo-chip">{t}</span>
-                ))}
-              </div>
-              <div className="ab-ceo-link">
-                View full profile
-                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
-              </div>
-            </div>
-          </Link>
-
-          {/* Rest of leadership */}
-          <div className="leadership-grid" style={{ marginTop: 16 }}>
-            {leadership.filter((l) => l.name !== "Umair Naseem Khan").map((l) => (
-              <div key={l.name} style={{ display: "flex", alignItems: "center", gap: 16, padding: 24, border: "1px solid var(--ink-line)", borderRadius: 8 }}>
-                <div style={{ width: 44, height: 44, borderRadius: 8, background: "var(--ink)", display: "flex", alignItems: "center", justifyContent: "center", color: "#fff", fontWeight: 700, fontSize: 13, flexShrink: 0, fontFamily: "var(--font-jetbrains),monospace", letterSpacing: "0.05em" }}>
-                  {l.initials}
-                </div>
-                <div>
-                  <div style={{ fontSize: 15, fontWeight: 600, color: "var(--ink)", marginBottom: 4 }}>{l.name}</div>
-                  <div style={{ fontFamily: "var(--font-instrument), serif", fontStyle: "italic", fontWeight: 400, fontSize: 14, color: "var(--muted)", letterSpacing: ".01em" }}>{l.role}</div>
-                </div>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
+      <LeadershipSection />
 
       {/* CTA */}
       <section style={{ padding: "140px 0", textAlign: "center", borderBottom: "1px solid var(--ink-line)" }}>
@@ -295,18 +199,6 @@ export default function AboutPage() {
         .page-header-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: end; }
         .section-head-grid { display: grid; grid-template-columns: .45fr .55fr; gap: 80px; align-items: end; }
         .pillars-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 24px; }
-        .ab-ceo-card { display: flex; gap: 0; border: 1px solid var(--ink-line); border-radius: 10px; overflow: hidden; background: #fff; transition: border-color .2s ease; text-decoration: none; color: inherit; }
-        .ab-ceo-card:hover { border-color: rgba(27,26,104,.3); }
-        .ab-ceo-photo-wrap { position: relative; width: 220px; flex-shrink: 0; min-height: 280px; background: var(--paper-2); }
-        .ab-ceo-body { padding: 36px 40px; display: flex; flex-direction: column; justify-content: center; gap: 0; }
-        .ab-ceo-tag { font-family: var(--font-instrument), serif; font-style: italic; font-weight: 400; font-size: 14px; color: rgba(27,26,104,.42); letter-spacing: .01em; margin-bottom: 10px; }
-        .ab-ceo-name { font-size: clamp(22px, 2.5vw, 32px); font-weight: 700; letter-spacing: -.03em; color: var(--ink); margin-bottom: 12px; line-height: 1.1; }
-        .ab-ceo-bio { font-size: 15px; color: var(--muted); line-height: 1.65; max-width: 48ch; margin-bottom: 20px; }
-        .ab-ceo-track { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 28px; }
-        .ab-ceo-chip { font-family: var(--font-jetbrains),monospace; font-size: 10px; padding: 3px 10px; border-radius: 4px; border: 1px solid var(--ink-line); color: var(--muted); text-transform: uppercase; letter-spacing: .06em; }
-        .ab-ceo-link { display: inline-flex; align-items: center; gap: 6px; font-size: 16px; font-weight: 400; font-family: var(--font-instrument), serif; font-style: italic; color: #2D2BE0; }
-        @media (max-width: 640px) { .ab-ceo-card { flex-direction: column; } .ab-ceo-photo-wrap { width: 100%; min-height: 240px; } .ab-ceo-body { padding: 28px 24px; } }
-        .leadership-grid { display: grid; grid-template-columns: repeat(2,1fr); gap: 16px; }
         .bc-link:hover { color: var(--text) !important; }
         .ab-eyebrow { font-family: var(--font-instrument), serif; font-style: italic; font-weight: 400; font-size: 14px; color: rgba(27,26,104,.42); letter-spacing: .01em; margin-bottom: 20px; }
         .ab-h1 { font-size: clamp(40px,6.5vw,88px); font-weight: 700; line-height: .95; letter-spacing: -.04em; color: var(--ink); margin: 0 0 28px; }
@@ -324,7 +216,6 @@ export default function AboutPage() {
           .page-header-grid { grid-template-columns: 1fr !important; gap: 32px !important; }
           .section-head-grid { grid-template-columns: 1fr !important; gap: 24px !important; }
           .pillars-grid { grid-template-columns: 1fr !important; }
-          .leadership-grid { grid-template-columns: 1fr !important; }
         }
         @media (max-width: 760px) {
           .ajil-container { padding: 0 22px !important; }

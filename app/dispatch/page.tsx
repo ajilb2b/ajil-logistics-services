@@ -15,15 +15,11 @@ const dispatchServiceSchema = {
   "name": "Dispatch & Route Optimization",
   "serviceType": "Dispatch Management",
   "description":
-    "24/7 dispatch management with stacking logic, live re-routing, local GCC intelligence and demand planning. Doha-based control room serving 6 markets.",
+    "24/7 dispatch management with stacking logic, live re-routing, local GCC intelligence and demand planning. Doha-based control room serving Qatar and UAE.",
   "provider": { "@id": "https://www.ajilb2b.com/#organization" },
   "areaServed": [
     { "@type": "Country", "name": "Qatar" },
     { "@type": "Country", "name": "United Arab Emirates" },
-    { "@type": "Country", "name": "Saudi Arabia" },
-    { "@type": "Country", "name": "Kuwait" },
-    { "@type": "Country", "name": "Bahrain" },
-    { "@type": "Country", "name": "Oman" },
   ],
 };
 
@@ -49,7 +45,7 @@ const dispatchFaqSchema = {
     {
       "@type": "Question",
       "name": "Does Ajil's dispatch cover Ramadan and public holiday scheduling?",
-      "acceptedAnswer": { "@type": "Answer", "text": "Yes. Local intelligence is built into the routing engine for all 6 GCC markets: prayer time windows, Ramadan schedule shifts, school zones, public holiday road patterns and gated compound access rules for Qatar, UAE, Saudi Arabia, Kuwait, Bahrain and Oman." },
+      "acceptedAnswer": { "@type": "Answer", "text": "Yes. Local intelligence is built into the routing engine for Qatar and UAE: prayer time windows, Ramadan schedule shifts, school zones, public holiday road patterns and gated compound access rules." },
     },
     {
       "@type": "Question",

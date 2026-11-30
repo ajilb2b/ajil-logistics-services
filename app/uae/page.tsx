@@ -1,6 +1,9 @@
 import type { Metadata } from "next";
 import { pageMetadata } from "@/lib/seo";
 import MarketPage from "@/components/MarketPage";
+import JsonLd from "@/components/JsonLd";
+import { breadcrumbSchema, orgRef } from "@/lib/schema";
+import { absoluteUrl } from "@/lib/site";
 
 export const metadata: Metadata = pageMetadata({
   path: "/uae",
@@ -8,45 +11,35 @@ export const metadata: Metadata = pageMetadata({
   description: "Last-mile delivery, route optimization, dedicated fleet and fully managed logistics for commerce operators in Dubai, Abu Dhabi and Sharjah.",
 });
 
-const localSchema = {
-  "@context": "https://schema.org",
-  "@type": "LocalBusiness",
-  "name": "Ajil Logistics Services: UAE",
-  "@id": "https://www.ajilb2b.com/#organization",
-  "url": "https://www.ajilb2b.com/uae",
-  "telephone": "+97441404004",
-  "email": "hello@ajilb2b.com",
-  "address": {
-    "@type": "PostalAddress",
-    "addressLocality": "Dubai",
-    "addressCountry": "AE",
+const schemas = [
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    name: "Logistics services in the UAE",
+    serviceType: "Last-mile delivery and logistics",
+    url: absoluteUrl("/uae"),
+    provider: orgRef,
+    areaServed: [
+      { "@type": "City", name: "Dubai" },
+      { "@type": "City", name: "Abu Dhabi" },
+      { "@type": "City", name: "Sharjah" },
+    ],
+    description: "Ajil Logistics Services operates across Dubai, Abu Dhabi and Sharjah with last-mile delivery, route optimization, dedicated fleet and fully managed logistics.",
   },
-  "geo": { "@type": "GeoCoordinates", "latitude": 25.2048, "longitude": 55.2708 },
-  "areaServed": { "@type": "Country", "name": "United Arab Emirates" },
-  "description": "Ajil Logistics Services operates across Dubai, Abu Dhabi and Sharjah with last-mile delivery, route optimization, dedicated fleet and fully managed logistics.",
-};
-
-const breadcrumbSchema = {
-  "@context": "https://schema.org",
-  "@type": "BreadcrumbList",
-  "itemListElement": [
-    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.ajilb2b.com" },
-    { "@type": "ListItem", "position": 2, "name": "UAE", "item": "https://www.ajilb2b.com/uae" },
-  ],
-};
+  breadcrumbSchema([{ name: "UAE", path: "/uae" }]),
+];
 
 export default function Page() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(localSchema) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
+      <JsonLd data={schemas} />
       <MarketPage
         country="UAE"
         heroMain="UAE Logistics."
         heroItalic="Dubai, Abu Dhabi, Sharjah."
         lede="Ajil Logistics Services operates across the UAE's major commerce corridors: Dubai, Abu Dhabi and Sharjah. Same-day delivery, route optimization, dedicated dark stores and fully managed logistics for UAE's e-commerce and quick-commerce operators."
         stats={[
-          { num: "2022", lbl: "Active in UAE" },
+          { num: "5", lbl: "Hubs in the UAE" },
           { num: "3", lbl: "Emirates covered" },
           { num: "24/7", lbl: "Dispatch operations" },
           { num: "Same-day", lbl: "Delivery capability" },
