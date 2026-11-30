@@ -2,6 +2,7 @@
 import { useEffect } from "react";
 import Nav from "@/components/Nav";
 import Footer from "@/components/Footer";
+import { DEDICATED_FAQ } from "@/lib/faqs";
 
 export default function DedicatedPage() {
   useEffect(() => {
@@ -110,28 +111,7 @@ export default function DedicatedPage() {
           <span className="hp-section-tag">FAQ</span>
           <h2 className="faq-h2">Common questions about <em>dedicated logistics</em><span style={{color:'#2D2BE0'}}>.</span></h2>
           <div className="faq-list">
-            {[
-              {
-                q: "What is Ajil Dedicated Logistics?",
-                a: "Ajil Dedicated Logistics is a ringfenced delivery operation that runs exclusively for your business. Ajil designs the network, sources the warehouse and dark store footprint, hires and manages the riders, and operates a branded delivery arm under your name, with a named General Manager accountable to your SLAs.",
-              },
-              {
-                q: "What is a dark store in logistics?",
-                a: "A dark store is a fulfilment hub closed to the public and optimised for rapid picking and dispatch. Ajil operates dark stores as micro-fulfilment nodes in high-density catchments, enabling 15-minute delivery SLAs for grocery, pharmacy and quick-commerce operators across Qatar and UAE.",
-              },
-              {
-                q: "How long does it take to set up a dedicated logistics operation?",
-                a: "A standard dedicated deployment covers network design, hub and dark store procurement, rider hiring and go-live. It takes 8 to 12 weeks depending on geographic footprint and vehicle mix required.",
-              },
-              {
-                q: "Who is accountable for the dedicated operation?",
-                a: "A named Ajil General Manager owns the entire dedicated operation, supported by a dedicated operations and technology team. You have a single escalation path, a single contract and monthly SLA review sessions with Ajil senior leadership.",
-              },
-              {
-                q: "Can Ajil white-label the operation under our brand?",
-                a: "Yes. The entire operation is white-labelled to your identity: riders wear your uniform, vehicles carry your livery, customer notifications are sent in your tone of voice, and all customer-facing touchpoints (tracking pages, SMS, email) are branded to your company.",
-              },
-            ].map((item) => (
+            {DEDICATED_FAQ.map((item) => (
               <div key={item.q} className="faq-item">
                 <h3 className="faq-q">{item.q}</h3>
                 <p className="faq-a">{item.a}</p>

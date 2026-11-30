@@ -100,6 +100,7 @@ export default function Footer() {
               {[
                 { label: 'About', href: '/about' },
                 { label: 'Leadership', href: '/team' },
+                { label: 'FAQ', href: '/faq' },
                 { label: 'Why Ajil', href: '/why' },
                 { label: 'Trust & Security', href: '/trust-security' },
               ].map((item) => (

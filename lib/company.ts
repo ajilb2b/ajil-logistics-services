@@ -33,6 +33,8 @@ export type MarketCode = "QA" | "AE" | "SA" | "KW" | "BH" | "OM";
 export type Market = {
   code: MarketCode;
   name: string;
+  /** Name as it reads mid-sentence, e.g. "the UAE". */
+  inSentence: string;
   slug: string;
   /** Live = Ajil runs operations there today. Others are shown as "expanding" and kept out of the index. */
   live: boolean;
@@ -41,17 +43,16 @@ export type Market = {
 };
 
 export const MARKETS: Market[] = [
-  { code: "QA", name: "Qatar", slug: "qatar", live: true, hubs: 4, cities: ["Doha", "Lusail", "Al Wakra"] },
-  { code: "AE", name: "United Arab Emirates", slug: "uae", live: true, hubs: 5, cities: ["Dubai", "Abu Dhabi", "Sharjah"] },
-  { code: "SA", name: "Saudi Arabia", slug: "saudi-arabia", live: false, cities: ["Riyadh", "Jeddah", "Dammam"] },
-  { code: "KW", name: "Kuwait", slug: "kuwait", live: false, cities: ["Kuwait City"] },
-  { code: "BH", name: "Bahrain", slug: "bahrain", live: false, cities: ["Manama"] },
-  { code: "OM", name: "Oman", slug: "oman", live: false, cities: ["Muscat"] },
+  { code: "QA", name: "Qatar", inSentence: "Qatar", slug: "qatar", live: true, hubs: 4, cities: ["Doha", "Lusail", "Al Wakra"] },
+  { code: "AE", name: "United Arab Emirates", inSentence: "the UAE", slug: "uae", live: true, hubs: 5, cities: ["Dubai", "Abu Dhabi", "Sharjah"] },
+  { code: "SA", name: "Saudi Arabia", inSentence: "Saudi Arabia", slug: "saudi-arabia", live: false, cities: ["Riyadh", "Jeddah", "Dammam"] },
+  { code: "KW", name: "Kuwait", inSentence: "Kuwait", slug: "kuwait", live: false, cities: ["Kuwait City"] },
+  { code: "BH", name: "Bahrain", inSentence: "Bahrain", slug: "bahrain", live: false, cities: ["Manama"] },
+  { code: "OM", name: "Oman", inSentence: "Oman", slug: "oman", live: false, cities: ["Muscat"] },
 ];
 
 export const LIVE_MARKETS = MARKETS.filter((m) => m.live);
 export const TOTAL_HUBS = LIVE_MARKETS.reduce((n, m) => n + (m.hubs ?? 0), 0);
-export const isLiveMarket = (slug: string) => LIVE_MARKETS.some((m) => m.slug === slug);
 
 /** "Qatar and UAE" style label used in copy. */
 export const LIVE_MARKETS_LABEL = "Qatar and UAE";
