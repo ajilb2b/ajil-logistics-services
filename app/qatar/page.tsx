@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import { pageMetadata } from "@/lib/seo";
 import MarketPage from "@/components/MarketPage";
+import JsonLd from "@/components/JsonLd";
+import { breadcrumbSchema, localBusinessSchema } from "@/lib/schema";
 
 export const metadata: Metadata = pageMetadata({
   path: "/qatar",
@@ -8,47 +10,27 @@ export const metadata: Metadata = pageMetadata({
   description: "Doha-headquartered logistics: 24/7 dispatch command centre, delivery software, on-demand riders, dedicated fleets and managed 3PL across Qatar.",
 });
 
-const localSchema = {
-  "@context": "https://schema.org",
-  "@type": "LocalBusiness",
-  "name": "Ajil Logistics Services: Qatar",
-  "@id": "https://www.ajilb2b.com/#organization",
-  "url": "https://www.ajilb2b.com/qatar",
-  "telephone": "+97441404004",
-  "email": "hello@ajilb2b.com",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "Almuntazah Trading Center",
-    "addressLocality": "Doha",
-    "addressRegion": "Doha",
-    "addressCountry": "QA",
-  },
-  "geo": { "@type": "GeoCoordinates", "latitude": 25.2854, "longitude": 51.531 },
-  "areaServed": { "@type": "Country", "name": "Qatar" },
-  "description": "Ajil Logistics Services is headquartered in Doha, Qatar, the 24/7 operations hub for all GCC markets. Delivery management software, on-demand network, dedicated fleet and managed logistics.",
-};
-
-const breadcrumbSchema = {
-  "@context": "https://schema.org",
-  "@type": "BreadcrumbList",
-  "itemListElement": [
-    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.ajilb2b.com" },
-    { "@type": "ListItem", "position": 2, "name": "Qatar", "item": "https://www.ajilb2b.com/qatar" },
-  ],
-};
+const schemas = [
+  localBusinessSchema({
+    id: "doha-office",
+    name: "Ajil Logistics Services, Doha head office",
+    path: "/qatar",
+    description: "Ajil Logistics Services is headquartered in Doha, Qatar, the 24/7 operations hub for its Qatar and UAE markets. Delivery management software, on-demand network, dedicated fleet and managed logistics.",
+  }),
+  breadcrumbSchema([{ name: "Qatar", path: "/qatar" }]),
+];
 
 export default function Page() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(localSchema) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
+      <JsonLd data={schemas} />
       <MarketPage
         country="Qatar"
         heroMain="Qatar Logistics."
         heroItalic="Built here. Run here."
-        lede="Ajil Logistics Services is headquartered in Doha, the command centre for all GCC markets. From Almuntazah Trading Center, our 24/7 dispatch operation plans and monitors every route across Qatar's major catchments, gated compounds and delivery corridors."
+        lede="Ajil Logistics Services is headquartered in Doha, the command centre for our Qatar and UAE operations. From Almuntazah Trading Center, our 24/7 dispatch operation plans and monitors every route across Qatar's major catchments, gated compounds and delivery corridors."
         stats={[
-          { num: "2019", lbl: "Founded in Doha" },
+          { num: "2023", lbl: "Founded in Doha" },
           { num: "9", lbl: "Logistics hubs" },
           { num: "24/7", lbl: "Dispatch command centre" },
           { num: "15 min", lbl: "SLA in prime Doha zones" },

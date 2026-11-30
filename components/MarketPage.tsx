@@ -18,6 +18,8 @@ export interface MarketPageProps {
   ctaLine: string;
   ctaBody: string;
   ctaButton: string;
+  /** Expanding markets are not live yet; the eyebrow says so plainly. */
+  status?: "live" | "expanding";
 }
 
 export default function MarketPage(p: MarketPageProps) {
@@ -37,7 +39,7 @@ export default function MarketPage(p: MarketPageProps) {
       {/* Hero */}
       <header style={{ padding: "80px 0", borderBottom: "1px solid var(--ink-line)" }}>
         <div className="mkt-container">
-          <span className="mkt-eyebrow">Markets · {p.country}</span>
+          <span className="mkt-eyebrow">Markets · {p.country}{p.status === "expanding" ? " · Expanding" : ""}</span>
           <h1 className="mkt-h1">
             {p.heroMain}<br />
             <span className="mkt-accent">{p.heroItalic}</span>

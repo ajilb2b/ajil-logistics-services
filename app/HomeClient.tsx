@@ -502,7 +502,7 @@ export default function HomePage() {
             {[
               { val: "27%",    label: "Average cost reduction" },
               { val: "31%",    label: "Fewer failed deliveries" },
-              { val: "4",       label: "Markets active" },
+              { val: "2",       label: "Markets active" },
               { val: "23%",    label: "More drops per shift" },
             ].map((m) => (
               <div className="hp-proof-metric" key={m.label}>

@@ -1,7 +1,9 @@
 import type { Metadata } from "next";
 import { Fraunces, Geist, Geist_Mono, Instrument_Serif, JetBrains_Mono } from "next/font/google";
 import "./globals.css";
-import { LOGO_URL, SITE_NAME, SITE_URL } from "@/lib/site";
+import { SITE_NAME, SITE_URL } from "@/lib/site";
+import { organizationSchema } from "@/lib/schema";
+import JsonLd from "@/components/JsonLd";
 import { pageMetadata } from "@/lib/seo";
 
 const fraunces = Fraunces({
@@ -64,63 +66,6 @@ export const metadata: Metadata = {
   },
 };
 
-const orgSchema = {
-  "@context": "https://schema.org",
-  "@type": "Organization",
-  "@id": "https://www.ajilb2b.com/#organization",
-  "name": "Ajil Logistics Services",
-  "alternateName": "Ajil",
-  "url": "https://www.ajilb2b.com",
-  "logo": {
-    "@type": "ImageObject",
-    "url": LOGO_URL,
-    "width": 512,
-    "height": 512,
-  },
-  "description": "End-to-end logistics infrastructure for modern commerce across 6 GCC markets. Four service models: software, on-demand network, dedicated, and fully managed operations. Headquartered in Doha, Qatar.",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "Almuntazah Trading Center",
-    "addressLocality": "Doha",
-    "addressCountry": "QA",
-  },
-  "telephone": "+97441404004",
-  "email": "hello@ajilb2b.com",
-  "foundingDate": "2019",
-  "numberOfEmployees": { "@type": "QuantitativeValue", "value": 600 },
-  "areaServed": [
-    { "@type": "Country", "name": "Qatar" },
-    { "@type": "Country", "name": "United Arab Emirates" },
-    { "@type": "Country", "name": "Saudi Arabia" },
-    { "@type": "Country", "name": "Kuwait" },
-    { "@type": "Country", "name": "Bahrain" },
-    { "@type": "Country", "name": "Oman" },
-  ],
-  "sameAs": [
-    "https://www.linkedin.com/company/ajilb2b",
-    "https://twitter.com/ajilb2b",
-    "https://www.instagram.com/ajilb2b",
-  ],
-  "slogan": "Efficiency in Motion",
-  "knowsAbout": [
-    "Last-mile logistics",
-    "Route optimization",
-    "Delivery management software",
-    "Dark store operations",
-    "3PL outsourcing",
-    "Dispatch management",
-    "Fleet management",
-    "GCC logistics",
-  ],
-  "contactPoint": {
-    "@type": "ContactPoint",
-    "contactType": "customer service",
-    "telephone": "+97441404004",
-    "email": "hello@ajilb2b.com",
-    "areaServed": ["QA", "AE", "SA", "KW", "BH", "OM"],
-    "availableLanguage": ["English", "Arabic"],
-  },
-};
 
 export default function RootLayout({
   children,
@@ -133,10 +78,7 @@ export default function RootLayout({
       className={`${fraunces.variable} ${geist.variable} ${geistMono.variable} ${instrumentSerif.variable} ${jetbrainsMono.variable}`}
     >
       <body>
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(orgSchema) }}
-        />
+        <JsonLd data={organizationSchema} />
         {children}
       </body>
     </html>
