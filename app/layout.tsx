@@ -4,9 +4,12 @@ import "./globals.css";
 import { SITE_NAME, SITE_URL } from "@/lib/site";
 import { organizationSchema } from "@/lib/schema";
 import JsonLd from "@/components/JsonLd";
+import { Analytics } from "@vercel/analytics/next";
+import { SpeedInsights } from "@vercel/speed-insights/next";
 import { pageMetadata } from "@/lib/seo";
 
 const fraunces = Fraunces({
+  preload: false,
   variable: "--font-fraunces",
   subsets: ["latin"],
   axes: ["opsz", "SOFT"],
@@ -18,6 +21,7 @@ const geist = Geist({
 });
 
 const geistMono = Geist_Mono({
+  preload: false,
   variable: "--font-geist-mono",
   subsets: ["latin"],
   weight: ["400", "500"],
@@ -80,6 +84,9 @@ export default function RootLayout({
       <body>
         <JsonLd data={organizationSchema} />
         {children}
+        {/* Real-user traffic and Core Web Vitals; cookie-less, loads after the page is interactive. */}
+        <Analytics />
+        <SpeedInsights />
       </body>
     </html>
   );
