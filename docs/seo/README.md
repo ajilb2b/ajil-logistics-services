@@ -1,0 +1,56 @@
+# SEO runbook
+
+How the SEO setup works and the routine jobs to keep it healthy. Audit and phased plan: `seo-audit-ajilb2b-com-2026-11-30.docx`.
+
+## Where things live
+
+| What | File |
+|---|---|
+| Site origin (www) | `lib/site.ts` |
+| Company facts (founding year, markets, hubs, contacts, socials) | `lib/company.ts` |
+| Page metadata helper (title, canonical, OG, hreflang) | `lib/seo.ts` |
+| Organization / breadcrumb / LocalBusiness schema | `lib/schema.ts` |
+| FAQs (visible + FAQPage schema) | `lib/faqs.ts` |
+| Leadership roster | `lib/team.ts` |
+| Insights articles | `lib/content/articles/*.ts`, registered in `lib/content/insights.ts` |
+| Industry pages | `lib/content/industries.ts` |
+| Case studies | `lib/content/case-studies.ts` |
+| Arabic pages | `lib/i18n/ar.ts` |
+| Sitemap / robots / llms.txt | `app/sitemap.ts`, `app/robots.ts`, `app/llms.txt/route.ts` |
+
+Change a fact in `lib/company.ts` and it updates the pages, schema and `llms.txt` together. Don't hard-code market counts, hub counts or years in page copy.
+
+## Publishing content
+
+1. Review the draft on the Vercel preview deploy. Drafts render there with a "Draft" badge and `noindex`. Production builds never include them.
+2. In the item, set `status: "published"`. For articles, also set `datePublished` (and `dateModified` on later edits).
+3. Merge. The item joins the sitemap, its hub page (`/insights`, `/industries`, `/case-studies`) goes live, and the footer link appears automatically.
+
+Case studies need a real client name, real numbers and the client's written approval. Never publish placeholder results.
+
+## Making the Arabic pages live
+
+1. Have a native Arabic speaker review every page in `lib/i18n/ar.ts` on a preview deploy.
+2. Set `AR_PAGES_INDEXABLE = true`.
+3. This adds hreflang `en`/`ar`/`x-default` on both language versions, adds the `/ar` URLs to the sitemap and shows an "العربية" footer link.
+
+## Updating sitemap dates
+
+`app/sitemap.ts` lists each static page with the date its content last changed. When you change a page's copy, bump its `updated` date. Don't use the build time: Google ignores lastmod values that change on every build.
+
+## Checks
+
+- `npm run seo:check -- http://localhost:3000` against a running build (`npm run build && npx next start`). It crawls the sitemap and fails on non-200 responses, wrong canonicals, bad title or description lengths, missing OG images, duplicate titles, H1 count other than one, noindex pages in the sitemap, and invalid JSON-LD.
+- The same check runs in GitHub Actions on every PR (`.github/workflows/seo-check.yml`).
+
+## Off-site jobs (not in code)
+
+- [ ] Vercel → Domains: make the `ajilb2b.com` → `www` redirect permanent (308).
+- [ ] Google Search Console and Bing Webmaster Tools: verify `https://www.ajilb2b.com`, submit `/sitemap.xml`.
+- [ ] Google Business Profile for the Doha office, using the same name, address and phone as `lib/company.ts`.
+- [ ] Confirm the LinkedIn, X and Instagram URLs in `lib/company.ts` are the real profiles. Add Crunchbase and app store links to `COMPANY.social` once they exist.
+- [ ] Directory listings: Qatar Chamber, Qatar Yellow Pages, Clutch.
+- [ ] Replace the anonymous homepage testimonials with named, approved quotes.
+- [ ] Give the homepage stats (27%, 31%, 23%) a source line: number of clients and time period.
+- [ ] Monthly: check Search Console queries, Vercel Analytics referrers (chatgpt.com, perplexity.ai), Speed Insights Core Web Vitals; spot-check how ChatGPT, Perplexity and Google AI Overviews answer a fixed list of prompts about logistics in Qatar and UAE.
+- [ ] Quarterly: re-run the SEO/GEO/AEO audit.
