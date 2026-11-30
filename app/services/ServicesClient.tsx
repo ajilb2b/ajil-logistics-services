@@ -2,6 +2,7 @@
 import { useEffect } from "react";
 import Nav from "@/components/Nav";
 import Footer from "@/components/Footer";
+import { SERVICES_FAQ } from "@/lib/faqs";
 
 const layers = [
   {
@@ -97,28 +98,7 @@ export default function ServicesPage() {
           <span className="hp-section-tag">FAQ</span>
           <h2 className="faq-h2">Common questions about <em>our service models</em><span style={{color:'#2D2BE0'}}>.</span></h2>
           <div className="faq-list">
-            {[
-              {
-                q: "What is the difference between On-Demand and Dedicated Logistics?",
-                a: "On-Demand Logistics uses Ajil's shared rider, vehicle and warehouse network on a pay-per-delivery basis, ideal for variable volumes and seasonal peaks. Dedicated Logistics is a ringfenced operation running exclusively for your business, with branded riders, a reserved fleet and a dedicated warehouse footprint.",
-              },
-              {
-                q: "Does Ajil operate its own riders and vehicles?",
-                a: "Yes. All Ajil riders are directly employed, not gig workers or sub-contractors. Every vehicle is managed by a dedicated fleet operations team. This is how Ajil Logistics Services can offer guaranteed SLAs across Qatar and UAE.",
-              },
-              {
-                q: "Which GCC markets does Ajil operate in?",
-                a: "Ajil Logistics Services operates in Qatar and UAE. Both markets are managed from the Doha operations centre, with local logistics hubs and dedicated teams in each country.",
-              },
-              {
-                q: "Can we start with one service model and switch to another later?",
-                a: "Yes. All four service models sit under a single Ajil master agreement. Most clients start with On-Demand to validate the network and migrate to Dedicated or Fully Managed as volumes grow. No new procurement process is required.",
-              },
-              {
-                q: "Is the Ajil platform included in every service model?",
-                a: "Yes. All four service models include full platform access: Ajil Dispatch (TMS and route optimization), the rider app, customer tracking, the live operations dashboard and API integrations. You never pay separately for software when using an Ajil service model.",
-              },
-            ].map((item) => (
+            {SERVICES_FAQ.map((item) => (
               <div key={item.q} className="faq-item">
                 <h3 className="faq-q">{item.q}</h3>
                 <p className="faq-a">{item.a}</p>

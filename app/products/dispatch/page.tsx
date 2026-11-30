@@ -3,6 +3,7 @@ import { pageMetadata } from "@/lib/seo";
 import Nav from "@/components/Nav";
 import Footer from "@/components/Footer";
 import Link from "next/link";
+import { DISPATCH_SOFTWARE_FAQ, faqPageSchema } from "@/lib/faqs";
 
 export const metadata: Metadata = pageMetadata({
   path: "/products/dispatch",
@@ -20,13 +21,6 @@ const dispatchAppSchema = {
   "description":
     "Command centre for delivery operations. Route planning with stacking logic, live re-routing, exception management, multi-hub coordination and open API. Built for GCC logistics.",
   "url": "https://dispatch.ajilb2b.com",
-  "offers": {
-    "@type": "AggregateOffer",
-    "lowPrice": "1200",
-    "highPrice": "3800",
-    "priceCurrency": "QAR",
-    "offerCount": "3",
-  },
   "featureList": [
     "Auto-routing with stacking logic",
     "Live re-routing",
@@ -41,52 +35,7 @@ const dispatchAppSchema = {
   "provider": { "@id": "https://www.ajilb2b.com/#organization" },
 };
 
-const faqSchema = {
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "Can Ajil Dispatch work with my existing rider app?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. Ajil Dispatch is API-first. Most operators run it alongside their own rider app via our open API and webhook system. We provide reference integrations for the most common workflows (job assignment, status updates, proof of delivery), and our solutions engineering team supports go-live.",
-      },
-    },
-    {
-      "@type": "Question",
-      "name": "Is the data stored locally in the GCC?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. Production data is stored in regional cloud infrastructure (UAE and Bahrain regions) with active-passive failover. Enterprise customers can opt for dedicated infrastructure with country-specific data residency. SOC 2 Type II report available under NDA.",
-      },
-    },
-    {
-      "@type": "Question",
-      "name": "How does the 14-day trial work?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "A full Growth-tier sandbox provisioned within 24 hours, with sample data and white-label theming applied to your brand. We provide a 30-minute kickoff session and a dedicated solutions engineer for the trial period. No credit card required.",
-      },
-    },
-    {
-      "@type": "Question",
-      "name": "Can I white-label Ajil Dispatch for resale?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes, that's what the Enterprise tier is built for. 3PLs and aggregators in the region resell Ajil Dispatch under their own brand to their carrier partners. Revenue share or fixed-fee licensing models available.",
-      },
-    },
-    {
-      "@type": "Question",
-      "name": "What happens if I exceed my tier's dispatch volume?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Overage is billed at QAR 0.30 per additional dispatch on Starter and Growth tiers. We notify you when usage trends exceed 85% of your tier and recommend an upgrade with no service interruption.",
-      },
-    },
-  ],
-};
+const faqSchema = faqPageSchema(DISPATCH_SOFTWARE_FAQ);
 
 const breadcrumbSchema = {
   "@context": "https://schema.org",
@@ -202,35 +151,31 @@ const tiers = [
   },
 ];
 
-const faqs = [
-  {
-    q: "Can Ajil Dispatch work with my existing rider app?",
-    a: "Yes. Ajil Dispatch is API-first. Most operators run it alongside their own rider app via our open API and webhook system. We provide reference integrations for the most common workflows (job assignment, status updates, proof of delivery), and our solutions engineering team supports go-live.",
-  },
-  {
-    q: "Is the data stored locally in the GCC?",
-    a: "Yes. Production data is stored in regional cloud infrastructure (UAE and Bahrain regions) with active-passive failover. Enterprise customers can opt for dedicated infrastructure with country-specific data residency. SOC 2 Type II report available under NDA.",
-  },
-  {
-    q: "How does the 14-day trial work?",
-    a: "A full Growth-tier sandbox provisioned within 24 hours, with sample data and white-label theming applied to your brand. We provide a 30-minute kickoff session and a dedicated solutions engineer for the trial period. No credit card required.",
-  },
-  {
-    q: "Can I white-label Ajil Dispatch for resale?",
-    a: "Yes, that's what the Enterprise tier is built for. 3PLs and aggregators in the region resell Ajil Dispatch under their own brand to their carrier partners. Revenue share or fixed-fee licensing models available.",
-  },
-  {
-    q: "What happens if I exceed my tier's dispatch volume?",
-    a: "Overage is billed at QAR 0.30 per additional dispatch on Starter and Growth tiers. We notify you when usage trends exceed 85% of your tier and recommend an upgrade with no service interruption.",
-  },
-];
+
+// One Offer per priced tier, derived from the tiers shown on the page so prices can't drift.
+const tierOffers = tiers
+  .filter((t) => /^[\d,]+$/.test(t.price))
+  .map((t) => ({
+    "@type": "Offer",
+    name: `Ajil Dispatch ${t.name}`,
+    description: t.desc,
+    priceCurrency: "QAR",
+    price: t.price.replace(/,/g, ""),
+    priceSpecification: {
+      "@type": "UnitPriceSpecification",
+      price: t.price.replace(/,/g, ""),
+      priceCurrency: "QAR",
+      unitCode: "MON",
+      referenceQuantity: { "@type": "QuantitativeValue", value: 1, unitCode: "MON" },
+    },
+  }));
 
 export default function DispatchPage() {
   return (
     <>
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(dispatchAppSchema) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({ ...dispatchAppSchema, offers: tierOffers }) }}
       />
       <script
         type="application/ld+json"
@@ -399,11 +344,11 @@ export default function DispatchPage() {
           </div>
 
           <div style={{ borderTop: "1px solid var(--ink-line)" }}>
-            {faqs.map((faq) => (
+            {DISPATCH_SOFTWARE_FAQ.map((faq) => (
               <div key={faq.q} style={{ borderBottom: "1px solid var(--ink-line)", padding: "28px 0" }}>
-                <div style={{ fontFamily: "var(--font-fraunces),Georgia,serif", fontWeight: 400, fontVariationSettings: '"opsz" 72,"SOFT" 40', fontSize: 20, letterSpacing: "-0.015em", color: "var(--text)", marginBottom: 12 }}>
+                <h3 style={{ fontFamily: "var(--font-fraunces),Georgia,serif", fontWeight: 400, fontVariationSettings: '"opsz" 72,"SOFT" 40', fontSize: 20, letterSpacing: "-0.015em", color: "var(--text)", marginBottom: 12 }}>
                   {faq.q}
-                </div>
+                </h3>
                 <p style={{ fontSize: 14, lineHeight: 1.65, color: "var(--text-soft)", maxWidth: "72ch" }}>{faq.a}</p>
               </div>
             ))}

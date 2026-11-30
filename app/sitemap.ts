@@ -22,6 +22,7 @@ const PAGES: Entry[] = [
   { path: "/why", updated: "2026-05-04", changeFrequency: "monthly", priority: 0.7 },
   { path: "/qatar", updated: "2026-11-30", changeFrequency: "monthly", priority: 0.8 },
   { path: "/uae", updated: "2026-11-30", changeFrequency: "monthly", priority: 0.8 },
+  { path: "/faq", updated: "2026-11-30", changeFrequency: "monthly", priority: 0.7 },
   { path: "/team", updated: "2026-11-30", changeFrequency: "monthly", priority: 0.6 },
   { path: "/team/umair-naseem-khan", updated: "2026-05-04", changeFrequency: "yearly", priority: 0.6 },
   { path: "/join", updated: "2026-11-08", changeFrequency: "monthly", priority: 0.7 },
