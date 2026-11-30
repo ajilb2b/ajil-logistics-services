@@ -2,7 +2,9 @@ import { COMPANY, LIVE_MARKETS_LABEL } from '@/lib/company';
 import { publishedArticles } from '@/lib/content/insights';
 import { publishedIndustries } from '@/lib/content/industries';
 import { publishedCaseStudies } from '@/lib/content/case-studies';
+import { AR_PAGES_INDEXABLE } from '@/lib/i18n/ar';
 import Image from 'next/image';
+import Link from 'next/link';
 
 export default function Footer() {
   return (
@@ -142,6 +144,9 @@ export default function Footer() {
           <div style={{ display: 'flex', gap: 20 }}>
             <a href="/terms" style={{ fontFamily: 'var(--font-geist-mono), monospace', fontSize: 11, color: 'var(--muted-2)', textTransform: 'uppercase', letterSpacing: '.08em', transition: 'color .2s ease' }} className="foot-legal-link">Terms</a>
             <a href="/privacy" style={{ fontFamily: 'var(--font-geist-mono), monospace', fontSize: 11, color: 'var(--muted-2)', textTransform: 'uppercase', letterSpacing: '.08em', transition: 'color .2s ease' }} className="foot-legal-link">Privacy</a>
+            {AR_PAGES_INDEXABLE && (
+              <Link href="/ar" lang="ar" hrefLang="ar" style={{ fontSize: 12, color: 'var(--muted-2)' }} className="foot-legal-link">العربية</Link>
+            )}
           </div>
           <div className="foot-social">
             {/* LinkedIn */}

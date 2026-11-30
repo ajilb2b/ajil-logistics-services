@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { SITE_NAME } from "./site";
+import { AR_PAGES_INDEXABLE, arPathFor, getArPage } from "./i18n/ar";
 
 const OG_IMAGE = {
   url: "/og-image.png",
@@ -42,7 +43,14 @@ export function pageMetadata({
   return {
     title: absoluteTitle ? { absolute: title } : title,
     description,
-    alternates: { canonical: path },
+    alternates: {
+      canonical: path,
+      // hreflang only once the Arabic pages are reviewed and indexable; pointing at noindex pages
+      // would be ignored at best.
+      ...(AR_PAGES_INDEXABLE && getArPage(path)
+        ? { languages: { en: path, ar: arPathFor(path), "x-default": path } }
+        : {}),
+    },
     openGraph: {
       type: "website",
       siteName: SITE_NAME,
