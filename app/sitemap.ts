@@ -1,5 +1,8 @@
 import type { MetadataRoute } from "next";
 import { absoluteUrl } from "@/lib/site";
+import { publishedArticles } from "@/lib/content/insights";
+import { publishedIndustries } from "@/lib/content/industries";
+import { publishedCaseStudies } from "@/lib/content/case-studies";
 
 type Entry = {
   path: string;
@@ -35,8 +38,28 @@ const PAGES: Entry[] = [
   { path: "/terms", updated: "2026-05-04", changeFrequency: "yearly", priority: 0.3 },
 ];
 
+// Content sections join the sitemap only once something in them is published; drafts never do.
+function contentEntries(): Entry[] {
+  const articles = publishedArticles();
+  const industries = publishedIndustries();
+  const caseStudies = publishedCaseStudies();
+  const newest = (dates: string[]) => dates.sort().at(-1) ?? "";
+  return [
+    ...(articles.length
+      ? [{ path: "/insights", updated: newest(articles.map((a) => a.dateModified)), changeFrequency: "weekly" as const, priority: 0.7 }]
+      : []),
+    ...articles.map((a) => ({ path: `/insights/${a.slug}`, updated: a.dateModified, changeFrequency: "monthly" as const, priority: 0.6 })),
+    ...(industries.length ? [{ path: "/industries", updated: "2026-11-30", changeFrequency: "monthly" as const, priority: 0.6 }] : []),
+    ...industries.map((i) => ({ path: `/industries/${i.slug}`, updated: "2026-11-30", changeFrequency: "monthly" as const, priority: 0.6 })),
+    ...(caseStudies.length
+      ? [{ path: "/case-studies", updated: newest(caseStudies.map((c) => c.datePublished)), changeFrequency: "monthly" as const, priority: 0.7 }]
+      : []),
+    ...caseStudies.map((c) => ({ path: `/case-studies/${c.slug}`, updated: c.datePublished, changeFrequency: "yearly" as const, priority: 0.6 })),
+  ];
+}
+
 export default function sitemap(): MetadataRoute.Sitemap {
-  return PAGES.map(({ path, updated, changeFrequency, priority }) => ({
+  return [...PAGES, ...contentEntries()].map(({ path, updated, changeFrequency, priority }) => ({
     url: absoluteUrl(path),
     lastModified: new Date(`${updated}T00:00:00+03:00`),
     changeFrequency,
