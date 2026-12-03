@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { COMPANY as FACTS } from "@/lib/company";
 import { pageMetadata } from "@/lib/seo";
 import Nav from "@/components/Nav";
 import Footer from "@/components/Footer";
@@ -11,8 +12,8 @@ export const metadata: Metadata = pageMetadata({
 });
 
 const EFFECTIVE = "1 May 2026";
-const COMPANY = "Ajil Logistics Services W.L.L.";
-const ADDRESS = "Almuntazah Trading Center, Doha, Qatar";
+const COMPANY = FACTS.legalName;
+const ADDRESS = `${FACTS.address.street}, ${FACTS.address.city}, ${FACTS.address.country}`;
 const EMAIL = "hello@ajilb2b.com";
 
 export default function TermsPage() {
@@ -172,7 +173,7 @@ export default function TermsPage() {
                 <p><strong>{COMPANY}</strong></p>
                 <p>{ADDRESS}</p>
                 <p>Email: <a href={`mailto:${EMAIL}`} className="leg-inline-link">{EMAIL}</a></p>
-                <p>Phone: <a href="tel:+97441404004" className="leg-inline-link">+974 4140 4004</a></p>
+                <p>Phone: <a href={`tel:${FACTS.phone.main}`} className="leg-inline-link">{FACTS.phoneDisplay.main}</a></p>
               </div>
             </section>
 

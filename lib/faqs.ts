@@ -113,7 +113,7 @@ export const COMPANY_FAQ: Faq[] = [
   },
   {
     q: "How do I get a quote or talk to sales?",
-    a: `Contact the sales team at ${COMPANY.email.sales} or ${COMPANY.phoneDisplay.sales}, or use the contact form on ajilb2b.com/contact. The team replies within one business day.`,
+    a: `Contact the sales team at ${COMPANY.email.sales} or ${COMPANY.phoneDisplay.main}, or use the contact form on ajilb2b.com/contact. The team replies within one business day.`,
   },
   {
     q: "How can I track an Ajil delivery?",

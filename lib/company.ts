@@ -6,21 +6,28 @@ export const COMPANY = {
   name: "Ajil Logistics Services",
   /** As registered on the commercial registration (CR). */
   legalName: "Ajil Logistics Services W.L.L.",
+  /** Qatar commercial registration (CR) number. */
+  crNumber: "195257",
   shortName: "Ajil",
   slogan: "Efficiency in Motion",
   foundingYear: 2023,
   foundingCity: "Doha",
   riders: "600+",
   brandsServed: "60+",
+  // Must match the Google Business Profile and every directory listing character for character.
   address: {
-    street: "Almuntazah Trading Center",
+    unit: "Office No. 7, 3rd Floor, Building 1",
+    building: "Al Muntazah Trading Center",
+    street: "Office No. 7, 3rd Floor, Building 1, Al Muntazah Trading Center",
     city: "Doha",
     countryCode: "QA",
     country: "Qatar",
-    geo: { latitude: 25.2854, longitude: 51.531 },
+    /** Google Business Profile listing. No coordinates in schema until the profile's pin is verified. */
+    mapUrl: "https://maps.app.goo.gl/dGAVrTQtTL7XDsZ2A",
   },
-  phone: { general: "+97441404004", sales: "+97471510274" },
-  phoneDisplay: { general: "+974 4140 4004", sales: "+974 7151 0274" },
+  // One public number everywhere (site, schema, listings) so search engines see one consistent business.
+  phone: { main: "+97471510274" },
+  phoneDisplay: { main: "+974 7151 0274" },
   email: { general: "hello@ajilb2b.com", sales: "sonam@ajilb2b.com", security: "security@ajilb2b.com" },
   openingHours: { days: ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday"], opens: "08:00", closes: "18:00" },
   social: {

@@ -160,14 +160,15 @@ const CORE_AR_PAGES: ArPage[] = [
     body: [
       { type: "h2", text: "كيف تتواصل مع أجيل؟" },
       { type: "ul", items: [
-        `المبيعات والشراكات: ${COMPANY.email.sales} · ${COMPANY.phoneDisplay.sales}`,
-        `الاستفسارات العامة: ${COMPANY.email.general} · ${COMPANY.phoneDisplay.general}`,
+        `الهاتف وواتساب: ${COMPANY.phoneDisplay.main}`,
+        `المبيعات والشراكات: ${COMPANY.email.sales}`,
+        `الاستفسارات العامة: ${COMPANY.email.general}`,
         `العنوان: ${COMPANY.address.street}، الدوحة، قطر`,
         "ساعات العمل: من الأحد إلى الخميس، 8:00 صباحاً حتى 6:00 مساءً. مركز العمليات يعمل على مدار الساعة.",
       ] },
       { type: "p", text: "يمكنك أيضاً استخدام [نموذج التواصل](/contact) (باللغة الإنجليزية)." },
     ],
-    cta: { heading: "راسلنا على واتساب", text: "للرد السريع، تواصل مع فريق المبيعات عبر واتساب.", label: "واتساب", href: `https://wa.me/${COMPANY.phone.sales.replace("+", "")}` },
+    cta: { heading: "راسلنا على واتساب", text: "للرد السريع، تواصل مع فريق المبيعات عبر واتساب.", label: "واتساب", href: `https://wa.me/${COMPANY.phone.main.replace("+", "")}` },
   },
   {
     enPath: "/join",

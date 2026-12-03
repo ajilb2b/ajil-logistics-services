@@ -32,6 +32,8 @@ Service pages also appear in the footer's Markets column, and the `/qatar` servi
 
 The Qatar questions on `/faq` are a draft group: fill every `[Confirm: …]` in `QATAR_FAQ` (`lib/faqs.ts`), then set `QATAR_FAQ_READY = true`.
 
+Clients named by the Ajil team (4 Dec 2026) as candidates for case studies and Google or Clutch reviews: Pronto, Fold Bakery, Al Anaam, Apparel Group, Texas Chicken, Jollibee, Burger King. None of these names is published on the site yet: get each client's written OK before naming them or showing a logo.
+
 Case studies need a real client name, real numbers and the client's written approval. Never publish placeholder results.
 
 ## Making the Arabic pages live
@@ -54,7 +56,8 @@ Case studies need a real client name, real numbers and the client's written appr
 
 - [ ] Vercel → Domains: make the `ajilb2b.com` → `www` redirect permanent (308).
 - [ ] Google Search Console and Bing Webmaster Tools: verify `https://www.ajilb2b.com`, submit `/sitemap.xml`.
-- [ ] Google Business Profile for the Doha office, using the same name, address and phone as `lib/company.ts`.
+- [ ] Google Business Profile for the Doha office, using the same name, address and phone as `lib/company.ts`. Check the map pin: on 4 Dec 2026 the profile's coordinates (25.3441, 51.5840) did not match Al Muntazah, so the site's schema carries no coordinates until it's fixed.
+- [ ] Update every directory listing to the exact address in `lib/company.ts` ("Al Muntazah Trading Center", not "Muntazah Commercial Complex") and the one phone number, +974 7151 0274.
 - [ ] Confirm the LinkedIn, X and Instagram URLs in `lib/company.ts` are the real profiles. Add Crunchbase and app store links to `COMPANY.social` once they exist.
 - [ ] Directory listings: Qatar Chamber, Qatar Yellow Pages, Clutch.
 - [ ] Replace the anonymous homepage testimonials with named, approved quotes.

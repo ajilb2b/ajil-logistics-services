@@ -46,7 +46,7 @@ export default function Page() {
         country="Qatar"
         heroMain="Logistics company"
         heroItalic="in Qatar."
-        lede="Ajil Logistics Services is headquartered in Doha, the command centre for our Qatar and UAE operations. From Almuntazah Trading Center, our 24/7 dispatch operation plans and monitors every route across Qatar's major catchments, gated compounds and delivery corridors."
+        lede="Ajil Logistics Services is headquartered in Doha, the command centre for our Qatar and UAE operations. From Al Muntazah Trading Center, our 24/7 dispatch operation plans and monitors every route across Qatar's major catchments, gated compounds and delivery corridors."
         stats={[
           { num: "2023", lbl: "Founded in Doha" },
           { num: String(QATAR_HUBS), lbl: "Logistics hubs in Qatar" },

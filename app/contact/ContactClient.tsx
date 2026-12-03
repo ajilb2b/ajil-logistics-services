@@ -3,6 +3,7 @@ import { useState } from "react";
 import Nav from "@/components/Nav";
 import Footer from "@/components/Footer";
 import Link from "next/link";
+import { COMPANY } from "@/lib/company";
 
 const channels = [
   {
@@ -22,9 +23,9 @@ const channels = [
         <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z" />
       </svg>
     ),
-    label: "Sales line · Qatar & UAE",
-    value: "+974 71510274",
-    href: "tel:+97471510274",
+    label: "Phone & WhatsApp · Qatar & UAE",
+    value: COMPANY.phoneDisplay.main,
+    href: `tel:${COMPANY.phone.main}`,
   },
 ];
 
@@ -109,11 +110,12 @@ export default function ContactPage() {
                   Ajil Logistics HQ
                 </div>
                 <p style={{ fontSize: 14, color: "var(--text-soft)", lineHeight: 1.65 }}>
-                  Almuntazah Trading Center<br />
-                  Doha, Qatar
+                  {COMPANY.address.unit}<br />
+                  {COMPANY.address.building}<br />
+                  {COMPANY.address.city}, {COMPANY.address.country}
                 </p>
                 <p style={{ marginTop: 10 }}>
-                  <a href="https://maps.google.com/?q=Doha+West+Bay" target="_blank" rel="noopener noreferrer" style={{ color: "var(--indigo-2)", fontWeight: 500, borderBottom: "1px solid currentColor", fontSize: 14 }}>
+                  <a href={COMPANY.address.mapUrl} target="_blank" rel="noopener noreferrer" style={{ color: "var(--indigo-2)", fontWeight: 500, borderBottom: "1px solid currentColor", fontSize: 14 }}>
                     Open in Maps →
                   </a>
                 </p>
@@ -159,7 +161,7 @@ export default function ContactPage() {
                 </h4>
                 <div style={{ display: "flex", flexDirection: "column", gap: 8 }}>
                   {[
-                    { country: "Qatar", detail: "Doha, Almuntazah Trading Center", href: "/qatar" },
+                    { country: "Qatar", detail: `Doha, ${COMPANY.address.building}`, href: "/qatar" },
                     { country: "UAE", detail: "Dubai, UAE", href: "/uae" },
                   ].map((office) => (
                     <p key={office.country} style={{ fontSize: 13.5, color: "var(--text-soft)", lineHeight: 1.7, margin: 0 }}>
