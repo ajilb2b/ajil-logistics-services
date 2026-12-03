@@ -2,6 +2,7 @@ import { COMPANY, LIVE_MARKETS_LABEL } from '@/lib/company';
 import { publishedArticles } from '@/lib/content/insights';
 import { publishedIndustries } from '@/lib/content/industries';
 import { publishedCaseStudies } from '@/lib/content/case-studies';
+import { publishedServicePages } from '@/lib/content/service-pages';
 import { AR_PAGES_INDEXABLE } from '@/lib/i18n/ar';
 import Image from 'next/image';
 import Link from 'next/link';
@@ -127,6 +128,8 @@ export default function Footer() {
               {[
                 { label: 'Qatar', href: '/qatar' },
                 { label: 'UAE', href: '/uae' },
+                // Qatar service pages appear here once published.
+                ...publishedServicePages().map((sp) => ({ label: sp.name, href: sp.path })),
               ].map((item) => (
                 <li key={item.label}>
                   <a href={item.href} className="foot-link">{item.label}</a>
@@ -138,9 +141,16 @@ export default function Footer() {
 
         {/* Bottom bar */}
         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: 20, paddingTop: 32, borderTop: '1px solid var(--line)' }}>
-          <p style={{ fontFamily: 'var(--font-geist-mono), monospace', fontSize: 11, color: 'var(--muted-2)', textTransform: 'uppercase', letterSpacing: '.08em' }}>
-            © 2026 Ajil Logistics Services · Doha, Qatar · Efficiency in Motion
-          </p>
+          <div>
+            {/* Name, address and phone as plain text on every page, matching the Business Profile and listings. */}
+            <address style={{ fontStyle: 'normal', fontSize: 13, color: 'var(--muted)', lineHeight: 1.6, marginBottom: 8 }}>
+              {COMPANY.name} · {COMPANY.address.street}, {COMPANY.address.city}, {COMPANY.address.country} ·{' '}
+              <a href={`tel:${COMPANY.phone.main}`} className="foot-link" style={{ fontSize: 13 }}>{COMPANY.phoneDisplay.main}</a>
+            </address>
+            <p style={{ fontFamily: 'var(--font-geist-mono), monospace', fontSize: 11, color: 'var(--muted-2)', textTransform: 'uppercase', letterSpacing: '.08em' }}>
+              © 2026 {COMPANY.legalName} · CR {COMPANY.crNumber} · Efficiency in Motion
+            </p>
+          </div>
           <div style={{ display: 'flex', gap: 20 }}>
             <a href="/terms" style={{ fontFamily: 'var(--font-geist-mono), monospace', fontSize: 11, color: 'var(--muted-2)', textTransform: 'uppercase', letterSpacing: '.08em', transition: 'color .2s ease' }} className="foot-legal-link">Terms</a>
             <a href="/privacy" style={{ fontFamily: 'var(--font-geist-mono), monospace', fontSize: 11, color: 'var(--muted-2)', textTransform: 'uppercase', letterSpacing: '.08em', transition: 'color .2s ease' }} className="foot-legal-link">Privacy</a>

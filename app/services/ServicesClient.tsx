@@ -56,7 +56,7 @@ export default function ServicesPage() {
       <header className="sv-hero">
         <div className="hp-container">
           <span className="hp-section-tag">Service Models</span>
-          <h1 className="sv-h1">Four Ways To <em>Partner With Us</em><span style={{color:'#2D2BE0'}}>.</span></h1>
+          <h1 className="sv-h1">Logistics services in <em>Qatar and the UAE</em><span style={{color:'#2D2BE0'}}>.</span></h1>
           <p className="sv-lead">Every business runs logistics differently. Pick the model that fits today, and scale the partnership as your operation grows. One contract spans all four.</p>
         </div>
       </header>

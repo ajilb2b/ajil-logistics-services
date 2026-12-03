@@ -28,7 +28,7 @@ export default function DispatchPage() {
       <header className="dp-hero">
         <div className="hp-container">
           <span className="hp-section-tag">Dispatch &amp; Route Optimization</span>
-          <h1 className="dp-h1">Smarter Routing. <em>Lower Cost</em><span style={{color:'#2D2BE0'}}>.</span><br />Higher Efficiency.</h1>
+          <h1 className="dp-h1">Managed dispatch &amp; <em>route optimization</em><br />in Qatar<span style={{color:'#2D2BE0'}}>.</span></h1>
           <p className="dp-lead">Our dispatch teams plan, monitor and intervene across thousands of routes every day, driven by route optimization and stacking logic built specifically for the GCC.</p>
           <div className="dp-pills">
             {["24/7 Control Room", "Route Optimization", "Order Stacking Logic", "Live Re-Routing"].map((p) => (
@@ -94,7 +94,7 @@ export default function DispatchPage() {
           <div className="hp-route-caps reveal">
             {routeCaps.map((cap) => (
               <div className="hp-route-cap" key={cap.n}>
-                <h4 className="hp-cap-h">{cap.title}</h4>
+                <h2 className="hp-cap-h">{cap.title}</h2>
                 <p className="hp-cap-p">{cap.desc}</p>
               </div>
             ))}

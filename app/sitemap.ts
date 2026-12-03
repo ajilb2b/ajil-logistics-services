@@ -3,6 +3,7 @@ import { absoluteUrl } from "@/lib/site";
 import { publishedArticles } from "@/lib/content/insights";
 import { publishedIndustries } from "@/lib/content/industries";
 import { publishedCaseStudies } from "@/lib/content/case-studies";
+import { publishedServicePages } from "@/lib/content/service-pages";
 import { AR_PAGES, AR_PAGES_INDEXABLE, arPathFor } from "@/lib/i18n/ar";
 
 type Entry = {
@@ -15,16 +16,16 @@ type Entry = {
 };
 
 const PAGES: Entry[] = [
-  { path: "/", updated: "2026-11-30", changeFrequency: "weekly", priority: 1.0 },
-  { path: "/services", updated: "2026-05-07", changeFrequency: "monthly", priority: 0.9 },
+  { path: "/", updated: "2026-12-04", changeFrequency: "weekly", priority: 1.0 },
+  { path: "/services", updated: "2026-12-04", changeFrequency: "monthly", priority: 0.9 },
   { path: "/products", updated: "2026-05-04", changeFrequency: "monthly", priority: 0.9 },
-  { path: "/products/dispatch", updated: "2026-05-04", changeFrequency: "monthly", priority: 0.9 },
-  { path: "/dispatch", updated: "2026-05-04", changeFrequency: "monthly", priority: 0.8 },
-  { path: "/dedicated", updated: "2026-05-04", changeFrequency: "monthly", priority: 0.8 },
+  { path: "/products/dispatch", updated: "2026-12-04", changeFrequency: "monthly", priority: 0.9 },
+  { path: "/dispatch", updated: "2026-12-04", changeFrequency: "monthly", priority: 0.8 },
+  { path: "/dedicated", updated: "2026-12-04", changeFrequency: "monthly", priority: 0.8 },
   { path: "/about", updated: "2026-11-30", changeFrequency: "monthly", priority: 0.8 },
   { path: "/contact", updated: "2026-11-08", changeFrequency: "monthly", priority: 0.8 },
   { path: "/why", updated: "2026-05-04", changeFrequency: "monthly", priority: 0.7 },
-  { path: "/qatar", updated: "2026-11-30", changeFrequency: "monthly", priority: 0.8 },
+  { path: "/qatar", updated: "2026-12-04", changeFrequency: "monthly", priority: 0.8 },
   { path: "/uae", updated: "2026-11-30", changeFrequency: "monthly", priority: 0.8 },
   { path: "/faq", updated: "2026-11-30", changeFrequency: "monthly", priority: 0.7 },
   { path: "/team", updated: "2026-11-30", changeFrequency: "monthly", priority: 0.6 },
@@ -46,6 +47,7 @@ function contentEntries(): Entry[] {
   const caseStudies = publishedCaseStudies();
   const newest = (dates: string[]) => dates.sort().at(-1) ?? "";
   return [
+    ...publishedServicePages().map((p) => ({ path: p.path, updated: p.dateModified, changeFrequency: "monthly" as const, priority: 0.9 })),
     ...(articles.length
       ? [{ path: "/insights", updated: newest(articles.map((a) => a.dateModified)), changeFrequency: "weekly" as const, priority: 0.7 }]
       : []),

@@ -5,7 +5,7 @@ import { DEDICATED_FAQ, faqPageSchema } from "@/lib/faqs";
 
 export const metadata: Metadata = pageMetadata({
   path: "/dedicated",
-  title: "Dedicated Fleet & Dark Store Logistics",
+  title: "Dedicated Delivery Fleet & Dark Stores in Qatar",
   description: "Ringfenced fleet, riders in your brand, dedicated dark stores and a named GM: logistics capacity that runs only for you, on the Ajil platform.",
 });
 

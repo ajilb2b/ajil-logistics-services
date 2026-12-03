@@ -4,13 +4,13 @@ import { isPublished, isVisible } from "./visibility";
 // Drafts until reviewed by the Ajil team; flip status to "published" per industry.
 const ALL: Industry[] = [
   {
-    slug: "quick-commerce-grocery",
-    name: "Quick Commerce & Grocery",
-    title: "Quick Commerce & Grocery Delivery Logistics",
-    description: "Dark stores, rider pools and dispatch built for 15 to 30 minute grocery and quick-commerce delivery in Qatar and UAE.",
+    slug: "grocery",
+    name: "Grocery & Quick Commerce",
+    title: "Grocery Delivery Partner in Qatar",
+    description: "Grocery delivery partner in Qatar: dark stores, directly employed riders and dispatch software for grocery and quick-commerce brands, run from Doha.",
     status: "draft",
     summary:
-      "Ajil runs quick-commerce and grocery delivery in Qatar and UAE with directly employed riders, dark stores placed inside delivery catchments, and dispatch software that stacks orders without breaking the promised delivery window. Brands can use our shared network, a dedicated operation in their own branding, or both.",
+      "Ajil is a grocery delivery partner in Qatar, running grocery and quick-commerce delivery with directly employed riders, dark stores placed inside delivery catchments, and dispatch software that stacks orders without breaking the promised delivery window. Brands can use our shared network, a dedicated operation in their own branding, or both, and the same model runs in the UAE.",
     body: [
       { type: "h2", text: "What makes quick-commerce logistics hard?" },
       { type: "p", text: "Short delivery promises leave almost no slack. Every minute lost to picking, rider wait time or a wrong address comes straight out of the SLA, and demand swings sharply by hour, weather and season." },
@@ -22,7 +22,7 @@ const ALL: Industry[] = [
       ] },
       { type: "h2", text: "How Ajil runs it" },
       { type: "ul", items: [
-        "Dark stores positioned inside your catchments, with ambient, chilled and frozen zones. See [dedicated logistics](/dedicated).",
+        "Dark stores positioned inside your delivery catchments. See [dedicated logistics](/dedicated).",
         "Riders on Ajil's payroll, trained on your handling standards and available to scale up at peaks.",
         "[Ajil Dispatch](/products/dispatch) stacking logic that batches orders only when the delivery promise still holds.",
         "A 24/7 command centre in Doha watching every route and handling exceptions before customers notice.",
@@ -32,13 +32,13 @@ const ALL: Industry[] = [
     ],
   },
   {
-    slug: "cloud-kitchens-qsr",
-    name: "Cloud Kitchens & QSR",
-    title: "Restaurant & Cloud Kitchen Delivery Fleets",
-    description: "Branded rider fleets for restaurants, QSR chains and cloud kitchens in Qatar and UAE, with hot-food SLAs and 24/7 dispatch.",
+    slug: "restaurants",
+    name: "Restaurants & Cloud Kitchens",
+    title: "Delivery Fleets for Restaurants in Qatar",
+    description: "Restaurant delivery fleets in Qatar: branded, directly employed riders for restaurant chains and cloud kitchens, with dispatch timed to the kitchen.",
     status: "draft",
     summary:
-      "Ajil gives restaurant chains and cloud kitchens in Qatar and UAE their own delivery fleet without hiring riders directly: riders in your uniform, routes planned around kitchen prep times, and a Doha command centre that tracks every hot-food order until it is handed over.",
+      "Ajil gives restaurant chains and cloud kitchens in Qatar their own restaurant delivery fleet without hiring riders directly: riders in your uniform, routes planned around kitchen prep times, and a Doha command centre that tracks every hot-food order until it is handed over. The same service runs in the UAE.",
     body: [
       { type: "h2", text: "Why do restaurants outsource their delivery fleet?" },
       { type: "p", text: "Running riders in-house means recruitment, visas, insurance, vehicles and round-the-clock supervision. Aggregator fleets solve that but put someone else's brand between you and your customer. A dedicated outsourced fleet keeps your brand on the doorstep while Ajil carries the operational load." },
@@ -54,13 +54,13 @@ const ALL: Industry[] = [
     ],
   },
   {
-    slug: "pharmacy-healthcare",
+    slug: "pharmacy",
     name: "Pharmacy & Healthcare",
-    title: "Pharmacy & Healthcare Delivery Logistics",
-    description: "Reliable, trackable delivery for pharmacies and healthcare brands in Qatar and UAE, with trained riders and proof of delivery.",
+    title: "Pharmacy Delivery Partner in Qatar",
+    description: "Pharmacy delivery partner in Qatar: trained, directly employed riders, live tracking and proof of delivery for pharmacies and healthcare brands.",
     status: "draft",
     summary:
-      "Ajil delivers for pharmacies and healthcare brands in Qatar and UAE with trained, directly employed riders, proof of delivery on every order, and live tracking. Temperature-sensitive items can be handled through chilled zones in our hubs and dedicated operations.",
+      "Ajil is a pharmacy delivery partner in Qatar, delivering for pharmacies and healthcare brands with trained, directly employed riders, proof of delivery on every order, and live tracking. Handling rules for sensitive or regulated products are agreed at onboarding, and the same service runs in the UAE.",
     body: [
       { type: "h2", text: "What do pharmacies need from a delivery partner?" },
       { type: "p", text: "Accuracy and accountability matter more than raw speed. Every order needs a clear chain of custody, a verified handover and fast resolution when something goes wrong." },
@@ -73,6 +73,48 @@ const ALL: Industry[] = [
       { type: "h2", text: "How Ajil supports healthcare delivery" },
       { type: "p", text: "Orders flow into [Ajil Dispatch](/products/dispatch), where routes are planned and monitored by our 24/7 Doha command centre. Brands with steady volumes can run a ringfenced [dedicated operation](/dedicated) with riders assigned only to them." },
       { type: "callout", text: "Regulated products have specific rules on storage and handover. Confirm the requirements for your products with the relevant authority, and we will build the operation around them." },
+    ],
+  },
+  {
+    slug: "ecommerce",
+    name: "E-commerce",
+    title: "E-commerce Delivery in Qatar",
+    description: "E-commerce delivery in Qatar: directly employed riders, same-day and scheduled delivery, live tracking, returns and storage, all run from Doha.",
+    status: "draft",
+    summary:
+      "Ajil handles e-commerce delivery in Qatar for online brands and marketplaces: directly employed riders, same-day and scheduled delivery, live tracking links, proof of delivery and returns collection. Stock can sit in Ajil hubs close to customers, and orders flow in from your store through an API, so there is no manual re-keying.",
+    body: [
+      { type: "h2", text: "What makes e-commerce delivery in Qatar hard?" },
+      { type: "p", text: "Online shoppers judge the whole brand on the delivery. A late parcel, a rider who cannot find the building or a return that takes weeks to collect turns into a support ticket, a refund or a lost customer. In Qatar, a few local conditions make that harder to get right." },
+      { type: "ul", items: [
+        "Gated compounds and residential towers, where access and handover take longer than the drive.",
+        "Demand that jumps around campaigns, payday, Ramadan, Eid and sale periods, then drops again.",
+        "Customers who expect a tracking link and a clear delivery window, not a vague delivery day.",
+        "Returns and exchanges that need collecting from the doorstep and routing back to stock.",
+        "Many small orders, so cost per delivery decides whether each sale makes money.",
+      ] },
+      { type: "p", text: "Running your own fleet to cover all of this means recruitment, visas, vehicles, insurance, rostering and dispatch, before a single order is delivered. Using gig riders shifts the load, but leaves you with little control over conduct and reliability." },
+      { type: "h2", text: "How does Ajil run e-commerce delivery?" },
+      { type: "p", text: "Ajil runs delivery as one operation: storage, dispatch, riders and tracking on a single platform, monitored from a 24/7 command centre in Doha." },
+      { type: "ul", items: [
+        "Riders on Ajil's payroll, trained and managed by a fleet operations team. They are not gig workers or sub-contractors.",
+        "Orders arrive from your online store, order management system or ERP through the API and webhooks, with pre-built connectors for major systems.",
+        "[Ajil Dispatch](/products/dispatch) stacks orders into routes by time window, vehicle capacity and SLA priority, and re-plans as new orders come in.",
+        "Routes account for prayer times, gated compounds, school zones and Ramadan hours.",
+        "Customers get a live tracking link, and every order closes with proof of delivery.",
+        "Failed deliveries and returns flow through one exception process, so nothing is left with a rider.",
+        "Stock can be stored in Ajil hubs and picked close to the customer. See [3PL and fulfillment in Qatar](/3pl-qatar).",
+      ] },
+      { type: "p", text: "For brands with a short delivery promise in the capital, see [same-day delivery in Doha](/same-day-delivery-doha). For the wider picture of how Ajil covers the country, see [last-mile delivery in Qatar](/last-mile-delivery-qatar)." },
+      { type: "h2", text: "Which service model fits an e-commerce brand?" },
+      { type: "p", text: "Ajil offers four service models under one master agreement, and you can move between them without a new procurement process. Software is included in every model." },
+      { type: "ul", items: [
+        "On-demand: pay per delivery on Ajil's shared rider, vehicle and warehouse network. Suits new stores, variable volume and sale peaks.",
+        "Dedicated: a ringfenced operation with riders in your uniform and storage reserved for you. Suits steady volume and brands that want the doorstep experience to carry their name. See [dedicated logistics](/dedicated).",
+        "Fully managed: Ajil runs the whole logistics function with a named General Manager accountable to your KPIs.",
+        "Software only: license the Ajil platform and run it with your own riders and warehouse.",
+      ] },
+      { type: "p", text: "Many online brands start on the on-demand network to learn their order pattern, then move base volume to a dedicated operation and keep on-demand capacity for peaks. Compare the options on [service models](/services) or [talk to us](/contact) about your volumes." },
     ],
   },
   {

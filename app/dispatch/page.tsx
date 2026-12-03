@@ -5,7 +5,7 @@ import { DISPATCH_SERVICE_FAQ, faqPageSchema } from "@/lib/faqs";
 
 export const metadata: Metadata = pageMetadata({
   path: "/dispatch",
-  title: "Managed Dispatch & Route Optimization",
+  title: "Managed Dispatch & Route Optimization in Qatar",
   description: "24/7 managed dispatch and route optimization from our Doha command centre: stacking logic, live re-routing, prayer-time awareness, demand planning.",
 });
 

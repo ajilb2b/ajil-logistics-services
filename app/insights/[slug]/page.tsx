@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import Blocks from "@/components/content/Blocks";
 import ContentShell from "@/components/content/ContentShell";
 import JsonLd from "@/components/JsonLd";
+import ReviewNotes from "@/components/content/ReviewNotes";
 import { articleSchema, getArticle, readingMinutes, visibleArticles } from "@/lib/content/insights";
 import { breadcrumbSchema } from "@/lib/schema";
 import { pageMetadata } from "@/lib/seo";
@@ -67,6 +68,7 @@ export default async function ArticlePage({ params }: Props) {
         </header>
         <section className="cs-section">
           <div className="cs-container">
+            {a.status === "draft" && a.reviewNotes && a.reviewNotes.length > 0 && <ReviewNotes notes={a.reviewNotes} />}
             <div className="cs-summary">
               <strong>Short answer</strong>
               <p>{a.summary}</p>

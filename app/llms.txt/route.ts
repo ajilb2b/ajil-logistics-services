@@ -12,12 +12,13 @@ const body = `# ${COMPANY.name}
 > ${COMPANY.name} (Ajil) is a ${COMPANY.foundingCity}-based logistics company founded in ${COMPANY.foundingYear}. It provides last-mile delivery, dispatch and route optimization software, dedicated fleets and fully managed logistics for modern commerce in ${LIVE_MARKETS_LABEL}.
 
 Key facts:
+- Legal name: ${COMPANY.legalName}, Qatar CR ${COMPANY.crNumber}
 - Headquarters: ${COMPANY.address.street}, ${COMPANY.address.city}, ${COMPANY.address.country}
 - Live markets: ${LIVE_MARKETS.map((m) => `${m.name} (${m.cities.join(", ")})`).join("; ")}
 - Logistics hubs: ${TOTAL_HUBS}
 - Riders: ${COMPANY.riders}, directly employed (not gig workers)
 - Operations: 24/7 dispatch command centre in Doha
-- Contact: ${COMPANY.email.general}, ${COMPANY.phoneDisplay.general}; sales ${COMPANY.email.sales}, ${COMPANY.phoneDisplay.sales}
+- Contact: ${COMPANY.phoneDisplay.main}, ${COMPANY.email.general}; sales ${COMPANY.email.sales}
 
 ## Services
 ${link("Service models", "/services", "four ways to work with Ajil: software licence, on-demand network, dedicated, fully managed")}

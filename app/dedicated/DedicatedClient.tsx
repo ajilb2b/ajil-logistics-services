@@ -21,7 +21,7 @@ export default function DedicatedPage() {
       <header className="dd-hero">
         <div className="hp-container">
           <span className="hp-section-tag">Dedicated Logistics</span>
-          <h1 className="dd-h1">Your Operation, <em>Engineered</em><span style={{color:'#2D2BE0'}}>.</span></h1>
+          <h1 className="dd-h1">Dedicated delivery fleet <em>in Qatar</em><span style={{color:'#2D2BE0'}}>.</span></h1>
           <p className="dd-lead">When the on-demand network can&apos;t deliver the SLA, brand experience or unit economics you need, Ajil designs and operates a dedicated logistics arm exclusively for your business.</p>
         </div>
       </header>

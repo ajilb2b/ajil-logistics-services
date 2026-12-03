@@ -19,6 +19,8 @@ export const organizationSchema = {
   "@type": "Organization",
   "@id": ORG_ID,
   name: SITE_NAME,
+  legalName: COMPANY.legalName,
+  identifier: { "@type": "PropertyValue", propertyID: "Qatar Commercial Registration (CR)", value: COMPANY.crNumber },
   alternateName: COMPANY.shortName,
   url: SITE_URL,
   logo: { "@type": "ImageObject", url: LOGO_URL, width: 512, height: 512 },
@@ -28,10 +30,10 @@ export const organizationSchema = {
   foundingDate: String(COMPANY.foundingYear),
   foundingLocation: { "@type": "Place", name: `${COMPANY.foundingCity}, ${COMPANY.address.country}` },
   address: postalAddress,
-  telephone: COMPANY.phone.general,
+  telephone: COMPANY.phone.main,
   email: COMPANY.email.general,
   areaServed: LIVE_MARKETS.map((m) => ({ "@type": "Country", name: m.name })),
-  sameAs: Object.values(COMPANY.social),
+  sameAs: [...Object.values(COMPANY.social), COMPANY.address.mapUrl],
   knowsAbout: [
     "Last-mile delivery",
     "Route optimization",
@@ -45,7 +47,7 @@ export const organizationSchema = {
     {
       "@type": "ContactPoint",
       contactType: "customer service",
-      telephone: COMPANY.phone.general,
+      telephone: COMPANY.phone.main,
       email: COMPANY.email.general,
       areaServed: LIVE_MARKETS.map((m) => m.code),
       availableLanguage: ["English", "Arabic"],
@@ -53,7 +55,7 @@ export const organizationSchema = {
     {
       "@type": "ContactPoint",
       contactType: "sales",
-      telephone: COMPANY.phone.sales,
+      telephone: COMPANY.phone.main,
       email: COMPANY.email.sales,
       areaServed: LIVE_MARKETS.map((m) => m.code),
       availableLanguage: ["English", "Arabic"],
@@ -94,10 +96,10 @@ export function localBusinessSchema(opts: { id: string; name: string; path: stri
     url: absoluteUrl(opts.path),
     parentOrganization: orgRef,
     image: LOGO_URL,
-    telephone: COMPANY.phone.general,
+    telephone: COMPANY.phone.main,
     email: COMPANY.email.general,
     address: postalAddress,
-    geo: { "@type": "GeoCoordinates", ...COMPANY.address.geo },
+    hasMap: COMPANY.address.mapUrl,
     openingHoursSpecification: [
       {
         "@type": "OpeningHoursSpecification",
