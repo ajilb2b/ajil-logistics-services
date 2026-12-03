@@ -1,5 +1,7 @@
 import type { Block } from "../content/types";
 import { COMPANY } from "../company";
+import { getServicePage } from "../content/service-pages";
+import { AR_SERVICE_PAGES } from "./ar-service-pages";
 
 // Arabic versions of the main English pages. Machine-assisted translation: keep AR_PAGES_INDEXABLE
 // false until a native Arabic speaker on the Ajil team has reviewed every page. While false, the
@@ -25,7 +27,7 @@ const CONTACT_CTA = {
   href: "/ar/contact",
 };
 
-export const AR_PAGES: ArPage[] = [
+const CORE_AR_PAGES: ArPage[] = [
   {
     enPath: "/",
     title: "أجيل للخدمات اللوجستية: توصيل الميل الأخير في قطر والإمارات",
@@ -189,6 +191,10 @@ export const AR_PAGES: ArPage[] = [
     cta: { heading: "قدّم الآن", text: "يستغرق التقديم بضع دقائق فقط.", label: "قدّم طلبك", href: "/driver-application" },
   },
 ];
+
+// Arabic versions of the Qatar service pages exist only where their English page does, so a draft
+// English page can't leak to production through its Arabic twin.
+export const AR_PAGES: ArPage[] = [...CORE_AR_PAGES, ...AR_SERVICE_PAGES.filter((p) => getServicePage(p.enPath))];
 
 export const getArPage = (enPath: string) => AR_PAGES.find((p) => p.enPath === enPath);
 export const arPathFor = (enPath: string) => (enPath === "/" ? "/ar" : `/ar${enPath}`);

@@ -7,7 +7,8 @@ import { DISPATCH_SOFTWARE_FAQ, faqPageSchema } from "@/lib/faqs";
 
 export const metadata: Metadata = pageMetadata({
   path: "/products/dispatch",
-  title: "Ajil Dispatch: Delivery Management Software",
+  title: "Delivery Management Software in Qatar | Ajil Dispatch",
+  absoluteTitle: true,
   description: "Delivery management software built for GCC roads: auto-routing with stacking logic, live ops map, shift management, client portals and open API.",
 });
 
@@ -216,7 +217,10 @@ export default function DispatchPage() {
               </div>
               <div className="page-eyebrow">Product · 01 of 06</div>
               <h1 className="display-xl" style={{ fontSize: "clamp(40px,6.5vw,96px)" }}>
-                Ajil <span className="it">Dispatch</span>.
+                Ajil <span className="it">Dispatch</span>
+                <span style={{ display: "block", fontSize: "0.38em", lineHeight: 1.2, marginTop: 16, letterSpacing: "-0.02em" }}>
+                  Delivery management software for Qatar.
+                </span>
               </h1>
               <p className="lede" style={{ marginTop: 24 }}>
                 The full dispatch console — route planning, stacking logic, exception management,

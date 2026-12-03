@@ -2,6 +2,7 @@ import { COMPANY, LIVE_MARKETS_LABEL } from '@/lib/company';
 import { publishedArticles } from '@/lib/content/insights';
 import { publishedIndustries } from '@/lib/content/industries';
 import { publishedCaseStudies } from '@/lib/content/case-studies';
+import { publishedServicePages } from '@/lib/content/service-pages';
 import { AR_PAGES_INDEXABLE } from '@/lib/i18n/ar';
 import Image from 'next/image';
 import Link from 'next/link';
@@ -127,6 +128,8 @@ export default function Footer() {
               {[
                 { label: 'Qatar', href: '/qatar' },
                 { label: 'UAE', href: '/uae' },
+                // Qatar service pages appear here once published.
+                ...publishedServicePages().map((sp) => ({ label: sp.name, href: sp.path })),
               ].map((item) => (
                 <li key={item.label}>
                   <a href={item.href} className="foot-link">{item.label}</a>

@@ -135,8 +135,8 @@ export default function HomePage() {
             Last-mile &amp; distribution infrastructure &mdash; Qatar &amp; UAE
           </div>
           <h1 className="hp-hero-h">
-            <span style={{ whiteSpace: 'nowrap' }}>Logistics operations,</span><br />
-            <span className="hp-hero-accent">built for the GCC.</span>
+            Last-mile delivery &amp; logistics<br />
+            <span className="hp-hero-accent">company in Qatar &amp; UAE.</span>
           </h1>
           <p className="hp-hero-sub">
             Ajil delivers the dispatch intelligence, operating software, and physical

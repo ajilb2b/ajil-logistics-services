@@ -36,6 +36,8 @@ export type Article = {
   /** 40-60 word direct answer shown at the top; written to be quotable by answer engines. */
   summary: string;
   body: Block[];
+  /** Facts the Ajil team must confirm before publishing; shown on draft previews only. */
+  reviewNotes?: string[];
 };
 
 export type Industry = {
@@ -47,6 +49,37 @@ export type Industry = {
   status: ContentStatus;
   summary: string;
   body: Block[];
+};
+
+/**
+ * A commercial landing page that owns one search query (e.g. "last mile delivery Qatar") and
+ * lives at its own top-level URL. Visible FAQ and FAQPage JSON-LD both come from `faq`.
+ */
+export type ServicePage = {
+  /** Top-level path, e.g. "/last-mile-delivery-qatar". Must have a matching app/<slug>/page.tsx. */
+  path: string;
+  /** Short label for breadcrumbs and links, e.g. "Last-mile delivery". */
+  name: string;
+  /** Primary search query; must appear in title, h1, path and the first 100 words. */
+  keyword: string;
+  /** Meta title without the site suffix, 60 characters max including " | Ajil". */
+  title: string;
+  /** Meta description, 160 characters max. */
+  description: string;
+  status: ContentStatus;
+  h1: string;
+  /** 40-60 word direct answer shown under the H1; written to be quotable by answer engines. */
+  summary: string;
+  serviceType: string;
+  body: Block[];
+  faq: { q: string; a: string }[];
+  /** ISO date the copy last changed (YYYY-MM-DD). */
+  dateModified: string;
+  /**
+   * Facts the Ajil team must confirm or supply before publishing. Shown on draft previews only,
+   * so reviewers see exactly what is unverified; must be empty to publish.
+   */
+  reviewNotes: string[];
 };
 
 /** Case studies must use real, client-approved names and numbers; never placeholders. */

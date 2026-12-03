@@ -4,6 +4,8 @@
 
 export const COMPANY = {
   name: "Ajil Logistics Services",
+  /** As registered on the commercial registration (CR). */
+  legalName: "Ajil Logistics Services W.L.L.",
   shortName: "Ajil",
   slogan: "Efficiency in Motion",
   foundingYear: 2023,

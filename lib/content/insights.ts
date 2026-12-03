@@ -7,10 +7,11 @@ import { lastMileDeliveryCostQatar } from "./articles/last-mile-delivery-cost-qa
 import { threePlVsInHouseDeliveryGcc } from "./articles/3pl-vs-in-house-delivery-gcc";
 import { darkStoreSetupGuideQatarUae } from "./articles/dark-store-setup-guide-qatar-uae";
 import { reduceFailedDeliveries } from "./articles/reduce-failed-deliveries";
-import { riderOutsourcingQatar } from "./articles/rider-outsourcing-qatar";
 import { quickCommerceLogisticsUae } from "./articles/quick-commerce-logistics-uae";
 import { choosingDeliveryManagementSoftware } from "./articles/choosing-delivery-management-software";
 import { ramadanPeakDeliveryPlanning } from "./articles/ramadan-peak-delivery-planning";
+import { logisticsCompaniesQatar } from "./articles/logistics-companies-qatar";
+import { onDemandVsDedicatedRidersQatar } from "./articles/on-demand-vs-dedicated-riders-qatar";
 
 // To publish: set status "published" and datePublished in the article file, then deploy.
 const ALL: Article[] = [
@@ -18,11 +19,17 @@ const ALL: Article[] = [
   threePlVsInHouseDeliveryGcc,
   darkStoreSetupGuideQatarUae,
   reduceFailedDeliveries,
-  riderOutsourcingQatar,
   quickCommerceLogisticsUae,
   choosingDeliveryManagementSoftware,
   ramadanPeakDeliveryPlanning,
+  logisticsCompaniesQatar,
+  onDemandVsDedicatedRidersQatar,
 ];
+
+// A published article with open review notes would ship unverified claims; fail the build instead.
+for (const a of ALL) {
+  if (a.status === "published" && a.reviewNotes?.length) throw new Error(`/insights/${a.slug} is published but still has reviewNotes`);
+}
 
 const byNewest = (a: Article, b: Article) => b.datePublished.localeCompare(a.datePublished);
 

@@ -19,6 +19,7 @@ export const organizationSchema = {
   "@type": "Organization",
   "@id": ORG_ID,
   name: SITE_NAME,
+  legalName: COMPANY.legalName,
   alternateName: COMPANY.shortName,
   url: SITE_URL,
   logo: { "@type": "ImageObject", url: LOGO_URL, width: 512, height: 512 },
