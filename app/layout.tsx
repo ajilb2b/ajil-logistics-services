@@ -63,10 +63,13 @@ export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   icons: {
     icon: [
+      // app/favicon.ico is linked automatically by Next; Google needs a raster icon
+      // that is a multiple of 48px, so the 192px PNG is listed explicitly.
       { url: "/icon.svg", type: "image/svg+xml" },
-      { url: "/favicon.ico", sizes: "32x32" },
+      { url: "/icon-192.png", sizes: "192x192", type: "image/png" },
     ],
-    apple: { url: "/icon.svg", type: "image/svg+xml" },
+    // iOS ignores SVG touch icons.
+    apple: { url: "/apple-icon.png", sizes: "180x180", type: "image/png" },
   },
 };
 
