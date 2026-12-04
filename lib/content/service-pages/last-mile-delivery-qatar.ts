@@ -6,13 +6,13 @@ export const lastMileDeliveryQatar: ServicePage = {
   keyword: "last mile delivery Qatar",
   title: "Last Mile Delivery Qatar: How It Works and Costs",
   description:
-    "How last mile delivery works in Qatar: the four steps from hub to doorstep, the zones Ajil covers, and what drives on-demand and dedicated pricing.",
-  status: "draft",
+    "How last mile delivery works in Qatar: the four steps from hub to doorstep, where Ajil operates, and what drives on-demand and dedicated pricing.",
+  status: "published",
   h1: "Last-mile delivery in Qatar",
   summary:
-    "Last mile delivery in Qatar is the final leg of an order, from a hub or store to the customer's door in Doha, Lusail, Al Wakra and beyond. Ajil Logistics Services runs it with directly employed riders, local hubs and a 24/7 command centre in Doha, on a pay-per-delivery or dedicated basis.",
+    "Last mile delivery in Qatar is the final leg of an order, from a hub or store to the customer's door. Ajil Logistics Services runs it in Doha, Lusail and Al Wakra with directly employed riders, 4 Qatar hubs and a 24/7 command centre in Doha, on a pay-per-delivery or dedicated basis.",
   serviceType: "Last-mile delivery",
-  dateModified: "2026-12-04",
+  dateModified: "2026-12-05",
   body: [
     { type: "h2", text: "What is last-mile delivery?" },
     {
@@ -33,8 +33,8 @@ export const lastMileDeliveryQatar: ServicePage = {
       items: [
         "Order intake. Orders reach Ajil from your systems through the Ajil Dispatch API and webhooks, and are assigned to the right hub based on the customer's location, current load and vehicle availability.",
         "Planning and stacking. The dispatch team bundles several orders onto one route using time windows, vehicle capacity and SLA priority, with local rules such as prayer times, gated compounds, school zones and Ramadan timings built in.",
-        "Delivery. A trained Ajil rider on a bike, car or van collects the stacked orders and follows the planned route. Routes are re-planned live as traffic, breakdowns and new orders change the picture, and your customers can follow the delivery through a tracking link.",
-        "Proof and reporting. Each drop is closed in the rider app with proof of delivery. Failed deliveries, delays and returns go to an exception queue, and you see on-time performance and exceptions on a live operations dashboard.",
+        "Delivery. A trained Ajil rider on a bike, car or van collects the stacked orders and follows the planned route. Routes are re-planned live as traffic, breakdowns and new orders change the picture, and your customers can follow the delivery through customer tracking.",
+        "Proof and reporting. Each drop is closed with proof of delivery. Delays, failed deliveries and other exceptions go to an exception queue ranked by SLA risk, and you see on-time performance and exceptions on a live operations dashboard.",
       ],
     },
     {
@@ -44,24 +44,23 @@ export const lastMileDeliveryQatar: ServicePage = {
     { type: "h2", text: "Which areas of Qatar does Ajil cover?" },
     {
       type: "p",
-      text: "Ajil delivers across Qatar's major catchments from 4 logistics hubs serving Doha, Lusail and Al Wakra. Coverage includes central Doha districts, the Pearl, Lusail's new city grid, Industrial Area B2B routes, Al Wakra in the south and Al Khor in the north, all planned from the Doha command centre.",
+      text: "Ajil runs live operations in Qatar from 4 logistics hubs and delivers in Doha, Lusail and Al Wakra, with every route planned and monitored from the 24/7 command centre in Doha. If your customers are elsewhere in Qatar, the team checks your addresses and confirms coverage before you launch.",
     },
     {
       type: "table",
-      caption: "Ajil last-mile coverage zones in Qatar",
-      head: ["Area", "Zones", "Typical delivery profile"],
+      caption: "What to share with Ajil for a coverage check",
+      head: ["What to share", "Why it matters"],
       rows: [
-        ["Central Doha", "West Bay, Msheireb Downtown, Duhail and Ain Khaled", "Towers, offices and dense residential streets"],
-        ["The Pearl", "The Pearl", "Island residential towers and retail"],
-        ["Lusail", "Lusail City", "New city grid with residential and commercial towers"],
-        ["Industrial Area", "Industrial Area", "B2B distribution to businesses and stores"],
-        ["South Qatar", "Al Wakra", "South corridor residential deliveries"],
-        ["North Qatar", "Al Khor", "Longer-distance deliveries outside Doha"],
+        ["Delivery addresses or areas from recent orders", "Shows where your customers are and whether they fall inside Ajil's current operating area"],
+        ["Order volume by day and hour", "Shows how much capacity each area needs and when"],
+        ["Pickup points", "Your stores, kitchens or warehouses set where each route starts"],
+        ["Delivery windows you promise customers", "Decides how orders can be stacked onto routes"],
+        ["Order size and weight", "Decides whether a bike, car or van is needed"],
       ],
     },
     {
       type: "p",
-      text: "If your customers sit outside these zones, share your delivery addresses or postcodes with the team so coverage and lead times can be confirmed before you launch. The [Qatar](/qatar) page has more on how the network is set up.",
+      text: "Ajil confirms coverage and delivery windows by area during onboarding, based on this data, so the promise you make to customers matches what the network can deliver. The [Qatar](/qatar) page has more on how the network is set up.",
     },
     { type: "h2", text: "What drives the price of last-mile delivery in Qatar?" },
     {
@@ -94,7 +93,7 @@ export const lastMileDeliveryQatar: ServicePage = {
       head: ["", "On-demand", "Dedicated"],
       rows: [
         ["Pricing basis", "Pay per delivery on the shared network", "A ringfenced operation sized to your demand and SLAs"],
-        ["What moves the price", "Order volume, zones, delivery windows and order profile", "Fleet size for your peak, vehicle mix, hub and dark store footprint, branding"],
+        ["What moves the price", "Order volume, areas, delivery windows and order profile", "Fleet size for your peak, vehicle mix, hub and dark store footprint, branding"],
         ["Best fit", "Variable or seasonal volume, new launches, surge cover", "Steady, high volume where SLA and brand experience matter"],
         ["Branding", "Ajil riders on the shared network", "Riders in your uniform, vehicles in your livery"],
         ["Software", "Included", "Included"],
@@ -102,23 +101,23 @@ export const lastMileDeliveryQatar: ServicePage = {
     },
     {
       type: "p",
-      text: "Many businesses start on-demand to test the network and move to dedicated as volume grows, under the same master agreement. The [services](/services) page compares all four service models, and the [dedicated logistics](/dedicated) page explains how a ringfenced operation is designed.",
+      text: "Many businesses start on-demand to test the network and move to dedicated as volume grows, under the same master agreement. The [services](/services) page compares all four service models, and the [dedicated logistics](/dedicated) page explains how a ringfenced operation is designed. For help choosing, see [on-demand vs dedicated riders](/insights/on-demand-vs-dedicated-riders-qatar).",
     },
     {
       type: "callout",
-      text: "To get a quote that reflects your real cost, share a few weeks of order data: volume by day and hour, delivery addresses by zone, order size and the delivery windows you promise customers.",
+      text: "To get a quote that reflects your real cost, share a few weeks of order data: volume by day and hour, delivery addresses by area, order size and the delivery windows you promise customers.",
     },
     { type: "h2", text: "Why do businesses use Ajil for last-mile delivery in Qatar?" },
     {
       type: "p",
-      text: "Ajil Logistics Services was founded in Doha in 2023 and runs 600+ directly employed riders, not gig workers or sub-contractors. Riders are trained, insured and managed by a fleet operations team, and every route is planned and monitored from a 24/7 command centre in Doha.",
+      text: "Ajil Logistics Services was founded in Doha in 2023 and has 600+ directly employed riders, not gig workers or sub-contractors. Riders are on Ajil's payroll, trained and managed by a fleet operations team, and every route is planned and monitored from a 24/7 command centre in Doha.",
     },
     {
       type: "ul",
       items: [
         "Directly employed riders, so attendance, training and conduct are managed by Ajil.",
         "Routing built for Qatar: prayer times, gated compounds, school zones and Ramadan timings.",
-        "Live tracking links for your customers and a live operations dashboard for your team.",
+        "Customer tracking and a live operations dashboard included in every service model.",
         "One partner from on-demand delivery to a dedicated or fully managed operation.",
       ],
     },
@@ -134,35 +133,24 @@ export const lastMileDeliveryQatar: ServicePage = {
     },
     {
       q: "Can Ajil deliver to gated compounds and residential towers in Qatar?",
-      a: "Yes. Ajil's routing accounts for gated compounds, and riders deliver to villas, compounds and towers across the zones it covers. Access procedures differ by site, so it helps to agree visitor registration or delivery points with compound and building management before launch. This reduces time on site and the number of failed attempts.",
+      a: "Ajil's routing accounts for gated compounds, prayer times and school zones, and riders deliver to villas, compounds and towers within the areas Ajil serves. Access procedures differ by site, so it helps to agree visitor registration or delivery points with compound and building management before launch. This reduces time on site and the number of failed attempts.",
     },
     {
       q: "What information does Ajil need to quote for last-mile delivery?",
-      a: "A useful quote needs a few weeks of order data: daily and hourly volume, delivery addresses by zone, typical order size and weight, the delivery windows you offer customers and any peak periods such as Ramadan or campaigns. With this, Ajil can model stacking, vehicle mix and capacity and price against your real demand rather than an average day.",
+      a: "A useful quote needs a few weeks of order data: daily and hourly volume, delivery addresses by area, typical order size and weight, the delivery windows you offer customers and any peak periods such as Ramadan or campaigns. With this, Ajil can model stacking, vehicle mix and capacity and price against your real demand rather than an average day.",
     },
     {
       q: "Can my customers track their delivery?",
-      a: "Yes. Every order on the Ajil network has real-time delivery status. You can share a tracking link with your customers so they can follow the delivery from pickup to proof of delivery. Your own team sees live routes, on-time performance and exceptions on the operations dashboard, and customers can also check status at ajilb2b.com/track.",
+      a: "Yes. Customer tracking is included in every Ajil service model, and anyone with a tracking number can check live delivery status from pickup to proof of delivery at ajilb2b.com/track. Your own team sees live routes, on-time performance and exceptions on the operations dashboard.",
     },
     {
       q: "How does Ajil handle a failed delivery?",
-      a: "Failed deliveries, delays, customer call-backs and returns go into an exception console that ranks them by SLA risk, so the dispatch team sees which ones need attention first. The team then arranges the next step with you, such as a re-attempt or a return. The agreed process and any charges for re-attempts should be set out in your service agreement.",
+      a: "Failed deliveries, delays and customer call-backs go into an exception console that ranks them by SLA risk, so the dispatch team sees which ones need attention first. How failed deliveries are followed up, and any charges, are agreed with you during onboarding and set out in your service agreement.",
     },
     {
       q: "How quickly can we start last-mile delivery with Ajil?",
-      a: "On-demand delivery uses Ajil's existing network, so it can start once your orders are connected and zones are confirmed. A dedicated operation takes longer, because the network, hubs and riders are set up for your business. Ajil can give a timeline after reviewing your volumes, zones and integration needs.",
+      a: "It depends on the model. A dedicated operation, covering network design, hub and dark store procurement, rider hiring and go-live, takes 8 to 12 weeks depending on footprint and vehicle mix. For on-demand delivery, Ajil gives you a start date after reviewing your volumes, areas and integration needs.",
     },
   ],
-  reviewNotes: [
-    "Confirm the coverage table: that Ajil delivers today in every listed zone (West Bay, Msheireb Downtown, Duhail and Ain Khaled, The Pearl, Lusail City, Industrial Area, Al Wakra, Al Khor), taken from app/qatar/page.tsx, and whether any other Qatar areas should be added or are excluded.",
-    "Confirm where the 4 Qatar hubs are located (lib/company.ts lists cities Doha, Lusail, Al Wakra) and that 'from 4 logistics hubs serving Doha, Lusail and Al Wakra' is accurate.",
-    "Confirm delivery lead times by zone (Doha, Lusail, Al Wakra, Al Khor) for on-demand orders. The page deliberately states no delivery times; add them if Ajil wants them published.",
-    "Confirm the vehicle types Ajil riders use in Qatar for last-mile delivery (page says bike, car or van, from the rider application FAQ). Confirm whether refrigerated or chilled vehicles are available; the page does not claim them.",
-    "Confirm the proof-of-delivery method used in the rider app (photo, signature, OTP or other) so the page can be more specific.",
-    "Confirm how failed deliveries are handled and charged (number of re-attempts, return-to-sender process, fees). The page only says this is set out in the service agreement.",
-    "Confirm the '600+ directly employed riders' figure and its scope: lib/company.ts and the rider outsourcing article treat it as Qatar and UAE combined, while app/HomeClient.tsx labels it 'Riders in Qatar'. The page avoids saying the 600+ are all in Qatar.",
-    "Confirm that riders are insured, as stated in lib/faqs.ts COMPANY_FAQ, and what the insurance covers.",
-    "Confirm that ajilb2b.com/track and customer tracking links are available for all on-demand clients, not only dedicated ones.",
-    "Confirm an onboarding timeline for on-demand clients if Ajil wants one published. The dedicated setup time of 8 to 12 weeks is in lib/faqs.ts but is not repeated here.",
-  ],
+  reviewNotes: [],
 };
