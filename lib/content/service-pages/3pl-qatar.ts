@@ -6,17 +6,17 @@ export const threePlQatar: ServicePage = {
   keyword: "3PL Qatar",
   title: "3PL Qatar: Storage, Fulfillment and Delivery",
   description:
-    "3PL in Qatar from Ajil: storage and dark stores, pick and pack, last-mile delivery and warehouse software under one contract, run from Doha.",
-  status: "draft",
+    "3PL in Qatar from Ajil: warehousing and dark stores, fulfillment, last-mile delivery and warehouse software under one agreement, run from Doha.",
+  status: "published",
   h1: "3PL and fulfillment in Qatar",
   summary:
-    "Ajil Logistics Services is a 3PL in Qatar that stores your stock, picks and packs orders, and delivers them with directly employed riders. Storage, dark stores, fulfillment, last-mile delivery and the warehouse and dispatch software sit under one agreement, run from a 24/7 command centre in Doha.",
+    "Ajil Logistics Services is a 3PL in Qatar that combines warehousing, order fulfillment and last-mile delivery with directly employed riders. Storage, dark stores, fulfillment, delivery and the warehouse and dispatch software sit under one agreement, monitored from a 24/7 command centre in Doha.",
   serviceType: "Third-party logistics (3PL)",
-  dateModified: "2026-12-04",
+  dateModified: "2026-12-05",
   body: [
     {
       type: "p",
-      text: "Choosing a 3PL in Qatar usually means stitching together a warehouse, a fulfillment team, a delivery company and the software that connects them. Ajil Logistics Services runs those pieces as one operation. Your stock sits in an Ajil hub or dark store, orders are picked and packed there, and our own riders deliver them across Doha, Lusail, Al Wakra and the wider country. This page explains what that covers, how it works and where it stops.",
+      text: "Choosing a 3PL in Qatar usually means stitching together a warehouse, a fulfillment team, a delivery company and the software that connects them. Ajil Logistics Services runs those pieces as one operation: storage in Ajil's warehouse network or a footprint reserved for you, fulfillment, and delivery by our own riders in Doha, Lusail and Al Wakra. This page explains what that covers and how it works.",
     },
     { type: "h2", text: "What does a 3PL in Qatar do?" },
     {
@@ -26,30 +26,34 @@ export const threePlQatar: ServicePage = {
     { type: "h2", text: "How do storage and dark stores work with Ajil?" },
     {
       type: "p",
-      text: "Ajil runs four logistics hubs in Qatar, covering Doha, Lusail and Al Wakra. Stock can sit in the shared network, or in a dedicated warehouse footprint and dark stores placed inside your delivery catchments. Dark stores are closed to the public and laid out for fast picking, which is what makes short delivery promises reliable.",
+      text: "Ajil runs 4 logistics hubs in Qatar and operates in Doha, Lusail and Al Wakra. On-demand clients use Ajil's shared warehouse network, while dedicated clients get a warehouse footprint and dark stores reserved for them. Dark stores are closed to the public and laid out for fast picking and dispatch.",
     },
     {
       type: "ul",
       items: [
-        "Shared storage in the Ajil network for brands with variable volume or a new product line.",
+        "Shared warehouse network on the on-demand model, for brands with variable volume or a new product line.",
         "A dedicated warehouse footprint for brands that need space, staff and processes reserved for them.",
-        "Dark stores sited against your order map, for grocery, pharmacy and quick-commerce brands. Our [dark store setup guide](/insights/dark-store-setup-guide-qatar-uae) covers how they are planned.",
-        "Chilled or frozen ranges are scoped at the start, so the storage and handling plan matches your products.",
+        "Dark stores in high-density catchments, for grocery, pharmacy and quick-commerce brands. Ajil sources the warehouse and dark store footprint as part of a dedicated operation.",
+        "Storage location, layout and handling for your products are scoped with you before setup.",
       ],
+    },
+    {
+      type: "p",
+      text: "See how this works for [grocery](/industries/grocery), [pharmacy](/industries/pharmacy) and [e-commerce](/industries/ecommerce) brands.",
     },
     { type: "h2", text: "How does pick and pack work?" },
     {
       type: "p",
-      text: "Orders reach Ajil from your online store, ordering system or ERP through the API, so nothing is re-keyed by hand. The team picks each order from storage, packs it to your standard and hands it straight to a rider. Because picking and dispatch share one system, a packed order is already assigned to a route.",
+      text: "Orders reach Ajil from your online store, ordering system or ERP through the API, so nothing is re-keyed by hand. Each order is prepared at the site that holds the stock and handed to a rider. The exact fulfillment scope, such as packaging and labelling, is agreed with you during onboarding.",
     },
     {
       type: "ol",
       items: [
-        "Your order arrives in the Ajil platform through an API or a pre-built connector.",
-        "The order is released for picking at the hub or dark store that holds the stock.",
-        "Items are picked, checked and packed to the standard agreed with you.",
-        "The packed order is handed to a rider on a planned route, and tracking starts for your customer.",
-        "Returns and failed deliveries come back through the same exception process.",
+        "Your order arrives in the Ajil platform through the API, webhooks or a pre-built connector.",
+        "The order is released for fulfillment at the site that holds the stock.",
+        "Items are prepared to the standard agreed with you.",
+        "The order is handed to a rider on a planned route, and tracking starts for your customer.",
+        "Delays and failed deliveries go to the exception console, ranked by SLA risk.",
       ],
     },
     { type: "h2", text: "How does last-mile delivery connect to fulfillment?" },
@@ -61,9 +65,9 @@ export const threePlQatar: ServicePage = {
       type: "ul",
       items: [
         "Bike, car and van riders, matched to order size and distance.",
-        "Live tracking links for your customers and proof of delivery on every order.",
+        "Customer tracking and proof of delivery, with live status at [ajilb2b.com/track](/track).",
         "A 24/7 command centre in Doha that watches every route and handles exceptions.",
-        "Same-day and scheduled options. See [same-day delivery in Doha](/same-day-delivery-doha) and [last-mile delivery in Qatar](/last-mile-delivery-qatar).",
+        "More on delivery in [last-mile delivery in Qatar](/last-mile-delivery-qatar) and [same-day delivery in Doha](/same-day-delivery-doha).",
       ],
     },
     { type: "h2", text: "What warehouse software does Ajil use?" },
@@ -82,7 +86,7 @@ export const threePlQatar: ServicePage = {
     },
     {
       type: "p",
-      text: "Brands that want to keep their own warehouse and team can license the same platform instead. See [Ajil Dispatch](/products/dispatch).",
+      text: "Brands that want to keep their own warehouse and team can license the same platform instead. Ajil Dispatch plans start at QAR 1,200 a month with a 14-day free trial; see [Ajil Dispatch](/products/dispatch).",
     },
     { type: "h2", text: "Which 3PL model fits your business?" },
     {
@@ -97,39 +101,39 @@ export const threePlQatar: ServicePage = {
         ["Logistics software", "License the WMS, dispatch, rider apps and control tower", "Brands running their own warehouse and fleet"],
         ["On-demand", "Shared riders, vehicles and warehouse network, pay per delivery", "Variable volume, peaks and new launches"],
         ["Dedicated", "Ringfenced warehouse footprint, dark stores and branded riders", "Steady volume and a branded experience"],
-        ["Fully managed", "Ajil runs the whole logistics function with a named General Manager", "Brands handing over logistics end to end"],
+        ["Fully managed", "Ajil runs the whole logistics function with one accountable leadership team", "Brands handing over logistics end to end"],
       ],
     },
-    { type: "h2", text: "What does Ajil not do?" },
+    { type: "h2", text: "What is in scope for an Ajil 3PL operation?" },
     {
       type: "p",
-      text: "Ajil is a fulfillment and last-mile operator inside Qatar. Our 3PL service starts once your stock is in the country and ready to receive. Moving goods into Qatar and clearing them through customs is a separate job, normally handled by a freight forwarder or customs broker who delivers the stock to Ajil.",
+      text: "Ajil focuses on in-country last-mile delivery, fleet and fulfillment work: storing stock in its warehouse network or a dedicated footprint, preparing orders and delivering them with its own riders. If your supply chain involves other steps before stock reaches Ajil, the team can advise on what is in scope.",
     },
     {
       type: "ul",
       items: [
-        "International air or sea freight into Qatar.",
-        "Customs clearance, brokerage or acting as importer of record.",
-        "Bonded or free-zone warehousing.",
-        "Delivery through gig or sub-contracted riders. Every Ajil rider is directly employed.",
+        "Warehousing in the shared network or a dedicated footprint.",
+        "Dark stores for fast delivery in high-density catchments.",
+        "Last-mile delivery by directly employed riders, planned and monitored 24/7 from Doha.",
+        "The Ajil platform: WMS, dispatch, rider apps, customer tracking and control tower.",
       ],
     },
     {
       type: "p",
-      text: "If your setup needs any of these, tell us early and we will plan the handover point with your forwarder or broker.",
+      text: "Tell us early how stock reaches you today, and we will plan the handover point into the Ajil operation with you.",
     },
     { type: "h2", text: "How do you start with a 3PL in Qatar?" },
     {
       type: "p",
-      text: "Start with a session with an Ajil logistics architect to review your volumes, locations and service levels. We then model the operation: hub and dark store placement, fleet mix, SLA targets and unit economics. After that we hire and train riders, configure the software, prepare storage and run the launch with you.",
+      text: "Start with a session with the Ajil team to review your volumes, locations and service levels. We then design the operation: storage, dark store placement, fleet mix, SLA targets and cost per order. After that riders are hired and trained, the software is configured, storage is prepared and the launch runs with you.",
     },
     {
       type: "ol",
       items: [
         "Assess: volumes, order profile, product handling and SLA targets.",
-        "Design: storage location, fulfillment flow, fleet mix and cost per order.",
+        "Design: storage, fulfillment flow, fleet mix and cost per order.",
         "Deploy: riders hired and trained, software connected, storage ready.",
-        "Operate: 24/7 control room, live re-routing and monthly performance reviews.",
+        "Operate: 24/7 command centre, live re-routing and, for dedicated operations, monthly SLA reviews.",
       ],
     },
     {
@@ -140,36 +144,28 @@ export const threePlQatar: ServicePage = {
   faq: [
     {
       q: "What is a 3PL in Qatar?",
-      a: "A 3PL, or third-party logistics provider, handles storage, order fulfillment and delivery on behalf of a brand. In Qatar, Ajil Logistics Services provides storage in its hubs and dark stores, picks and packs orders, and delivers them with directly employed riders, all under one agreement and monitored from a 24/7 command centre in Doha.",
+      a: "A 3PL, or third-party logistics provider, handles storage, order fulfillment and delivery on behalf of a brand. In Qatar, Ajil Logistics Services combines warehousing, fulfillment and last-mile delivery with directly employed riders, all under one agreement and monitored from a 24/7 command centre in Doha.",
     },
     {
       q: "Does Ajil offer warehousing in Qatar?",
-      a: "Yes. Ajil runs four logistics hubs in Qatar, covering Doha, Lusail and Al Wakra. Brands can use space in the shared network, or a dedicated warehouse footprint and dark stores reserved for them. The right option depends on your volume, range and delivery promise, which we review with you before setup.",
+      a: "Yes. Ajil runs 4 logistics hubs in Qatar. On-demand clients use Ajil's shared warehouse network, and dedicated clients get a warehouse footprint and dark stores reserved for them. The right option depends on your volume, range and delivery promise, which we review with you before setup.",
     },
     {
       q: "Can Ajil pick and pack my e-commerce orders?",
-      a: "Yes. Orders flow into the Ajil platform from your store or order system through an API or a pre-built connector. The team picks and packs each order to your agreed standard and hands it to a rider on a planned route, so fulfillment and delivery run in one system with tracking from the moment the order leaves.",
+      a: "Ajil handles fulfillment as part of its 3PL operations. Orders flow into the Ajil platform from your store or order system through the API or a pre-built connector, are prepared to the standard agreed with you during onboarding and handed to a rider on a planned route, with tracking from the moment the order leaves.",
     },
     {
-      q: "Does Ajil handle customs clearance or international shipping?",
-      a: "No. Ajil's 3PL service covers storage, fulfillment and last-mile delivery inside Qatar. International freight and customs clearance are handled by a freight forwarder or customs broker, who delivers your stock to Ajil. Tell us who your forwarder is at the start and we will agree the handover point with them.",
+      q: "Where does an Ajil 3PL operation start and stop?",
+      a: "Ajil focuses on in-country last-mile delivery, fleet and fulfillment work in Qatar. If your supply chain includes other steps before stock reaches Ajil, the team can advise on what is in scope. Tell us at the start how stock reaches you today and we will agree the handover point with you.",
     },
     {
       q: "Can I use Ajil's warehouse software with my own team?",
       a: "Yes. Ajil licenses its platform, including the WMS, dispatch and route optimization, rider apps, customer tracking and control tower, to brands that run their own warehouses and fleets. It is API-first and white-label. When Ajil runs the operation for you, the same platform is included at no separate software cost.",
     },
     {
-      q: "How long does it take to set up a dedicated 3PL operation?",
-      a: "A dedicated deployment covers network design, hub and dark store procurement, rider hiring and go-live. It typically takes 8 to 12 weeks, depending on the geographic footprint and vehicle mix. Brands that need to start sooner can use Ajil's shared on-demand network while the dedicated operation is being built.",
+      q: "How long does it take to set up a dedicated operation?",
+      a: "A standard dedicated deployment covers network design, hub and dark store procurement, rider hiring and go-live, and takes 8 to 12 weeks depending on the geographic footprint and vehicle mix. Storage and fulfillment needs are scoped with you first, and Ajil confirms the timeline for your setup then.",
     },
   ],
-  reviewNotes: [
-    "Confirm which of the four Qatar hubs (Doha, Lusail, Al Wakra) hold client stock, the warehouse and dark-store locations to name, and total storage capacity in Qatar.",
-    "Confirm shared storage is available on the On-Demand model (the page says stock can sit in the shared network) and how storage is charged, e.g. per pallet, per square metre or per order. No prices are on the page.",
-    "Confirm pick-and-pack scope: picking from shared hubs as well as dedicated sites, packaging materials, labelling, kitting or gift wrap, and returns inspection and restocking. The page only claims picking, checking and packing to an agreed standard, plus returns via the exception process.",
-    "Confirm whether Ajil has chilled or frozen storage in its Qatar hubs today. The page only says chilled and frozen ranges are 'scoped at the start' and makes no cold-chain claim.",
-    "Confirm WMS features worth naming (inventory by location, batch and expiry tracking, cycle counts, stock reports, client inventory portal) and which e-commerce or order platforms have pre-built connectors. The page only names ERP, OMS and POS connectors as stated on /products/dispatch.",
-    "Confirm the 'What does Ajil not do?' list: international freight, customs clearance or brokerage, importer of record, and bonded or free-zone warehousing. The homepage industry list includes 'Cross-Border & Freight', so check whether Ajil offers any freight or customs service, directly or through partners, and edit the section and FAQ 4 to match.",
-    "Confirm the 8 to 12 week dedicated setup time (from DEDICATED_FAQ) applies to warehouse-based 3PL setups, and whether shared on-demand storage can start sooner.",
-  ],
+  reviewNotes: [],
 };

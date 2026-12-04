@@ -114,6 +114,11 @@ export default function ContactPage() {
                   {COMPANY.address.building}<br />
                   {COMPANY.address.city}, {COMPANY.address.country}
                 </p>
+                <p style={{ fontSize: 14, color: "var(--text-soft)", lineHeight: 1.65, marginTop: 10 }}>
+                  Office hours: {COMPANY.openingHours.days[0]}–{COMPANY.openingHours.days.at(-1)}, {COMPANY.openingHours.opens}–{COMPANY.openingHours.closes}
+                  <br />
+                  Dispatch command centre: 24/7
+                </p>
                 <p style={{ marginTop: 10 }}>
                   <a href={COMPANY.address.mapUrl} target="_blank" rel="noopener noreferrer" style={{ color: "var(--indigo-2)", fontWeight: 500, borderBottom: "1px solid currentColor", fontSize: 14 }}>
                     Open in Maps →

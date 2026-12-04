@@ -22,12 +22,12 @@ const PAGES: Entry[] = [
   { path: "/products/dispatch", updated: "2026-12-04", changeFrequency: "monthly", priority: 0.9 },
   { path: "/dispatch", updated: "2026-12-04", changeFrequency: "monthly", priority: 0.8 },
   { path: "/dedicated", updated: "2026-12-04", changeFrequency: "monthly", priority: 0.8 },
-  { path: "/about", updated: "2026-11-30", changeFrequency: "monthly", priority: 0.8 },
-  { path: "/contact", updated: "2026-11-08", changeFrequency: "monthly", priority: 0.8 },
+  { path: "/about", updated: "2026-12-05", changeFrequency: "monthly", priority: 0.8 },
+  { path: "/contact", updated: "2026-12-05", changeFrequency: "monthly", priority: 0.8 },
   { path: "/why", updated: "2026-05-04", changeFrequency: "monthly", priority: 0.7 },
-  { path: "/qatar", updated: "2026-12-04", changeFrequency: "monthly", priority: 0.8 },
+  { path: "/qatar", updated: "2026-12-05", changeFrequency: "monthly", priority: 0.8 },
   { path: "/uae", updated: "2026-11-30", changeFrequency: "monthly", priority: 0.8 },
-  { path: "/faq", updated: "2026-11-30", changeFrequency: "monthly", priority: 0.7 },
+  { path: "/faq", updated: "2026-12-05", changeFrequency: "monthly", priority: 0.7 },
   { path: "/team", updated: "2026-11-30", changeFrequency: "monthly", priority: 0.6 },
   { path: "/team/umair-naseem-khan", updated: "2026-05-04", changeFrequency: "yearly", priority: 0.6 },
   { path: "/join", updated: "2026-11-08", changeFrequency: "monthly", priority: 0.7 },
@@ -52,8 +52,8 @@ function contentEntries(): Entry[] {
       ? [{ path: "/insights", updated: newest(articles.map((a) => a.dateModified)), changeFrequency: "weekly" as const, priority: 0.7 }]
       : []),
     ...articles.map((a) => ({ path: `/insights/${a.slug}`, updated: a.dateModified, changeFrequency: "monthly" as const, priority: 0.6 })),
-    ...(industries.length ? [{ path: "/industries", updated: "2026-11-30", changeFrequency: "monthly" as const, priority: 0.6 }] : []),
-    ...industries.map((i) => ({ path: `/industries/${i.slug}`, updated: "2026-11-30", changeFrequency: "monthly" as const, priority: 0.6 })),
+    ...(industries.length ? [{ path: "/industries", updated: "2026-12-05", changeFrequency: "monthly" as const, priority: 0.6 }] : []),
+    ...industries.map((i) => ({ path: `/industries/${i.slug}`, updated: "2026-12-05", changeFrequency: "monthly" as const, priority: 0.6 })),
     ...(caseStudies.length
       ? [{ path: "/case-studies", updated: newest(caseStudies.map((c) => c.datePublished)), changeFrequency: "monthly" as const, priority: 0.7 }]
       : []),

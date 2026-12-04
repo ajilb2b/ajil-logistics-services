@@ -5,7 +5,9 @@ import JsonLd from "@/components/JsonLd";
 import { breadcrumbSchema, localBusinessSchema, orgRef } from "@/lib/schema";
 import { absoluteUrl } from "@/lib/site";
 import { MARKETS } from "@/lib/company";
-import { servicePageHref } from "@/lib/content/service-pages";
+import { publishedServicePages, servicePageHref } from "@/lib/content/service-pages";
+import { publishedIndustries } from "@/lib/content/industries";
+import { QATAR_FAQ, faqPageSchema } from "@/lib/faqs";
 
 const QATAR_HUBS = MARKETS.find((m) => m.code === "QA")?.hubs ?? 0;
 
@@ -35,7 +37,14 @@ const schemas = [
     provider: orgRef,
     areaServed: { "@type": "Country", name: "Qatar" },
   },
+  faqPageSchema(QATAR_FAQ),
   breadcrumbSchema([{ name: "Qatar", path: "/qatar" }]),
+];
+
+// Each published service and industry page gets a card here, so /qatar is the hub for Qatar searches.
+const guides = [
+  ...publishedServicePages().map((sp) => ({ title: sp.h1, desc: sp.description, href: sp.path })),
+  ...publishedIndustries().map((i) => ({ title: i.title, desc: i.description, href: `/industries/${i.slug}` })),
 ];
 
 export default function Page() {
@@ -70,6 +79,8 @@ export default function Page() {
           { num: "03", name: "Dedicated Logistics", desc: "A ringfenced Qatar operation in your brand — riders in your uniform, dark stores in your target Doha catchments, SLA-bound.", href: "/dedicated" },
           { num: "04", name: "Fully Managed", desc: "Ajil takes ownership of your entire Qatar logistics function — network design, fleet, warehouses, team and a named General Manager.", href: servicePageHref("/3pl-qatar", "/services") },
         ]}
+        guides={guides}
+        faq={QATAR_FAQ}
         ctaLine="Ready to move in Qatar?"
         ctaBody="Talk to our Doha team about your operation, your volume, and your SLA targets. We respond within one business day."
         ctaButton="Talk to us in Doha"

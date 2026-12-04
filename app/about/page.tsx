@@ -150,7 +150,7 @@ export default function AboutPage() {
               </h2>
             </div>
             <p className="lede">
-              Seven years from the first delivery to the operating layer for GCC commerce. A short
+              From the first delivery in Doha in 2023 to the operating layer for commerce in Qatar and the UAE. A short
               history of how Ajil came to be, and where it&apos;s going.
             </p>
           </div>

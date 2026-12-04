@@ -6,10 +6,10 @@ export const lastMileDeliveryCostQatar: Article = {
   description:
     "What drives last-mile delivery cost per drop in Qatar: density, stacking, failed deliveries, Ramadan peaks, gated compounds and vehicle mix, and how to cut it.",
   keyword: "last mile delivery cost Qatar",
-  status: "draft",
+  status: "published",
   author: "Umair Naseem Khan",
-  datePublished: "2026-11-30",
-  dateModified: "2026-11-30",
+  datePublished: "2026-12-05",
+  dateModified: "2026-12-05",
   summary:
     "Last-mile delivery cost in Qatar is driven less by the rate card than by how many drops each rider completes per shift. Order density, route stacking, failed delivery rates, peak and Ramadan demand, gated compound access and vehicle mix decide cost per drop. Improving those levers lowers cost faster than negotiating price.",
   body: [

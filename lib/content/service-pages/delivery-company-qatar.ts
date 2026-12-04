@@ -6,17 +6,17 @@ export const deliveryCompanyQatar: ServicePage = {
   keyword: "delivery company in Qatar",
   title: "Delivery Company in Qatar: Choose the Right Partner",
   description:
-    "Choosing a delivery company in Qatar for your business: who Ajil serves, its rider and vehicle mix, 24/7 cover and how its four service models compare.",
-  status: "draft",
+    "Choosing a delivery company in Qatar for your business: who Ajil serves, its riders and vehicles, 24/7 dispatch and how its four service models compare.",
+  status: "published",
   h1: "Delivery company in Qatar for businesses",
   summary:
     "Choosing a delivery company in Qatar comes down to three things: who employs the riders, whether the fleet suits your orders, and which service model fits your volume. Ajil Logistics Services offers software, on-demand, dedicated and fully managed delivery from Doha, with directly employed riders and a 24/7 command centre.",
   serviceType: "Delivery service",
-  dateModified: "2026-12-04",
+  dateModified: "2026-12-05",
   body: [
     {
       type: "p",
-      text: "This page is for businesses comparing delivery partners in Qatar. It covers who Ajil works with, how its riders and vehicles are organised, how round-the-clock cover works and how to pick between its four service models. If you want to understand how a delivery runs from hub to doorstep, see our [last-mile delivery in Qatar](/last-mile-delivery-qatar) page instead.",
+      text: "This page is for businesses comparing delivery partners in Qatar. It covers who Ajil works with, how its riders and vehicles are organised, how round-the-clock dispatch works and how to pick between its four service models. If you want to understand how a delivery runs from hub to doorstep, see our [last-mile delivery in Qatar](/last-mile-delivery-qatar) page instead.",
     },
     { type: "h2", text: "What should a business look for in a delivery company in Qatar?" },
     {
@@ -37,33 +37,31 @@ export const deliveryCompanyQatar: ServicePage = {
     { type: "h2", text: "Which businesses does Ajil deliver for?" },
     {
       type: "p",
-      text: "Ajil works with businesses that ship to customers or other businesses in Qatar and need reliable, measurable delivery. Its clients include e-commerce, grocery, quick-commerce and restaurant brands, as well as B2B distributors, pharmacies, fashion retailers, 3PLs and marketplaces. Ajil serves 60+ brands across Qatar and UAE.",
+      text: "Ajil provides last-mile delivery, dispatch software, dedicated fleets and fully managed logistics for e-commerce, grocery, quick-commerce and restaurant brands in Qatar and UAE. Each type of business needs something different from a delivery partner, so the right setup starts from your order profile rather than a standard package.",
     },
     {
       type: "table",
-      caption: "Who Ajil delivers for in Qatar",
+      caption: "What different businesses usually need from a delivery company",
       head: ["Business type", "What they usually need"],
       rows: [
-        ["Quick commerce and grocery", "Fast delivery from dark stores in dense catchments, evening and Ramadan peak cover"],
-        ["Cloud kitchens and QSR", "Short, time-critical trips with branded riders"],
-        ["E-commerce, fashion and retail", "Scheduled delivery windows, tracking links and handling of failed deliveries"],
-        ["Pharmacy and healthcare", "Reliable delivery to homes, with clear handover and proof of delivery"],
-        ["B2B distribution", "Routes to stores and businesses, including Industrial Area"],
-        ["3PLs and marketplaces", "Extra delivery capacity or dispatch software for their own carriers"],
+        ["Quick commerce and grocery", "Fast delivery in dense catchments, with evening and Ramadan peak cover"],
+        ["Restaurants and cloud kitchens", "Short, time-critical trips, often with branded riders"],
+        ["E-commerce and retail", "Scheduled delivery windows, tracking for customers and clear handling of failed deliveries"],
+        ["Businesses with their own fleet", "Better route planning and tracking, or extra capacity for peaks"],
       ],
     },
     {
       type: "p",
-      text: "The [Qatar](/qatar) page shows how Ajil operates in the country. If your main need is staff rather than a full delivery service, see [rider outsourcing in Qatar](/rider-outsourcing-qatar).",
+      text: "Industry pages cover [restaurants](/industries/restaurants), [grocery](/industries/grocery) and [e-commerce](/industries/ecommerce) in more detail. The [Qatar](/qatar) page shows how Ajil operates in the country. If your main need is staff rather than a full delivery service, see [rider outsourcing in Qatar](/rider-outsourcing-qatar).",
     },
     { type: "h2", text: "What riders and vehicles does Ajil use?" },
     {
       type: "p",
-      text: "Ajil runs 600+ directly employed riders across Qatar and UAE, using bikes, cars and vans. Riders are on Ajil's payroll, trained, insured and managed by a dedicated fleet operations team, so attendance and conduct are Ajil's responsibility rather than a sub-contractor's.",
+      text: "Ajil has 600+ directly employed riders on bikes, cars and vans. Riders are on Ajil's payroll, trained and managed by a dedicated fleet operations team, not gig workers or sub-contractors, so attendance and conduct are Ajil's responsibility rather than a third party's. Each vehicle type suits a different kind of order.",
     },
     {
       type: "p",
-      text: "The vehicle is matched to the order. Bikes suit small, fast orders in dense areas such as central Doha, Lusail and the Pearl. Cars and vans carry bulkier or higher-value loads and B2B drops. Ajil Dispatch plans bikes, cars and vans in a single route plan and respects each vehicle's volume and weight limits, so a mixed fleet does not mean separate planning.",
+      text: "The vehicle is matched to the order. Bikes suit small, fast orders in dense areas. Cars and vans carry bulkier or higher-value loads and business-to-business drops. Ajil Dispatch plans bikes, cars and vans in a single route plan and respects each vehicle's volume and weight limits, so a mixed fleet does not mean separate planning.",
     },
     {
       type: "callout",
@@ -72,11 +70,11 @@ export const deliveryCompanyQatar: ServicePage = {
     { type: "h2", text: "Does Ajil provide 24/7 delivery cover in Qatar?" },
     {
       type: "p",
-      text: "Ajil's dispatch command centre in Doha runs 24/7. Senior dispatchers plan, monitor and re-route every active delivery across Qatar and UAE, so exceptions such as delays, breakdowns or failed deliveries are picked up as they happen, including late at night and during Ramadan schedule shifts.",
+      text: "Ajil's dispatch command centre in Doha runs 24/7. Senior dispatchers plan, monitor and re-route every active delivery across Ajil's network, so exceptions such as delays, breakdowns or failed deliveries are picked up as they happen, including late at night and during Ramadan schedule shifts.",
     },
     {
       type: "p",
-      text: "Round-the-clock monitoring is different from round-the-clock delivery. The hours riders deliver for your business are set by your service model and agreement. Ajil also plans ahead for demand: it forecasts volume by daypart and location and positions vehicles before peak windows, so evening and campaign peaks are covered without paying for idle riders all day. The [managed dispatch](/dispatch) page explains how the command centre works.",
+      text: "Round-the-clock monitoring is different from round-the-clock delivery. The hours riders deliver for your business are agreed with you during onboarding and set out in your service agreement, based on your order data and the windows you promise customers. The [managed dispatch](/dispatch) page explains how the command centre works.",
     },
     { type: "h2", text: "How do Ajil's service models compare?" },
     {
@@ -90,15 +88,15 @@ export const deliveryCompanyQatar: ServicePage = {
       rows: [
         ["What you get", "Ajil Dispatch, TMS, WMS, driver and rider apps, tracking and control tower", "Ajil's shared rider, vehicle and warehouse network", "A ringfenced operation that runs only for your business", "Ajil runs your whole logistics function"],
         ["Who delivers", "Your own riders and fleet", "Ajil riders on the shared network", "Ajil riders in your uniform, vehicles in your livery", "Ajil teams, hired and managed for you"],
-        ["Pricing basis", "Software licence by tier", "Pay per delivery", "Sized to your demand, fleet and hubs", "Agreed against the KPIs you set"],
+        ["Pricing basis", "Ajil Dispatch is a monthly plan by dispatch volume, from QAR 1,200 a month", "Pay per delivery", "Quoted for your demand, fleet and hubs", "Quoted after scoping your operation"],
         ["Best for", "Businesses with their own fleet", "Variable or seasonal volume, new launches, surge cover", "Steady high volume where SLA and brand matter", "Businesses that want one accountable partner"],
-        ["Accountability", "Your team", "Ajil dispatch against agreed SLAs", "A named Ajil General Manager", "A single Ajil leadership team, single contract"],
+        ["Accountability", "Your team", "Ajil dispatch against agreed SLAs", "A named Ajil General Manager", "A single accountable Ajil leadership team"],
         ["Software", "The product itself", "Included", "Included", "Included"],
       ],
     },
     {
       type: "p",
-      text: "Most businesses start on-demand to test the network, then move to dedicated or fully managed as volume grows. See the full [service models](/services) page, how a [dedicated logistics](/dedicated) operation is set up, or the [Ajil Dispatch](/products/dispatch) software. For warehousing and fulfilment as well as delivery, see [3PL in Qatar](/3pl-qatar).",
+      text: "Most businesses start on-demand to test the network, then move to dedicated or fully managed as volume grows. See the full [service models](/services) page, how a [dedicated logistics](/dedicated) operation is set up, or the [Ajil Dispatch](/products/dispatch) software and its plans. For warehousing and fulfilment as well as delivery, see [3PL in Qatar](/3pl-qatar).",
     },
     { type: "h2", text: "How do you choose the right model for your business?" },
     {
@@ -114,6 +112,10 @@ export const deliveryCompanyQatar: ServicePage = {
         "If you want to hand over hiring, warehousing, fleet and reporting entirely, choose fully managed.",
       ],
     },
+    {
+      type: "p",
+      text: "Our guide to [on-demand vs dedicated riders](/insights/on-demand-vs-dedicated-riders-qatar) goes through the trade-offs in more detail, and [last-mile delivery cost in Qatar](/insights/last-mile-delivery-cost-qatar) explains what moves the price per drop.",
+    },
     { type: "h2", text: "Why choose Ajil as your delivery company in Qatar?" },
     {
       type: "p",
@@ -121,17 +123,17 @@ export const deliveryCompanyQatar: ServicePage = {
     },
     {
       type: "p",
-      text: "Ajil reports 98.4% SLA adherence across Qatar and UAE and a 15 minute SLA in prime Doha zones. For faster windows see [same-day delivery in Doha](/same-day-delivery-doha), read the [FAQ](/faq), or [talk to our Doha team](/contact) about your volumes and SLA targets.",
+      text: "Ajil runs 9 logistics hubs: 4 in Qatar, where it operates in Doha, Lusail and Al Wakra, and 5 in the UAE. For faster windows see [same-day delivery in Doha](/same-day-delivery-doha), read the [FAQ](/faq), or [talk to our Doha team](/contact) about your volumes and SLA targets.",
     },
   ],
   faq: [
     {
       q: "How do I compare delivery companies in Qatar fairly?",
-      a: "Ask each provider to price the same order data: a few weeks of volume by day and hour, delivery zones, order sizes and the windows you promise. Then compare cost per successful delivery, not per dispatched order, and check who employs the riders, how absent riders are replaced, what the SLA measures and what happens when it is missed.",
+      a: "Ask each provider to price the same order data: a few weeks of volume by day and hour, delivery areas, order sizes and the windows you promise. Then compare cost per successful delivery, not per dispatched order, and check who employs the riders, how absent riders are replaced, what the SLA measures and what happens when it is missed.",
     },
     {
       q: "Can a small or growing business work with Ajil?",
-      a: "Yes. The on-demand model uses Ajil's existing network on a pay-per-delivery basis, so there is no need to commit to a fleet or minimum headcount up front. Volume can grow on the same network, and you can move to a dedicated operation later under the same master agreement without starting a new procurement process.",
+      a: "Talk to the team about your volumes. The on-demand model uses Ajil's existing network on a pay-per-delivery basis, so you pay for deliveries rather than a fleet. As volume grows you can move to a dedicated operation under the same master agreement without starting a new procurement process.",
     },
     {
       q: "Can Ajil deliver under our brand in Qatar?",
@@ -139,27 +141,16 @@ export const deliveryCompanyQatar: ServicePage = {
     },
     {
       q: "Can we use Ajil alongside our own delivery fleet?",
-      a: "Yes. You can license Ajil Dispatch to run your own riders, or use Ajil's on-demand network to cover peaks your fleet cannot handle. Ajil Dispatch can plan and monitor in-house and third-party fleets alongside Ajil riders on one live dashboard, so your team sees every active route in one place.",
+      a: "Yes. You can license Ajil Dispatch to run your own riders, or use Ajil's on-demand network alongside your fleet. Ajil Dispatch can plan and monitor in-house and third-party fleets alongside Ajil riders on one live dashboard, so your team sees every active route in one place.",
     },
     {
       q: "Who is my point of contact once we sign?",
-      a: "It depends on the model. On-demand clients work with Ajil's dispatch and account teams in Doha. A dedicated operation has a named Ajil General Manager accountable for your SLAs, and a fully managed operation has a single Ajil leadership team reporting against the KPIs you set, with regular performance reviews.",
+      a: "It depends on the model. A dedicated operation has a named Ajil General Manager accountable for your SLAs, with monthly SLA reviews with Ajil senior leadership. A fully managed operation has a single Ajil leadership team reporting against the KPIs you set. For on-demand, Ajil confirms your day-to-day contact during onboarding.",
     },
     {
       q: "What does it cost to switch delivery company to Ajil?",
-      a: "The main work in switching is connecting your order flow to Ajil, confirming delivery zones and agreeing SLAs. On-demand delivery runs on the existing network, so it needs the least setup. Dedicated and fully managed operations take longer because hubs, riders and processes are built around your business. Ajil scopes the move after reviewing your current set-up and volumes.",
+      a: "The main work in switching is connecting your order flow to Ajil, confirming delivery areas and agreeing SLAs. On-demand delivery runs on the existing network, so it needs the least setup. A dedicated operation takes 8 to 12 weeks to set up because hubs, riders and processes are built around your business. Ajil scopes the move after reviewing your current set-up.",
     },
   ],
-  reviewNotes: [
-    "Confirm the source and measurement of '98.4% SLA adherence' (app/HomeClient.tsx): period, how SLA is defined and whether it covers Qatar and UAE combined.",
-    "Confirm the source of '15 min SLA in prime Doha zones' (app/qatar/page.tsx): which zones count as prime, which service model it applies to and whether it is a promise or a measured result.",
-    "Confirm the '600+ directly employed riders across Qatar and UAE' scope. lib/company.ts does not split by country, while app/HomeClient.tsx labels the figure 'Riders in Qatar'. Supply a Qatar-only figure if one should be used.",
-    "Confirm '60+ brands across Qatar and UAE' (lib/company.ts brandsServed) is current.",
-    "Confirm the fleet mix in Qatar: page says bikes, cars and vans (from the rider application FAQ). Confirm whether e-bikes or refrigerated vans are part of the Qatar fleet; the dedicated blueprint mentions them but the page does not claim them.",
-    "Confirm the industries listed in the 'Who Ajil delivers for' table (taken from the homepage industry list) are all served in Qatar today, and that the 'what they usually need' column matches real client needs.",
-    "Confirm the hours riders deliver for clients (on-demand and dedicated). The page only claims the command centre runs 24/7 and says delivery hours depend on the service model.",
-    "Confirm the pricing basis wording in the service model table, especially 'Agreed against the KPIs you set' for fully managed and 'Software licence by tier' for software.",
-    "Confirm who the day-to-day contact is for on-demand clients (page says Ajil's dispatch and account teams in Doha) and how often fully managed clients get reviews (homepage says quarterly; page says 'regular').",
-    "Confirm whether there is any minimum volume or commitment for the on-demand model; the page says no fleet or minimum headcount commitment is needed up front.",
-  ],
+  reviewNotes: [],
 };

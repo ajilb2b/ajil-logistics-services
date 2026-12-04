@@ -2,7 +2,6 @@
 // drift from what users see (Google treats mismatched FAQ schema as spam).
 
 import { COMPANY, LIVE_MARKETS, LIVE_MARKETS_LABEL, MARKETS, TOTAL_HUBS } from "./company";
-import { SHOW_DRAFTS } from "./content/visibility";
 
 export type Faq = { q: string; a: string };
 
@@ -127,40 +126,30 @@ export const COMPANY_FAQ: Faq[] = [
 
 const QA = MARKETS.find((m) => m.code === "QA");
 
-// Draft: shown only on preview deploys until the Ajil team fills every [Confirm: ...] marker.
-// Set QATAR_FAQ_READY to true once the answers are final; the group then goes live with schema.
-const QATAR_FAQ_READY = false;
-
+// Only questions answerable from confirmed company facts. Cash on delivery and chilled goods are
+// left out until the operations team confirms them.
 export const QATAR_FAQ: Faq[] = [
   {
     q: "How much does delivery cost per order in Qatar?",
-    a: "The price per delivery depends on the service model, daily volume, delivery zones and the delivery window you need. On-demand deliveries are priced per drop; a dedicated fleet is priced per rider or vehicle per month. Ajil quotes after reviewing your volumes and zones. [Confirm: publish a starting price or a typical range per drop and per rider-month.]",
+    a: "The price per delivery depends on the service model, daily volume, delivery zones and the delivery window you need. On-demand deliveries are priced per drop; a dedicated fleet is priced for the capacity reserved for you. Ajil quotes after reviewing your volumes and zones, usually within one business day.",
   },
   {
     q: "Which areas of Qatar does Ajil deliver to?",
-    a: `Ajil runs ${QA?.hubs ?? 0} logistics hubs in Qatar, covering ${QA?.cities.join(", ")} and the surrounding catchments. Every route is planned and monitored from the 24/7 command centre in Doha. [Confirm: full service area, e.g. Al Rayyan, Al Khor, Umm Salal, Mesaieed, and any areas not covered.]`,
+    a: `Ajil runs ${QA?.hubs ?? 0} logistics hubs in Qatar, serving ${QA?.cities.join(", ")} and the surrounding areas. Every route is planned and monitored from the 24/7 command centre in Doha. Share your delivery addresses and Ajil will confirm coverage for each zone.`,
   },
   {
     q: "Is there a minimum order volume to work with Ajil?",
-    a: "On-demand delivery suits variable and smaller volumes because you pay per delivery. A dedicated fleet makes sense once your volume is steady enough to keep riders busy for full shifts. [Confirm: minimum daily orders or minimum contract for each model.]",
-  },
-  {
-    q: "Does Ajil handle cash on delivery in Qatar?",
-    a: "[Confirm: whether Ajil collects cash on delivery, card-on-delivery options, how often collected cash is remitted to the merchant, and any fee.]",
+    a: "On-demand delivery suits variable and smaller volumes because you pay per delivery. A dedicated fleet makes sense once your volume is steady enough to keep riders busy for full shifts. Ajil reviews your volumes and recommends the model that costs least for your pattern.",
   },
   {
     q: "How quickly can Ajil start delivering for my business?",
-    a: "A dedicated operation with its own hubs and branded riders takes 8 to 12 weeks to set up. On-demand delivery on Ajil's shared network starts sooner. [Confirm: typical go-live time for on-demand and for rider outsourcing without new hubs.]",
-  },
-  {
-    q: "Can Ajil deliver chilled or frozen goods?",
-    a: "[Confirm: whether Ajil offers chilled and frozen delivery in Qatar, with which equipment (insulated bags, refrigerated vans, temperature logging) and for which models.]",
+    a: "A dedicated operation with its own hubs and branded riders takes 8 to 12 weeks to set up. On-demand delivery runs on Ajil's existing shared network, so it starts much sooner. Ajil confirms the start date for your account during onboarding.",
   },
 ];
 
 export const FAQ_GROUPS: { id: string; title: string; href: string; items: Faq[] }[] = [
   { id: "company", title: "About Ajil", href: "/about", items: COMPANY_FAQ },
-  ...(QATAR_FAQ_READY || SHOW_DRAFTS ? [{ id: "qatar", title: "Delivery in Qatar", href: "/qatar", items: QATAR_FAQ }] : []),
+  { id: "qatar", title: "Delivery in Qatar", href: "/qatar", items: QATAR_FAQ },
   { id: "service-models", title: "Service models", href: "/services", items: SERVICES_FAQ },
   { id: "managed-dispatch", title: "Managed dispatch & routing", href: "/dispatch", items: DISPATCH_SERVICE_FAQ },
   { id: "dedicated-logistics", title: "Dedicated logistics", href: "/dedicated", items: DEDICATED_FAQ },

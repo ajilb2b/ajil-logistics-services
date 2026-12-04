@@ -6,10 +6,10 @@ export const ramadanPeakDeliveryPlanning: Article = {
   description:
     "How to plan delivery for Ramadan and Eid in Qatar and the UAE: iftar and suhoor demand, shift planning, prayer windows, rider welfare, stock and customer comms.",
   keyword: "Ramadan delivery planning",
-  status: "draft",
+  status: "published",
   author: "Umair Naseem Khan",
-  datePublished: "2026-11-30",
-  dateModified: "2026-11-30",
+  datePublished: "2026-12-05",
+  dateModified: "2026-12-05",
   summary:
     "Ramadan delivery planning in Qatar and the UAE means rebuilding your operation around a different day: demand moves toward the hours before iftar and late into the night, shifts must follow it, routes must respect prayer windows, riders who are fasting need protected breaks, stock must be pre-positioned, and customers need honest delivery windows.",
   body: [

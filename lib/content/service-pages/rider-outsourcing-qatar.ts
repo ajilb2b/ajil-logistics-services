@@ -6,36 +6,36 @@ export const riderOutsourcingQatar: ServicePage = {
   keyword: "rider outsourcing Qatar",
   title: "Rider Outsourcing Qatar: Delivery Fleet Outsourcing",
   description:
-    "Rider outsourcing in Qatar with riders on Ajil's payroll: visas, insurance and training handled, surge capacity for peaks, and a clear basis for pricing.",
-  status: "draft",
+    "Rider outsourcing in Qatar with directly employed Ajil riders: shared or dedicated fleets, a 24/7 Doha command centre and dispatch software included.",
+  status: "published",
   h1: "Delivery rider and fleet outsourcing in Qatar",
   summary:
-    "Rider outsourcing in Qatar means a logistics partner supplies, employs and manages delivery riders for your business. Ajil Logistics Services keeps 600+ riders on its own payroll across Qatar and UAE, handles their visas, insurance and training, and runs them from a 24/7 Doha command centre, as shared capacity or a ringfenced fleet in your brand.",
+    "Rider outsourcing in Qatar means a logistics partner supplies, employs and manages delivery riders for your business. Ajil Logistics Services has 600+ riders on its own payroll, trained, insured and managed by a fleet operations team, and runs them from a 24/7 Doha command centre as shared capacity or a ringfenced fleet in your brand.",
   serviceType: "Delivery rider outsourcing",
   body: [
     {
       type: "p",
-      text: "Rider outsourcing and delivery fleet outsourcing in Qatar let a restaurant, grocery, pharmacy or e-commerce brand run delivery without building its own recruitment, HR, fleet and compliance function. This page explains how Ajil supplies and manages riders, what to check in any provider, how quickly riders can start and what drives the price.",
+      text: "Rider outsourcing and delivery fleet outsourcing in Qatar let a restaurant, grocery, pharmacy or e-commerce brand run delivery without building its own recruitment, HR, fleet and compliance function. This page explains how Ajil supplies and manages riders, what to check in any provider, how long set-up takes and what drives the price.",
     },
     { type: "h2", text: "What does rider outsourcing in Qatar include?" },
     {
       type: "p",
-      text: "Rider outsourcing in Qatar covers the riders and the operation around them: recruitment, employment, visas and insurance, training, shift scheduling, supervision and replacement of absent riders. With Ajil, every service model also includes the Ajil Dispatch platform, the rider app, customer tracking and a live operations dashboard, with no separate software fee.",
+      text: "Rider outsourcing in Qatar covers the riders and the operation around them: recruitment, employment, training, shift scheduling, supervision and cover when a rider is absent. With Ajil, every service model also includes the Ajil Dispatch platform, the rider app, customer tracking and a live operations dashboard, with no separate software fee.",
     },
     {
       type: "ul",
       items: [
-        "Riders on bikes, cars and vans, matched to your order profile.",
+        "Bike, car and van riders, matched to your order profile.",
         "Route planning and live monitoring from Ajil's 24/7 command centre in Doha.",
-        "Proof of delivery and live tracking on every order.",
-        "A fleet operations team that manages attendance, performance and replacements.",
+        "Live tracking from pickup to proof of delivery on every order.",
+        "A dedicated fleet operations team that manages riders day to day.",
         "Integration with your ordering system through the [Ajil Dispatch](/products/dispatch) API.",
       ],
     },
     { type: "h2", text: "Are Ajil riders employees or gig workers?" },
     {
       type: "p",
-      text: "Ajil riders are employees. They are on Ajil's payroll, trained, insured and managed by a dedicated fleet operations team, not engaged as gig workers or through sub-contractors. Employment is what lets a provider schedule shifts, enforce training, remove a poor performer and guarantee cover, so it is the first thing to check with any provider.",
+      text: "Ajil riders are employees. They are on Ajil's payroll, trained, insured and managed by a dedicated fleet operations team, not engaged as gig workers or through sub-contractors. Employment is what lets a provider schedule shifts, enforce training, remove a poor performer and plan cover, so it is the first thing to check with any provider.",
     },
     {
       type: "p",
@@ -52,7 +52,7 @@ export const riderOutsourcingQatar: ServicePage = {
     { type: "h2", text: "Who handles licensing, visas and compliance?" },
     {
       type: "p",
-      text: "Ajil handles employment compliance for its own riders, so your business does not hold their visas, insurance or employment paperwork. Riders join Ajil with visa support and health insurance, and Ajil's fleet operations team keeps their documents and vehicle records current. Confirm in writing which items sit with the provider before you sign with anyone.",
+      text: "With outsourced riders, employment sits with the provider rather than your business. Ajil riders are on Ajil's payroll, and Ajil's rider jobs include visa support and health insurance. Before you sign with any provider, get in writing which permits, licences, vehicle records and insurance items it holds and which, if any, stay with you.",
     },
     {
       type: "p",
@@ -62,16 +62,16 @@ export const riderOutsourcingQatar: ServicePage = {
       type: "callout",
       text: "Ask for evidence, not assurances: how riders' documents are tracked, what happens when one is about to expire, and who is liable if a rider is found working without valid cover.",
     },
-    { type: "h2", text: "How quickly can outsourced riders start?" },
+    { type: "h2", text: "How long does it take to set up outsourced riders?" },
     {
       type: "p",
-      text: "It depends on the model. Ajil's shared on-demand network across Qatar is available the day you onboard, on a pay-per-delivery basis. A dedicated, branded operation with its own riders, vehicles and hubs takes 8 to 12 weeks to design, hire and launch, depending on geographic footprint and vehicle mix.",
+      text: "It depends on the model. A dedicated, branded operation with its own riders, vehicles and hubs takes 8 to 12 weeks to design, hire and launch, depending on geographic footprint and vehicle mix. On-demand capacity runs on Ajil's existing shared network, so no new hubs are needed; the start date is agreed during onboarding.",
     },
     {
       type: "p",
       text: "Many brands use both: they start on the shared network to prove volumes and service levels, then move to a [dedicated operation](/dedicated) once demand is steady. All models sit under one Ajil master agreement, so switching does not need a new procurement process.",
     },
-    { type: "h2", text: "How are riders trained before they join your account?" },
+    { type: "h2", text: "How should riders be trained before they join your account?" },
     {
       type: "p",
       text: "Riders should be trained on road safety, your product handling rules, customer etiquette and the delivery app before their first shift on your account. Training should be repeated, not a one-off induction, and the provider should be able to show whether it worked using complaint rates, failed delivery reasons and proof-of-delivery completeness.",
@@ -80,10 +80,14 @@ export const riderOutsourcingQatar: ServicePage = {
       type: "ol",
       items: [
         "Safety: riding in heat, night riding, helmet and vehicle checks.",
-        "Product handling: temperature-sensitive goods, fragile items, payment collection and ID checks where relevant.",
+        "Product handling: fragile items, sealed packaging and ID checks where relevant.",
         "Customer contact: greeting, compound and building access, and handling a missed delivery.",
         "Technology: the rider app, proof of delivery and how to flag exceptions.",
       ],
+    },
+    {
+      type: "p",
+      text: "Agree with the provider which of these topics are covered before a rider's first shift on your account and which are refreshed later, and ask how you can raise a handling issue with a specific rider.",
     },
     { type: "h2", text: "Can outsourced riders carry your brand?" },
     {
@@ -97,11 +101,11 @@ export const riderOutsourcingQatar: ServicePage = {
     { type: "h2", text: "How does surge capacity work for Ramadan, Eid and sales?" },
     {
       type: "p",
-      text: "Surge capacity means adding riders for known peaks without paying for them all year. On Ajil's shared network you flex up during Ramadan, Eid, sales campaigns and month-end and scale down on quiet days. In a dedicated operation, the fleet is sized to your peak and Ajil's dispatch team plans extra cover ahead of time.",
+      text: "Surge capacity means adding riders for known peaks without paying for them all year. On Ajil's shared network you flex up during peaks such as Ramadan, Eid, sales campaigns and month-end, and scale down on quiet days. In a dedicated operation, peak capacity is planned with you as part of the operation design.",
     },
     {
       type: "p",
-      text: "Ajil's dispatch team plans by daypart and location, pre-positioning vehicles before peak windows and re-routing live as new orders arrive. Share your forecast early, especially for the pre-iftar rush and the last days before Eid. Our guide to [Qatar operations](/qatar) covers local factors such as prayer times and gated compounds.",
+      text: "Ajil Dispatch builds prayer times, Ramadan schedule shifts and public holiday road patterns into routing, and re-routes live as new orders arrive. Share your forecast early, especially for the pre-iftar rush and the last days before Eid. Our guide to [Qatar operations](/qatar) covers local factors such as prayer times and gated compounds.",
     },
     { type: "h2", text: "What should the SLA and replacement cover say?" },
     {
@@ -123,20 +127,20 @@ export const riderOutsourcingQatar: ServicePage = {
     },
     {
       type: "p",
-      text: "To set the targets, measure your current baseline for a few weeks: orders per rider per hour, on-time rate by time window and the share of shifts that started short. Use those numbers as the starting point for the SLA rather than generic industry figures. In a dedicated Ajil operation, a named General Manager owns these targets and reviews them with you every month.",
+      text: "To set the targets, measure your current baseline for a few weeks: orders per rider per hour, on-time rate by time window and the share of shifts that started short. Use those numbers as the starting point for the SLA rather than generic industry figures. In a dedicated Ajil operation, a named General Manager is accountable for your SLAs, with monthly review sessions.",
     },
     { type: "h2", text: "What drives the price of rider outsourcing in Qatar?" },
     {
       type: "p",
-      text: "Price follows the shape of your demand, not headcount alone. On Ajil's shared network you pay per delivery with no minimum volume. A dedicated fleet is quoted for your operation, based on how many riders you need, for which hours, on which vehicles, across which areas, and how much of it carries your brand.",
+      text: "Price follows the shape of your demand, not headcount alone. On Ajil's shared network you pay per delivery. A dedicated fleet is quoted for your operation, based on how many riders you need, for which hours, on which vehicles, across which areas, and how much of it carries your brand.",
     },
     {
       type: "table",
       caption: "What moves the cost of outsourced riders",
       head: ["Factor", "Why it matters"],
       rows: [
-        ["Service model", "Shared pay-per-delivery capacity costs nothing when idle; a ringfenced fleet is reserved for you whether or not orders arrive."],
-        ["Vehicle type", "Bikes, cars, vans and refrigerated vehicles carry different running costs and capacities."],
+        ["Service model", "Shared pay-per-delivery capacity is paid for only when orders are delivered; a ringfenced fleet is reserved for you whether or not orders arrive."],
+        ["Vehicle type", "Bikes, cars and vans carry different running costs and capacities."],
         ["Hours and shift pattern", "Late-night, split or seven-day cover needs more riders than a single daytime shift."],
         ["Coverage area", "Spread-out drops across Doha, Lusail and Al Wakra take longer than dense, clustered routes."],
         ["Branding", "Uniforms, bags and vehicle wraps add set-up cost and require a dedicated pool."],
@@ -150,7 +154,7 @@ export const riderOutsourcingQatar: ServicePage = {
     { type: "h2", text: "How do you start with Ajil?" },
     {
       type: "p",
-      text: "Start with a call with Ajil's Doha team. Bring your order volumes by hour and day, delivery areas, vehicle needs and service targets. The team models the operation, recommends shared or dedicated capacity, and then hires, trains and configures everything for launch. The team replies to new enquiries within one business day.",
+      text: "Start with a call with Ajil's Doha team. Bring your order volumes by hour and day, delivery areas, vehicle needs and service targets. The team models the operation and recommends shared or dedicated capacity. For a dedicated fleet, Ajil then hires, trains and configures the operation over the 8 to 12 week set-up.",
     },
     {
       type: "p",
@@ -168,11 +172,11 @@ export const riderOutsourcingQatar: ServicePage = {
     },
     {
       q: "Who supervises outsourced riders day to day?",
-      a: "Ajil does. A fleet operations team manages attendance, performance and replacements, and the 24/7 command centre in Doha monitors every active route. In a dedicated operation, a named General Manager is accountable for your SLAs, with monthly reviews and a single escalation path, so your team does not manage riders directly.",
+      a: "Ajil does. A dedicated fleet operations team manages the riders, and the 24/7 command centre in Doha monitors every active route. In a dedicated operation, a named General Manager is accountable for your SLAs, with monthly reviews and a single escalation path, so your team does not manage riders directly.",
     },
     {
       q: "What vehicle types can Ajil supply in Qatar?",
-      a: "Ajil plans bikes, cars, vans and refrigerated vehicles in a single dispatch plan, with limits such as volume, weight and temperature applied automatically. The right mix depends on order size, distance and product type. Food and small parcels usually suit bikes, while bulky, multi-drop or chilled deliveries need cars or vans.",
+      a: "Ajil hires bike, car and van riders, and Ajil Dispatch plans mixed vehicle types in a single plan, with limits such as volume and weight applied automatically. The right mix depends on order size, distance and product type. Food and small parcels usually suit bikes, while bulky or multi-drop deliveries need cars or vans.",
     },
     {
       q: "Do outsourced riders use our app or Ajil's?",
@@ -183,15 +187,6 @@ export const riderOutsourcingQatar: ServicePage = {
       a: "Ask each provider for cost per completed delivery at your real volumes, including peaks, and check what is excluded: failed delivery charges, waiting time, branding, replacement riders and software. Then compare employment model, replacement cover and SLA remedies. A low rate per rider can still produce a high cost per drop.",
     },
   ],
-  dateModified: "2026-12-04",
-  reviewNotes: [
-    "Confirm the 600+ riders figure (lib/company.ts) is current and whether it counts Qatar and UAE together; state the Qatar-only headcount if you want it on this page.",
-    "Confirm Ajil holds the visa/residency sponsorship, work permit, driving licence checks, vehicle registration and insurance for every rider on client accounts in Qatar, and that the fleet operations team tracks document expiry. The page states Ajil handles employment compliance and keeps documents current.",
-    "Confirm insurance scope: the site says riders are 'insured' and get health insurance. Confirm whether this includes motor/third-party and goods-in-transit cover before any wording beyond 'insured' is added.",
-    "Confirm onboarding times used: shared network 'available the day you onboard' (Home/Services) and dedicated 8 to 12 weeks (DEDICATED_FAQ). Supply a typical lead time for adding a ringfenced rider pool without hubs, if it differs.",
-    "Supply Ajil's actual replacement cover commitment (time to replace an absent rider, standby pool) so the SLA section can state Ajil's terms instead of a generic checklist.",
-    "Confirm the pricing basis: shared network is pay-per-delivery with no minimum (Home page). Confirm how dedicated rider outsourcing is priced (per rider per month, per shift, per delivery or hybrid) and whether branding assets are charged separately.",
-    "Confirm riders are trained on the topics listed (safety, product handling, payment collection, customer contact, app) before their first shift on a client account.",
-    "Confirm refrigerated vehicles are available in Qatar (Ajil Dispatch lists them as a plannable vehicle type; /dedicated shows refrigerated vans in an example).",
-  ],
+  dateModified: "2026-12-05",
+  reviewNotes: [],
 };

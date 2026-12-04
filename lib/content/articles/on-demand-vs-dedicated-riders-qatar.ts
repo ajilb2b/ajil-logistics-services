@@ -6,10 +6,10 @@ export const onDemandVsDedicatedRidersQatar: Article = {
   description:
     "On-demand vs dedicated riders in Qatar: how per-delivery and per-rider pricing work, how to find your break-even volume, and when a hybrid fleet costs less.",
   keyword: "on-demand vs dedicated riders",
-  status: "draft",
+  status: "published",
   author: "Umair Naseem Khan",
-  datePublished: "2026-12-04",
-  dateModified: "2026-12-04",
+  datePublished: "2026-12-05",
+  dateModified: "2026-12-05",
   summary:
     "On-demand riders cost less when volume is low, uneven or seasonal, because you pay only per delivery. Dedicated riders cost less when volume is high and steady enough to keep each rider busy, because a fixed monthly cost is spread over more drops. Many brands in Qatar get the lowest cost from a hybrid of both.",
   body: [
@@ -116,18 +116,11 @@ export const onDemandVsDedicatedRidersQatar: Article = {
     { type: "h2", text: "How does Ajil price on-demand and dedicated riders?" },
     {
       type: "p",
-      text: "Ajil Logistics Services offers both models in Qatar and UAE. On-demand delivery runs on Ajil's shared rider network on a pay-per-delivery basis. A dedicated operation with a ringfenced, branded fleet is quoted for your business based on the riders, hours, vehicles, areas and branding you need. Ajil Dispatch software is included with both.",
+      text: "Ajil Logistics Services offers both models in Qatar and UAE. On-demand delivery runs on Ajil's shared rider, vehicle and warehouse network on a pay-per-delivery basis. A dedicated operation is a ringfenced fleet that runs only for your business and can carry your brand. Ajil quotes it after reviewing your volumes, and Ajil Dispatch software is included with both models.",
     },
     {
       type: "p",
-      text: "Many brands start on the shared network to prove volumes, then move part or all of their deliveries to a dedicated fleet once demand is steady, under the same master agreement. Compare the models on our [services](/services) page, see how a ringfenced operation is designed on the [dedicated logistics](/dedicated) page, read about [rider outsourcing in Qatar](/rider-outsourcing-qatar), or see how [last-mile delivery in Qatar](/last-mile-delivery-qatar) works end to end.",
+      text: "Many brands start on the shared network to prove volumes, then move to a dedicated operation once demand is steady. All Ajil service models sit under one master agreement, so switching does not need a new procurement process, and a dedicated set-up takes 8 to 12 weeks. Compare the models on our [services](/services) page, see how a ringfenced operation is designed on the [dedicated logistics](/dedicated) page, read about [rider outsourcing in Qatar](/rider-outsourcing-qatar), or see how [last-mile delivery in Qatar](/last-mile-delivery-qatar) works end to end.",
     },
-  ],
-  reviewNotes: [
-    "Confirm the pricing basis stated for on-demand: Ajil's shared network is pay-per-delivery. Confirm whether there is any minimum volume or commitment; the article deliberately does not say 'no minimum' because /delivery-company-qatar flags it as unconfirmed.",
-    "Confirm how Ajil prices dedicated riders (per rider per month, per vehicle per month, per shift, per delivery or a hybrid) and whether uniforms, bags and vehicle wraps are charged separately. The article only describes per-rider/per-vehicle-month as a common market structure and says Ajil quotes dedicated operations for each business, as on /rider-outsourcing-qatar.",
-    "Confirm Ajil offers a hybrid setup (a dedicated core fleet with on-demand overflow on the shared network) and that both models sit under one master agreement, as stated on /rider-outsourcing-qatar and /last-mile-delivery-qatar.",
-    "Approve the worked example: QAR 20 per delivery, QAR 8,000 per rider-month and 500 deliveries per rider-month are invented round numbers labelled as an illustration. Check they are not close enough to real Ajil prices or rider productivity to be read as a quote, and change them if they are.",
-    "The article does not state set-up times. If Ajil wants one, confirm the 8 to 12 week dedicated setup (DEDICATED_FAQ, flagged on /rider-outsourcing-qatar) and the on-demand onboarding time before adding them.",
   ],
 };

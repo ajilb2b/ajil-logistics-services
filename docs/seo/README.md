@@ -30,7 +30,7 @@ Change a fact in `lib/company.ts` and it updates the pages, schema and `llms.txt
 
 Service pages also appear in the footer's Markets column, and the `/qatar` service cards switch their links to them. An Arabic service page in `ar-service-pages.ts` goes live only when its English page is published.
 
-The Qatar questions on `/faq` are a draft group: fill every `[Confirm: …]` in `QATAR_FAQ` (`lib/faqs.ts`), then set `QATAR_FAQ_READY = true`.
+The Qatar questions on `/faq` (`QATAR_FAQ` in `lib/faqs.ts`) use confirmed facts only. Add cash on delivery and chilled goods questions once operations confirms them.
 
 Clients named by the Ajil team (4 Dec 2026) as candidates for case studies and Google or Clutch reviews: Pronto, Fold Bakery, Al Anaam, Apparel Group, Texas Chicken, Jollibee, Burger King. None of these names is published on the site yet: get each client's written OK before naming them or showing a logo.
 
