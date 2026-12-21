@@ -52,8 +52,8 @@ export type Market = {
 };
 
 export const MARKETS: Market[] = [
-  { code: "QA", name: "Qatar", inSentence: "Qatar", slug: "qatar", live: true, hubs: 4, cities: ["Doha", "Lusail", "Al Wakra"] },
-  { code: "AE", name: "United Arab Emirates", inSentence: "the UAE", slug: "uae", live: true, hubs: 5, cities: ["Dubai", "Abu Dhabi", "Sharjah"] },
+  { code: "QA", name: "Qatar", inSentence: "Qatar", slug: "qatar", live: true, hubs: 4, cities: ["Doha", "Lusail", "Al Wakra", "Al Khor"] },
+  { code: "AE", name: "United Arab Emirates", inSentence: "the UAE", slug: "uae", live: false, cities: ["Dubai", "Abu Dhabi", "Sharjah"] },
   { code: "SA", name: "Saudi Arabia", inSentence: "Saudi Arabia", slug: "saudi-arabia", live: false, cities: ["Riyadh", "Jeddah", "Dammam"] },
   { code: "KW", name: "Kuwait", inSentence: "Kuwait", slug: "kuwait", live: false, cities: ["Kuwait City"] },
   { code: "BH", name: "Bahrain", inSentence: "Bahrain", slug: "bahrain", live: false, cities: ["Manama"] },
@@ -63,5 +63,5 @@ export const MARKETS: Market[] = [
 export const LIVE_MARKETS = MARKETS.filter((m) => m.live);
 export const TOTAL_HUBS = LIVE_MARKETS.reduce((n, m) => n + (m.hubs ?? 0), 0);
 
-/** "Qatar and UAE" style label used in copy. */
-export const LIVE_MARKETS_LABEL = "Qatar and UAE";
+/** Live-market label used in copy, e.g. "Qatar" (or "Qatar and the UAE" once more markets go live). */
+export const LIVE_MARKETS_LABEL = "Qatar";

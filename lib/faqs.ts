@@ -12,11 +12,11 @@ export const SERVICES_FAQ: Faq[] = [
   },
   {
     q: "Does Ajil operate its own riders and vehicles?",
-    a: "Yes. All Ajil riders are directly employed, not gig workers or sub-contractors. Every vehicle is managed by a dedicated fleet operations team. This is how Ajil Logistics Services can offer guaranteed SLAs across Qatar and UAE.",
+    a: "Yes. All Ajil riders are directly employed, not gig workers or sub-contractors. Every vehicle is managed by a dedicated fleet operations team. This is how Ajil Logistics Services can offer guaranteed SLAs across Qatar.",
   },
   {
     q: "Which GCC markets does Ajil operate in?",
-    a: "Ajil Logistics Services operates in Qatar and UAE. Both markets are managed from the Doha operations centre, with local logistics hubs and dedicated teams in each country.",
+    a: "Ajil Logistics Services operates in Qatar today, with 4 logistics hubs in Doha, Lusail, Al Wakra and Al Khor, all managed from the 24/7 operations centre in Doha. The UAE is the next market on Ajil's expansion roadmap.",
   },
   {
     q: "Can we start with one service model and switch to another later?",
@@ -31,7 +31,7 @@ export const SERVICES_FAQ: Faq[] = [
 export const DISPATCH_SERVICE_FAQ: Faq[] = [
   {
     q: "What is Ajil's dispatch service?",
-    a: "Ajil's dispatch service is a 24/7 command centre that plans, monitors and optimises delivery routes across your fleet using stacking logic, live re-routing and local intelligence. The operation runs from Doha with senior dispatchers managing every active route across Qatar and UAE.",
+    a: "Ajil's dispatch service is a 24/7 command centre that plans, monitors and optimises delivery routes across your fleet using stacking logic, live re-routing and local intelligence. The operation runs from Doha with senior dispatchers managing every active route across Qatar.",
   },
   {
     q: "How does route optimization reduce cost per drop?",
@@ -43,7 +43,7 @@ export const DISPATCH_SERVICE_FAQ: Faq[] = [
   },
   {
     q: "Does Ajil's dispatch cover Ramadan and public holiday scheduling?",
-    a: "Yes. Local intelligence is built into the routing engine for Qatar and UAE: prayer time windows, Ramadan schedule shifts, school zones, public holiday road patterns and gated compound access rules.",
+    a: "Yes. Local intelligence is built into the routing engine for Qatar: prayer time windows, Ramadan schedule shifts, school zones, public holiday road patterns and gated compound access rules.",
   },
   {
     q: "Can I use Ajil's dispatch service with my own riders?",
@@ -58,7 +58,7 @@ export const DEDICATED_FAQ: Faq[] = [
   },
   {
     q: "What is a dark store in logistics?",
-    a: "A dark store is a fulfilment hub closed to the public and optimised for rapid picking and dispatch. Ajil operates dark stores as micro-fulfilment nodes in high-density catchments, enabling 15-minute delivery SLAs for grocery, pharmacy and quick-commerce operators across Qatar and UAE.",
+    a: "A dark store is a fulfilment hub closed to the public and optimised for rapid picking and dispatch. Ajil operates dark stores as micro-fulfilment nodes in high-density catchments, enabling 15-minute delivery SLAs for grocery, pharmacy and quick-commerce operators across Qatar.",
   },
   {
     q: "How long does it take to set up a dedicated logistics operation?",
@@ -152,7 +152,7 @@ export const FAQ_GROUPS: { id: string; title: string; href: string; items: Faq[]
   { id: "qatar", title: "Delivery in Qatar", href: "/qatar", items: QATAR_FAQ },
   { id: "service-models", title: "Service models", href: "/services", items: SERVICES_FAQ },
   { id: "managed-dispatch", title: "Managed dispatch & routing", href: "/dispatch", items: DISPATCH_SERVICE_FAQ },
-  { id: "dedicated-logistics", title: "Dedicated logistics", href: "/dedicated", items: DEDICATED_FAQ },
+  { id: "dedicated-logistics", title: "Dedicated logistics", href: "/services?tab=dedicated#s-deck", items: DEDICATED_FAQ },
   { id: "dispatch-software", title: "Ajil Dispatch software", href: "/products/dispatch", items: DISPATCH_SOFTWARE_FAQ },
 ];
 

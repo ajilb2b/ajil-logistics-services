@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import MarketPage from "@/components/MarketPage";
 import JsonLd from "@/components/JsonLd";
-import { LIVE_MARKETS_LABEL, TOTAL_HUBS } from "@/lib/company";
+import { LIVE_MARKETS, LIVE_MARKETS_LABEL, TOTAL_HUBS } from "@/lib/company";
 import { breadcrumbSchema } from "@/lib/schema";
 import { pageMetadata } from "@/lib/seo";
 
@@ -38,7 +38,7 @@ export default function ExpandingMarketPage({ m }: { m: ExpandingMarket }) {
         heroItalic="Coming next."
         lede={`Ajil runs live operations in ${LIVE_MARKETS_LABEL} today, from our 24/7 command centre in Doha. ${m.country} is on our expansion roadmap. If you need delivery capacity in ${m.citiesText}, talk to us about launch timelines and early-partner terms.`}
         stats={[
-          { num: "2", lbl: "Live markets today" },
+          { num: String(LIVE_MARKETS.length), lbl: LIVE_MARKETS.length === 1 ? "Live market today" : "Live markets today" },
           { num: String(TOTAL_HUBS), lbl: `Hubs in ${LIVE_MARKETS_LABEL}` },
           { num: "24/7", lbl: "Doha dispatch command centre" },
           { num: "Next", lbl: `${m.country} launch` },

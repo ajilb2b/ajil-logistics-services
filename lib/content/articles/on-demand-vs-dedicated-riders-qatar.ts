@@ -9,7 +9,7 @@ export const onDemandVsDedicatedRidersQatar: Article = {
   status: "published",
   author: "Umair Naseem Khan",
   datePublished: "2026-12-05",
-  dateModified: "2026-12-05",
+  dateModified: "2026-12-20",
   summary:
     "On-demand riders cost less when volume is low, uneven or seasonal, because you pay only per delivery. Dedicated riders cost less when volume is high and steady enough to keep each rider busy, because a fixed monthly cost is spread over more drops. Many brands in Qatar get the lowest cost from a hybrid of both.",
   body: [
@@ -116,11 +116,11 @@ export const onDemandVsDedicatedRidersQatar: Article = {
     { type: "h2", text: "How does Ajil price on-demand and dedicated riders?" },
     {
       type: "p",
-      text: "Ajil Logistics Services offers both models in Qatar and UAE. On-demand delivery runs on Ajil's shared rider, vehicle and warehouse network on a pay-per-delivery basis. A dedicated operation is a ringfenced fleet that runs only for your business and can carry your brand. Ajil quotes it after reviewing your volumes, and Ajil Dispatch software is included with both models.",
+      text: "Ajil Logistics Services offers both models in Qatar. On-demand delivery runs on Ajil's shared rider, vehicle and warehouse network on a pay-per-delivery basis. A dedicated operation is a ringfenced fleet that runs only for your business and can carry your brand. Ajil quotes it after reviewing your volumes, and Ajil Dispatch software is included with both models.",
     },
     {
       type: "p",
-      text: "Many brands start on the shared network to prove volumes, then move to a dedicated operation once demand is steady. All Ajil service models sit under one master agreement, so switching does not need a new procurement process, and a dedicated set-up takes 8 to 12 weeks. Compare the models on our [services](/services) page, see how a ringfenced operation is designed on the [dedicated logistics](/dedicated) page, read about [rider outsourcing in Qatar](/rider-outsourcing-qatar), or see how [last-mile delivery in Qatar](/last-mile-delivery-qatar) works end to end.",
+      text: "Many brands start on the shared network to prove volumes, then move to a dedicated operation once demand is steady. All Ajil service models sit under one master agreement, so switching does not need a new procurement process, and a dedicated set-up takes 8 to 12 weeks. Compare the models on our [services](/services) page, see how a ringfenced operation is designed on the [dedicated logistics](/services?tab=dedicated#s-deck) page, read about [rider outsourcing in Qatar](/rider-outsourcing-qatar), or see how [last-mile delivery in Qatar](/last-mile-delivery-qatar) works end to end.",
     },
   ],
 };

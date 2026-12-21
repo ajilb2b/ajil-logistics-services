@@ -9,7 +9,7 @@ export const lastMileDeliveryCostQatar: Article = {
   status: "published",
   author: "Umair Naseem Khan",
   datePublished: "2026-12-05",
-  dateModified: "2026-12-05",
+  dateModified: "2026-12-20",
   summary:
     "Last-mile delivery cost in Qatar is driven less by the rate card than by how many drops each rider completes per shift. Order density, route stacking, failed delivery rates, peak and Ramadan demand, gated compound access and vehicle mix decide cost per drop. Improving those levers lowers cost faster than negotiating price.",
   body: [
@@ -89,7 +89,7 @@ export const lastMileDeliveryCostQatar: Article = {
     { type: "h2", text: "How Ajil helps lower cost per drop" },
     {
       type: "p",
-      text: "Ajil Logistics Services runs last-mile delivery in Qatar and UAE with directly employed riders, local hubs and a 24/7 command centre in Doha that plans and monitors every active route. Brands can use the shared network on a pay-per-delivery basis or run a ringfenced fleet, and both include route optimization with stacking and local rules built in.",
+      text: "Ajil Logistics Services runs last-mile delivery in Qatar with directly employed riders, local hubs and a 24/7 command centre in Doha that plans and monitors every active route. Brands can use the shared network on a pay-per-delivery basis or run a ringfenced fleet, and both include route optimization with stacking and local rules built in.",
     },
     {
       type: "p",

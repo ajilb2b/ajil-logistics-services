@@ -101,7 +101,7 @@ export const lastMileDeliveryQatar: ServicePage = {
     },
     {
       type: "p",
-      text: "Many businesses start on-demand to test the network and move to dedicated as volume grows, under the same master agreement. The [services](/services) page compares all four service models, and the [dedicated logistics](/dedicated) page explains how a ringfenced operation is designed. For help choosing, see [on-demand vs dedicated riders](/insights/on-demand-vs-dedicated-riders-qatar).",
+      text: "Many businesses start on-demand to test the network and move to dedicated as volume grows, under the same master agreement. The [services](/services) page compares all four service models, and the [dedicated logistics](/services?tab=dedicated#s-deck) page explains how a ringfenced operation is designed. For help choosing, see [on-demand vs dedicated riders](/insights/on-demand-vs-dedicated-riders-qatar).",
     },
     {
       type: "callout",

@@ -69,7 +69,7 @@ export const riderOutsourcingQatar: ServicePage = {
     },
     {
       type: "p",
-      text: "Many brands use both: they start on the shared network to prove volumes and service levels, then move to a [dedicated operation](/dedicated) once demand is steady. All models sit under one Ajil master agreement, so switching does not need a new procurement process.",
+      text: "Many brands use both: they start on the shared network to prove volumes and service levels, then move to a [dedicated operation](/services?tab=dedicated#s-deck) once demand is steady. All models sit under one Ajil master agreement, so switching does not need a new procurement process.",
     },
     { type: "h2", text: "How should riders be trained before they join your account?" },
     {

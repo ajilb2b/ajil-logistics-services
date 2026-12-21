@@ -9,7 +9,7 @@ export const logisticsCompaniesQatar: Article = {
   status: "draft",
   author: "Umair Naseem Khan",
   datePublished: "2026-12-04",
-  dateModified: "2026-12-04",
+  dateModified: "2026-12-20",
   summary:
     "Logistics companies in Qatar fall into six groups: global freight forwarders and 3PLs, Qatari national logistics groups, express couriers and the postal service, delivery apps, last-mile rider outsourcing and fleet providers, and delivery software vendors. The right choice depends on what you move, how far, how often and who owns the customer.",
   body: [
@@ -76,7 +76,7 @@ export const logisticsCompaniesQatar: Article = {
       items: [
         "DigiRoute: offices in Doha and Dubai, offering last-mile delivery, rider outsourcing and fleet management, with its own dispatch platform.",
         "Al Barqiya Logistics: motorbike delivery, rider recruitment and fleet operations in Doha.",
-        "Ajil Logistics Services: founded in Doha in 2023, supplying directly employed riders in Qatar and UAE as shared pay-per-delivery capacity or as a ringfenced fleet for one brand.",
+        "Ajil Logistics Services: founded in Doha in 2023, supplying directly employed riders in Qatar as shared pay-per-delivery capacity or as a ringfenced fleet for one brand.",
         "RyderX: rider fleets on bikes and cars for delivery platforms in Qatar.",
         "Optimum: last-mile, food and corporate delivery in Qatar.",
       ],
@@ -140,7 +140,7 @@ export const logisticsCompaniesQatar: Article = {
   reviewNotes: [
     "Verify each named company's description against its current website or public profile, and confirm the list is current (no company has closed, rebranded, merged or left Qatar): DHL, DSV, Aramex, GAC, GWC, Milaha, Qatar Airways Cargo, DHL Express, UPS, FedEx, Qatar Post, Talabat, Snoonu, Keeta, Rafeeq, Deliveroo, DigiRoute (including the LiveDispatch product name), Al Barqiya Logistics, RyderX, Optimum, Onfleet, Bringg and Locus. Remove any company whose description cannot be confirmed.",
     "Legal and brand sign-off is needed before publishing on naming competitors and their products in an Ajil-published guide, including the disclosure callout wording.",
-    "Confirm the Ajil description in the rider outsourcing section: directly employed riders in Qatar and UAE, offered as shared pay-per-delivery capacity or a ringfenced fleet. It deliberately omits the 600+ rider figure, whose scope is still flagged on the service pages.",
+    "Confirm the Ajil description in the rider outsourcing section: directly employed riders in Qatar, offered as shared pay-per-delivery capacity or a ringfenced fleet. It deliberately omits the 600+ rider figure, whose scope is still flagged on the service pages.",
     "Confirm Ajil Dispatch is sold as a standalone licence to operators running their own fleets in Qatar today (stated on /services), so it belongs in the software category.",
   ],
 };

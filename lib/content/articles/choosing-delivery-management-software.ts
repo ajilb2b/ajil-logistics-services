@@ -9,7 +9,7 @@ export const choosingDeliveryManagementSoftware: Article = {
   status: "draft",
   author: "Umair Naseem Khan",
   datePublished: "2026-11-30",
-  dateModified: "2026-11-30",
+  dateModified: "2026-12-20",
   summary:
     "Good delivery management software plans and stacks routes, re-routes live when conditions change, gives riders a reliable app, shows customers accurate tracking, captures proof of delivery and connects to your systems through APIs and webhooks. Before buying, also check multi-hub support, white-labelling, where your data is stored and how pricing scales with volume.",
   body: [
@@ -89,7 +89,7 @@ export const choosingDeliveryManagementSoftware: Article = {
     { type: "h2", text: "Try Ajil Dispatch" },
     {
       type: "p",
-      text: "[Ajil Dispatch](/products/dispatch) is the platform Ajil uses to plan and monitor routes across Qatar and UAE. It includes route optimization with order stacking, live re-routing, a rider app, customer tracking, proof of delivery and an open API with webhooks. Production data is stored in regional cloud infrastructure, and white-label options are available.",
+      text: "[Ajil Dispatch](/products/dispatch) is the platform Ajil uses to plan and monitor routes across Qatar. It includes route optimization with order stacking, live re-routing, a rider app, customer tracking, proof of delivery and an open API with webhooks. Production data is stored in regional cloud infrastructure, and white-label options are available.",
     },
     {
       type: "p",
