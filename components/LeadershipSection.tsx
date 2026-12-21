@@ -50,7 +50,7 @@ export default function LeadershipSection({ headingLevel = "h2" }: { headingLeve
         <div className="leadership-grid" style={{ marginTop: 16 }}>
           {rest.map((l) => (
             <div key={l.name} style={{ display: "flex", alignItems: "center", gap: 16, padding: 24, border: "1px solid var(--ink-line)", borderRadius: 8 }}>
-              <div style={{ width: 44, height: 44, borderRadius: 8, background: "var(--ink)", display: "flex", alignItems: "center", justifyContent: "center", color: "#fff", fontWeight: 700, fontSize: 13, flexShrink: 0, fontFamily: "var(--font-jetbrains),monospace", letterSpacing: "0.05em" }}>
+              <div style={{ width: 44, height: 44, borderRadius: 8, background: "var(--ink)", display: "flex", alignItems: "center", justifyContent: "center", color: "#fff", fontWeight: 700, fontSize: 13, flexShrink: 0, fontFamily: "var(--font-geist-mono),monospace", letterSpacing: "0.05em" }}>
                 {l.initials}
               </div>
               <div>
@@ -71,7 +71,7 @@ export default function LeadershipSection({ headingLevel = "h2" }: { headingLeve
         .ab-ceo-name { font-size: clamp(22px, 2.5vw, 32px); font-weight: 700; letter-spacing: -.03em; color: var(--ink); margin-bottom: 12px; line-height: 1.1; }
         .ab-ceo-bio { font-size: 15px; color: var(--muted); line-height: 1.65; max-width: 48ch; margin-bottom: 20px; }
         .ab-ceo-track { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 28px; }
-        .ab-ceo-chip { font-family: var(--font-jetbrains),monospace; font-size: 10px; padding: 3px 10px; border-radius: 4px; border: 1px solid var(--ink-line); color: var(--muted); text-transform: uppercase; letter-spacing: .06em; }
+        .ab-ceo-chip { font-family: var(--font-geist-mono),monospace; font-size: 10px; padding: 3px 10px; border-radius: 4px; border: 1px solid var(--ink-line); color: var(--muted); text-transform: uppercase; letter-spacing: .06em; }
         .ab-ceo-link { display: inline-flex; align-items: center; gap: 6px; font-size: 16px; font-weight: 400; font-family: var(--font-instrument), serif; font-style: italic; color: #2D2BE0; }
         .leadership-grid { display: grid; grid-template-columns: repeat(2,1fr); gap: 16px; }
         @media (max-width: 640px) { .ab-ceo-card { flex-direction: column; } .ab-ceo-photo-wrap { width: 100%; min-height: 240px; } .ab-ceo-body { padding: 28px 24px; } }

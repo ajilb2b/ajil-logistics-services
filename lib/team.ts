@@ -26,7 +26,7 @@ export const TEAM: TeamMember[] = [
     name: "Kalam Rabbani",
     initials: "KR",
     role: "Operations Incharge",
-    summary: "Oversees fleet, warehouse and dispatch operations for Ajil Logistics Services across Qatar and UAE.",
+    summary: "Oversees fleet, warehouse and dispatch operations for Ajil Logistics Services across Qatar.",
   },
   {
     name: "Abdullah Rao",

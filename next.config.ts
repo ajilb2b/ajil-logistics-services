@@ -24,8 +24,12 @@ const nextConfig: NextConfig = {
 
   async redirects() {
     return [
-      // Old duplicate of /dedicated; permanent so link equity consolidates on the canonical page.
-      { source: "/services/dedicated", destination: "/dedicated", permanent: true },
+      // The redesign folds these pages into sections of others; permanent so links and rankings carry over.
+      { source: "/services/dedicated", destination: "/services?tab=dedicated#s-deck", permanent: true },
+      { source: "/dedicated", destination: "/services?tab=dedicated#s-deck", permanent: true },
+      { source: "/trust-security", destination: "/why#s-trust", permanent: true },
+      { source: "/careers", destination: "/join#s-careers", permanent: true },
+      { source: "/partner-programme", destination: "/join#s-partners", permanent: true },
     ];
   },
 
@@ -35,16 +39,11 @@ const nextConfig: NextConfig = {
         source: "/(.*)",
         headers: securityHeaders,
       },
-      {
-        // Long-lived cache for hashed static assets
-        source: "/_next/static/(.*)",
-        headers: [
-          {
-            key: "Cache-Control",
-            value: "public, max-age=31536000, immutable",
-          },
-        ],
-      },
+      // Long-lived cache for hashed static assets. Production only: dev serves changing files under
+      // stable names, and an immutable header there pins stale CSS in the browser.
+      ...(process.env.NODE_ENV === "production"
+        ? [{ source: "/_next/static/(.*)", headers: [{ key: "Cache-Control", value: "public, max-age=31536000, immutable" }] }]
+        : []),
       {
         // Cache public images / fonts for 30 days
         source: "/(.*\\.(?:png|jpg|jpeg|webp|avif|gif|svg|ico|woff|woff2))",

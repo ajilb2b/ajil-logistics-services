@@ -9,7 +9,7 @@ export const quickCommerceLogisticsUae: Article = {
   status: "draft",
   author: "Umair Naseem Khan",
   datePublished: "2026-11-30",
-  dateModified: "2026-11-30",
+  dateModified: "2026-12-20",
   summary:
     "Quick commerce logistics in the UAE depends on short delivery radii from dense dark stores, a shared rider pool sized to peak hours, careful order batching that protects the promise time, and planning for summer heat. Software that sees orders, riders and stock in real time ties these together across Dubai, Abu Dhabi and Sharjah.",
   body: [
@@ -92,14 +92,14 @@ export const quickCommerceLogisticsUae: Article = {
       type: "p",
       text: "The parts must share data in real time. If the dispatch engine cannot see which orders are packed, it assigns riders too early. If the dashboard cannot see rider locations, supervisors react after orders are already late. When comparing tools, test them with your own peak-hour data and watch how they handle a sudden spike or a rider dropping out. For a reference point, see how [Ajil Dispatch](/products/dispatch) handles order stacking and live re-routing.",
     },
-    { type: "h2", text: "How Ajil supports quick commerce in the UAE" },
+    { type: "h2", text: "How Ajil can support quick commerce in the UAE" },
     {
       type: "p",
-      text: "Ajil Logistics Services operates in the UAE and Qatar, with 5 hubs across Dubai, Abu Dhabi and Sharjah and 600+ directly employed riders across both markets. Ajil operates dark stores as micro-fulfilment nodes in high-density catchments and runs every route from a 24/7 command centre in Doha.",
+      text: "Ajil Logistics Services runs live operations in Qatar today, with 4 hubs, 600+ directly employed riders and dark stores operated as micro-fulfilment nodes in high-density catchments, all run from a 24/7 command centre in Doha. The UAE is the next market on Ajil's expansion roadmap, and Ajil Dispatch software is available now for operators running their own UAE fleet.",
     },
     {
       type: "p",
-      text: "See our [UAE operations](/uae), how a [dedicated logistics](/dedicated) setup works for quick commerce, or [contact us](/contact) to plan your network.",
+      text: "See our [UAE expansion plans](/uae), how a [dedicated logistics](/services?tab=dedicated#s-deck) setup works for quick commerce, or [contact us](/contact) to plan your network.",
     },
   ],
 };

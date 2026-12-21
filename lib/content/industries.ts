@@ -10,7 +10,7 @@ const ALL: Industry[] = [
     description: "Grocery delivery partner in Qatar: dark stores, directly employed riders and dispatch software for grocery and quick-commerce brands, run from Doha.",
     status: "published",
     summary:
-      "Ajil is a grocery delivery partner in Qatar, running grocery and quick-commerce delivery with directly employed riders, dark store hubs in target catchments for dedicated operations, and dispatch software that stacks orders by delivery window, vehicle capacity and SLA priority. Brands can use our shared network, a dedicated operation in their own branding, or both, and the same model runs in the UAE.",
+      "Ajil is a grocery delivery partner in Qatar, running grocery and quick-commerce delivery with directly employed riders, dark store hubs in target catchments for dedicated operations, and dispatch software that stacks orders by delivery window, vehicle capacity and SLA priority. Brands can use our shared network, a dedicated operation in their own branding, or both.",
     body: [
       { type: "h2", text: "What makes quick-commerce logistics hard?" },
       { type: "p", text: "Short delivery promises leave almost no slack. Every minute lost to picking, rider wait time or a wrong address comes straight out of the SLA, and demand swings sharply by hour, weather and season." },
@@ -22,7 +22,7 @@ const ALL: Industry[] = [
       ] },
       { type: "h2", text: "How Ajil runs it" },
       { type: "ul", items: [
-        "In a dedicated operation, dark store hubs in your target catchments. See [dedicated logistics](/dedicated).",
+        "In a dedicated operation, dark store hubs in your target catchments. See [dedicated logistics](/services?tab=dedicated#s-deck).",
         "Riders on Ajil's payroll, trained and insured, with on-demand capacity you can flex up during peaks.",
         "[Ajil Dispatch](/products/dispatch) stacking logic that bundles orders by time window, vehicle capacity and SLA priority.",
         "A 24/7 command centre in Doha monitoring every active route and handling exceptions.",
@@ -38,7 +38,7 @@ const ALL: Industry[] = [
     description: "Restaurant delivery fleets in Qatar: branded, directly employed riders for restaurant chains and cloud kitchens, with dispatch timed to the kitchen.",
     status: "published",
     summary:
-      "Ajil gives restaurant chains and cloud kitchens in Qatar their own restaurant delivery fleet without hiring riders directly: riders in your uniform, routes planned by delivery window and re-routed live, and a 24/7 Doha command centre that monitors every active route. The same service runs in the UAE.",
+      "Ajil gives restaurant chains and cloud kitchens in Qatar their own restaurant delivery fleet without hiring riders directly: riders in your uniform, routes planned by delivery window and re-routed live, and a 24/7 Doha command centre that monitors every active route.",
     body: [
       { type: "h2", text: "Why do restaurants outsource their delivery fleet?" },
       { type: "p", text: "Running riders in-house means recruitment, visas, insurance, vehicles and round-the-clock supervision. Aggregator fleets solve that but put someone else's brand between you and your customer. A dedicated outsourced fleet keeps your brand on the doorstep while Ajil carries the operational load." },
@@ -50,7 +50,7 @@ const ALL: Industry[] = [
         "Integration with your ordering system through the [Ajil Dispatch](/products/dispatch) API.",
       ] },
       { type: "h2", text: "Getting started" },
-      { type: "p", text: "A common approach is to start with a few branches in one city and expand once service levels are proven. Read how [dedicated logistics](/dedicated) works or [talk to us](/contact)." },
+      { type: "p", text: "A common approach is to start with a few branches in one city and expand once service levels are proven. Read how [dedicated logistics](/services?tab=dedicated#s-deck) works or [talk to us](/contact)." },
     ],
   },
   {
@@ -60,7 +60,7 @@ const ALL: Industry[] = [
     description: "Pharmacy delivery partner in Qatar: trained, directly employed riders, live tracking and proof of delivery for pharmacies and healthcare brands.",
     status: "published",
     summary:
-      "Ajil is a pharmacy delivery partner in Qatar, delivering for pharmacies and healthcare brands with trained, directly employed riders, proof of delivery on every order, and live tracking. Handling rules for sensitive or regulated products are agreed at onboarding, and the same service runs in the UAE.",
+      "Ajil is a pharmacy delivery partner in Qatar, delivering for pharmacies and healthcare brands with trained, directly employed riders, proof of delivery on every order, and live tracking. Handling rules for sensitive or regulated products are agreed at onboarding.",
     body: [
       { type: "h2", text: "What do pharmacies need from a delivery partner?" },
       { type: "p", text: "Accuracy and accountability matter more than raw speed. Every order needs a clear chain of custody, a verified handover and fast resolution when something goes wrong." },
@@ -70,7 +70,7 @@ const ALL: Industry[] = [
                 "Clear escalation when a customer is unavailable or an address is wrong.",
       ] },
       { type: "h2", text: "How Ajil supports healthcare delivery" },
-      { type: "p", text: "Orders flow into [Ajil Dispatch](/products/dispatch), where routes are planned and monitored by our 24/7 Doha command centre. Brands with steady volumes can run a ringfenced [dedicated operation](/dedicated) with riders assigned only to them." },
+      { type: "p", text: "Orders flow into [Ajil Dispatch](/products/dispatch), where routes are planned and monitored by our 24/7 Doha command centre. Brands with steady volumes can run a ringfenced [dedicated operation](/services?tab=dedicated#s-deck) with riders assigned only to them." },
       { type: "callout", text: "Regulated products have specific rules on storage and handover. Confirm the requirements for your products with the relevant authority, and agree with any delivery partner how its operation will meet them." },
     ],
   },
@@ -108,7 +108,7 @@ const ALL: Industry[] = [
       { type: "p", text: "Ajil offers four service models under one master agreement, and you can move between them without a new procurement process. Software is included in every model." },
       { type: "ul", items: [
         "On-demand: pay per delivery on Ajil's shared rider, vehicle and warehouse network. Suits new stores, variable volume and sale peaks.",
-        "Dedicated: a ringfenced operation with riders in your uniform and a dedicated warehouse footprint. Suits steady volume and brands that want the doorstep experience to carry their name. See [dedicated logistics](/dedicated).",
+        "Dedicated: a ringfenced operation with riders in your uniform and a dedicated warehouse footprint. Suits steady volume and brands that want the doorstep experience to carry their name. See [dedicated logistics](/services?tab=dedicated#s-deck).",
         "Fully managed: Ajil runs the whole logistics function, with a single accountable leadership team reporting against the KPIs you set.",
         "Software only: license the Ajil platform and run it with your own riders and warehouse.",
       ] },
@@ -119,10 +119,10 @@ const ALL: Industry[] = [
     slug: "fashion-retail",
     name: "Fashion & Retail",
     title: "Fashion & Retail E-commerce Delivery",
-    description: "Scheduled and same-day delivery, returns and branded riders for fashion and retail e-commerce in Qatar and UAE.",
+    description: "Scheduled and same-day delivery, returns and branded riders for fashion and retail e-commerce in Qatar.",
     status: "draft",
     summary:
-      "Ajil handles e-commerce delivery for fashion and retail brands in Qatar and UAE: scheduled and same-day slots, returns collection, branded riders for premium customers, and warehouse space in our hubs. One contract covers software, riders and storage.",
+      "Ajil handles e-commerce delivery for fashion and retail brands in Qatar: scheduled and same-day slots, returns collection, branded riders for premium customers, and warehouse space in our hubs. One contract covers software, riders and storage.",
     body: [
       { type: "h2", text: "What retail brands need from last-mile delivery" },
       { type: "ul", items: [
@@ -134,17 +134,17 @@ const ALL: Industry[] = [
       { type: "h2", text: "How Ajil delivers for retail" },
       { type: "p", text: "Brands can use our shared on-demand network for flexible volume, or a dedicated operation with riders in their own branding. Stock can sit in Ajil hubs close to customers. Compare the options on [service models](/services)." },
       { type: "h2", text: "Where we operate" },
-      { type: "p", text: "Ajil covers the main commercial areas of [Qatar](/qatar) and the [UAE](/uae), run from our 24/7 command centre in Doha." },
+      { type: "p", text: "Ajil covers the main commercial areas of [Qatar](/qatar), run from our 24/7 command centre in Doha. The [UAE](/uae) is the next market on our expansion roadmap." },
     ],
   },
   {
     slug: "b2b-distribution",
     name: "B2B Distribution",
     title: "B2B Distribution & Route Optimization",
-    description: "Route-optimized B2B distribution in Qatar and UAE: multi-drop van routes, delivery windows, proof of delivery and live tracking.",
+    description: "Route-optimized B2B distribution in Qatar: multi-drop van routes, delivery windows, proof of delivery and live tracking.",
     status: "draft",
     summary:
-      "Ajil plans and runs B2B distribution routes in Qatar and UAE for suppliers delivering to shops, restaurants and offices. Routes are optimized around delivery windows, road patterns and prayer times, with proof of delivery and live tracking for every drop.",
+      "Ajil plans and runs B2B distribution routes in Qatar for suppliers delivering to shops, restaurants and offices. Routes are optimized around delivery windows, road patterns and prayer times, with proof of delivery and live tracking for every drop.",
     body: [
       { type: "h2", text: "Why route optimization matters in B2B" },
       { type: "p", text: "B2B routes have many drops per vehicle, fixed receiving windows and customers who notice every late arrival. Better sequencing means more drops per shift with the same fleet." },

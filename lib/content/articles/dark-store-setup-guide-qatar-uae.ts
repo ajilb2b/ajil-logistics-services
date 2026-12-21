@@ -9,7 +9,7 @@ export const darkStoreSetupGuideQatarUae: Article = {
   status: "draft",
   author: "Umair Naseem Khan",
   datePublished: "2026-11-30",
-  dateModified: "2026-11-30",
+  dateModified: "2026-12-20",
   summary:
     "Setting up a dark store in Qatar starts with the catchment: where your orders are and how fast you promise to deliver. From there, choose a site with good road access, design ambient, chilled and frozen zones around your best-selling range, staff pickers and riders to demand, connect dispatch, and launch against a clear SLA.",
   body: [
@@ -87,11 +87,11 @@ export const darkStoreSetupGuideQatarUae: Article = {
     { type: "h2", text: "How Ajil helps launch dark stores" },
     {
       type: "p",
-      text: "Ajil Logistics Services operates dark stores as micro-fulfilment nodes in high-density catchments across Qatar and UAE. Through [Dedicated Logistics](/dedicated), Ajil can design the network, source the dark store footprint, hire and manage riders, and run the operation under your brand, with routes monitored from a 24/7 command centre in Doha.",
+      text: "Ajil Logistics Services operates dark stores as micro-fulfilment nodes in high-density catchments across Qatar. Through [Dedicated Logistics](/services?tab=dedicated#s-deck), Ajil can design the network, source the dark store footprint, hire and manage riders, and run the operation under your brand, with routes monitored from a 24/7 command centre in Doha.",
     },
     {
       type: "p",
-      text: "Learn about our coverage in [Qatar](/qatar) and the [UAE](/uae), or [contact us](/contact) to plan your first site.",
+      text: "Learn about our coverage in [Qatar](/qatar) and our [UAE](/uae) expansion plans, or [contact us](/contact) to plan your first site.",
     },
   ],
 };

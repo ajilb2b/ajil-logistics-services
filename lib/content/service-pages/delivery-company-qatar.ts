@@ -12,7 +12,7 @@ export const deliveryCompanyQatar: ServicePage = {
   summary:
     "Choosing a delivery company in Qatar comes down to three things: who employs the riders, whether the fleet suits your orders, and which service model fits your volume. Ajil Logistics Services offers software, on-demand, dedicated and fully managed delivery from Doha, with directly employed riders and a 24/7 command centre.",
   serviceType: "Delivery service",
-  dateModified: "2026-12-05",
+  dateModified: "2026-12-20",
   body: [
     {
       type: "p",
@@ -37,7 +37,7 @@ export const deliveryCompanyQatar: ServicePage = {
     { type: "h2", text: "Which businesses does Ajil deliver for?" },
     {
       type: "p",
-      text: "Ajil provides last-mile delivery, dispatch software, dedicated fleets and fully managed logistics for e-commerce, grocery, quick-commerce and restaurant brands in Qatar and UAE. Each type of business needs something different from a delivery partner, so the right setup starts from your order profile rather than a standard package.",
+      text: "Ajil provides last-mile delivery, dispatch software, dedicated fleets and fully managed logistics for e-commerce, grocery, quick-commerce and restaurant brands in Qatar. Each type of business needs something different from a delivery partner, so the right setup starts from your order profile rather than a standard package.",
     },
     {
       type: "table",
@@ -96,7 +96,7 @@ export const deliveryCompanyQatar: ServicePage = {
     },
     {
       type: "p",
-      text: "Most businesses start on-demand to test the network, then move to dedicated or fully managed as volume grows. See the full [service models](/services) page, how a [dedicated logistics](/dedicated) operation is set up, or the [Ajil Dispatch](/products/dispatch) software and its plans. For warehousing and fulfilment as well as delivery, see [3PL in Qatar](/3pl-qatar).",
+      text: "Most businesses start on-demand to test the network, then move to dedicated or fully managed as volume grows. See the full [service models](/services) page, how a [dedicated logistics](/services?tab=dedicated#s-deck) operation is set up, or the [Ajil Dispatch](/products/dispatch) software and its plans. For warehousing and fulfilment as well as delivery, see [3PL in Qatar](/3pl-qatar).",
     },
     { type: "h2", text: "How do you choose the right model for your business?" },
     {
@@ -123,7 +123,7 @@ export const deliveryCompanyQatar: ServicePage = {
     },
     {
       type: "p",
-      text: "Ajil runs 9 logistics hubs: 4 in Qatar, where it operates in Doha, Lusail and Al Wakra, and 5 in the UAE. For faster windows see [same-day delivery in Doha](/same-day-delivery-doha), read the [FAQ](/faq), or [talk to our Doha team](/contact) about your volumes and SLA targets.",
+      text: "Ajil runs 4 logistics hubs in Qatar, in Doha, Lusail, Al Wakra and Al Khor. For faster windows see [same-day delivery in Doha](/same-day-delivery-doha), read the [FAQ](/faq), or [talk to our Doha team](/contact) about your volumes and SLA targets.",
     },
   ],
   faq: [

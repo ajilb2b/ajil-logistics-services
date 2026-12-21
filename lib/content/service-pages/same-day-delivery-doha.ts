@@ -117,7 +117,7 @@ export const sameDayDeliveryDoha: ServicePage = {
     },
     {
       type: "p",
-      text: "Brands with steady, high volume can later move to a [dedicated operation](/dedicated) with branded riders, under the same Ajil master agreement; a dedicated set-up takes 8 to 12 weeks. [Talk to our Doha team](/contact). For the wider picture, see [last-mile delivery in Qatar](/last-mile-delivery-qatar), [choosing a delivery company in Qatar](/delivery-company-qatar) or our [service models](/services).",
+      text: "Brands with steady, high volume can later move to a [dedicated operation](/services?tab=dedicated#s-deck) with branded riders, under the same Ajil master agreement; a dedicated set-up takes 8 to 12 weeks. [Talk to our Doha team](/contact). For the wider picture, see [last-mile delivery in Qatar](/last-mile-delivery-qatar), [choosing a delivery company in Qatar](/delivery-company-qatar) or our [service models](/services).",
     },
   ],
   faq: [

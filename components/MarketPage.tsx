@@ -1,5 +1,3 @@
-import Nav from "@/components/Nav";
-import Footer from "@/components/Footer";
 import Link from "next/link";
 
 interface Zone { city: string; name: string; }
@@ -30,10 +28,9 @@ export interface MarketPageProps {
 export default function MarketPage(p: MarketPageProps) {
   return (
     <>
-      <Nav />
 
       {/* Breadcrumb */}
-      <div style={{ padding: "24px 0", borderBottom: "1px solid var(--ink-line)", fontFamily: "var(--font-jetbrains),monospace", fontSize: 11, color: "var(--text-muted)", textTransform: "uppercase", letterSpacing: "0.12em" }}>
+      <div style={{ padding: "24px 0", borderBottom: "1px solid var(--ink-line)", fontFamily: "var(--font-geist-mono),monospace", fontSize: 11, color: "var(--text-muted)", textTransform: "uppercase", letterSpacing: "0.12em" }}>
         <div className="mkt-container">
           <Link href="/" style={{ color: "var(--text-muted)" }} className="mkt-bc-link">Home</Link>
           <span style={{ margin: "0 10px", color: "var(--text-faint)" }}>/</span>
@@ -158,7 +155,6 @@ export default function MarketPage(p: MarketPageProps) {
         </div>
       </section>
 
-      <Footer />
 
       <style>{`
         .mkt-container { max-width: 1380px; margin: 0 auto; padding: 0 40px; }
@@ -168,12 +164,12 @@ export default function MarketPage(p: MarketPageProps) {
         .mkt-lede { font-size: clamp(15px,1.3vw,18px); color: var(--muted); max-width: 62ch; line-height: 1.7; margin-bottom: 40px; }
         .mkt-stats { display: flex; gap: 40px; flex-wrap: wrap; padding-top: 32px; border-top: 1px solid var(--line); }
         .mkt-stat-num { font-size: 28px; font-weight: 700; color: var(--ink); letter-spacing: -0.02em; line-height: 1; }
-        .mkt-stat-lbl { font-family: var(--font-jetbrains),monospace; font-size: 10px; color: var(--muted); text-transform: uppercase; letter-spacing: 0.1em; margin-top: 5px; }
+        .mkt-stat-lbl { font-family: var(--font-geist-mono),monospace; font-size: 10px; color: var(--muted); text-transform: uppercase; letter-spacing: 0.1em; margin-top: 5px; }
         .mkt-section-tag { font-family: var(--font-instrument), serif; font-style: italic; font-weight: 400; font-size: 14px; color: rgba(27,26,104,.42); letter-spacing: .01em; margin-bottom: 16px; display: block; }
         .mkt-h2 { font-size: clamp(24px,3.2vw,40px); line-height: 1.1; letter-spacing: -0.03em; font-weight: 600; color: var(--ink); margin-bottom: 24px; }
         .mkt-zones { display: grid; grid-template-columns: repeat(4,1fr); gap: 1px; background: var(--line); border: 1px solid var(--line-strong); border-radius: 10px; overflow: hidden; }
         .mkt-zone { background: #fff; padding: 20px 22px; }
-        .mkt-zone-city { font-family: var(--font-jetbrains),monospace; font-size: 9px; color: var(--muted); text-transform: uppercase; letter-spacing: 0.12em; margin-bottom: 5px; }
+        .mkt-zone-city { font-family: var(--font-geist-mono),monospace; font-size: 9px; color: var(--muted); text-transform: uppercase; letter-spacing: 0.12em; margin-bottom: 5px; }
         .mkt-zone-name { font-size: 15px; font-weight: 500; color: var(--ink); }
         .mkt-services { display: grid; grid-template-columns: repeat(2,1fr); gap: 20px; }
         .mkt-svc-card { padding: 28px 32px; border: 1px solid var(--line-strong); border-radius: 10px; background: #fff; transition: border-color .2s ease; display: block; }

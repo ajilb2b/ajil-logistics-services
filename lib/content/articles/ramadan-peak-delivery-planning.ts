@@ -9,7 +9,7 @@ export const ramadanPeakDeliveryPlanning: Article = {
   status: "published",
   author: "Umair Naseem Khan",
   datePublished: "2026-12-05",
-  dateModified: "2026-12-05",
+  dateModified: "2026-12-20",
   summary:
     "Ramadan delivery planning in Qatar and the UAE means rebuilding your operation around a different day: demand moves toward the hours before iftar and late into the night, shifts must follow it, routes must respect prayer windows, riders who are fasting need protected breaks, stock must be pre-positioned, and customers need honest delivery windows.",
   body: [
@@ -100,7 +100,7 @@ export const ramadanPeakDeliveryPlanning: Article = {
     { type: "h2", text: "How Ajil plans for Ramadan" },
     {
       type: "p",
-      text: "Ajil Logistics Services operates across Qatar and UAE with directly employed riders and a 24/7 command centre in Doha. Ramadan schedule shifts, prayer time windows and public holiday road patterns are built into the routing engine in [Ajil Dispatch](/products/dispatch).",
+      text: "Ajil Logistics Services operates across Qatar with directly employed riders and a 24/7 command centre in Doha. Ramadan schedule shifts, prayer time windows and public holiday road patterns are built into the routing engine in [Ajil Dispatch](/products/dispatch).",
     },
     {
       type: "p",

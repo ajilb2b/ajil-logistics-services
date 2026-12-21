@@ -9,7 +9,7 @@ export const reduceFailedDeliveries: Article = {
   status: "draft",
   author: "Umair Naseem Khan",
   datePublished: "2026-11-30",
-  dateModified: "2026-11-30",
+  dateModified: "2026-12-20",
   summary:
     "To reduce failed deliveries, fix the causes before the rider sets out: capture precise locations and contact details at checkout, confirm the delivery window with the customer, keep them updated in real time, give riders clear proof of delivery steps, and handle exceptions live from dispatch instead of returning orders to the hub.",
   body: [
@@ -96,7 +96,7 @@ export const reduceFailedDeliveries: Article = {
     { type: "h2", text: "How Ajil reduces failed deliveries" },
     {
       type: "p",
-      text: "Ajil Logistics Services runs last-mile delivery across Qatar and UAE with directly employed, trained riders and a 24/7 command centre in Doha that monitors every active route and handles exceptions in real time. Customer tracking, proof of delivery and route optimization are included in every service model.",
+      text: "Ajil Logistics Services runs last-mile delivery across Qatar with directly employed, trained riders and a 24/7 command centre in Doha that monitors every active route and handles exceptions in real time. Customer tracking, proof of delivery and route optimization are included in every service model.",
     },
     {
       type: "p",

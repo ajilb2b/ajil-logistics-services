@@ -9,7 +9,7 @@ export const threePlVsInHouseDeliveryGcc: Article = {
   status: "draft",
   author: "Umair Naseem Khan",
   datePublished: "2026-11-30",
-  dateModified: "2026-11-30",
+  dateModified: "2026-12-20",
   summary:
     "Choose in-house delivery when volume is steady, dense and central to your brand experience, and you can manage riders, vehicles and dispatch well. Choose a 3PL when volume is variable, you are entering a new market or you want predictable cost per delivery. Many GCC brands combine both: a dedicated core plus flexible capacity.",
   body: [
@@ -96,7 +96,7 @@ export const threePlVsInHouseDeliveryGcc: Article = {
     { type: "h2", text: "How Ajil supports both models" },
     {
       type: "p",
-      text: "Ajil Logistics Services operates in Qatar and UAE with directly employed riders and a 24/7 command centre in Doha. Brands can use the shared network pay per delivery, run a ringfenced and white-labelled [dedicated fleet](/dedicated), or keep their own riders and use [Ajil Dispatch](/products/dispatch) for route optimization and tracking.",
+      text: "Ajil Logistics Services operates in Qatar with directly employed riders and a 24/7 command centre in Doha. Brands can use the shared network pay per delivery, run a ringfenced and white-labelled [dedicated fleet](/services?tab=dedicated#s-deck), or keep their own riders and use [Ajil Dispatch](/products/dispatch) for route optimization and tracking.",
     },
     {
       type: "p",

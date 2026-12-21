@@ -71,7 +71,7 @@ export default function Blocks({ blocks }: { blocks: Block[] }) {
         .ct-body table { width: 100%; border-collapse: collapse; font-size: 14.5px; line-height: 1.55; }
         .ct-body caption { text-align: start; padding: 14px 16px 0; font-weight: 600; color: var(--ink); }
         .ct-body th, .ct-body td { padding: 12px 16px; text-align: start; vertical-align: top; border-bottom: 1px solid var(--line); }
-        .ct-body thead th { font-family: var(--font-jetbrains), monospace; font-size: 11px; text-transform: uppercase; letter-spacing: .08em; color: var(--muted-2); font-weight: 500; background: var(--paper-2); }
+        .ct-body thead th { font-family: var(--font-geist-mono), monospace; font-size: 11px; text-transform: uppercase; letter-spacing: .08em; color: var(--muted-2); font-weight: 500; background: var(--paper-2); }
         .ct-body tbody th { color: var(--ink); font-weight: 600; }
         .ct-body tbody tr:last-child th, .ct-body tbody tr:last-child td { border-bottom: none; }
       `}</style>
