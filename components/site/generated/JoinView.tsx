@@ -22,7 +22,7 @@ export default function JoinView() {
             We hire riders and drivers every week, and we are growing the team in Doha.
           </p>
           <div className="cta">
-            <a className="btn lt" href="https://wa.me/97441404004">
+            <a className="btn lt" href="https://wa.me/97471510274">
               Apply to drive
             </a>
             <Link className="btn gl" href="/join#s-careers" data-jump="s-careers">
@@ -50,7 +50,7 @@ export default function JoinView() {
               Bikes, cars and vans, owned or rented, with steady routes.
             </p>
             <div className="cta">
-              <a className="btn" href="https://wa.me/97441404004">
+              <a className="btn" href="https://wa.me/97471510274">
                 Start your application
               </a>
               <Link className="btn alt" href="/driver-application">
@@ -58,7 +58,7 @@ export default function JoinView() {
               </Link>
             </div>
             <p className="sm">
-              Driver enquiries: drivers@ajilb2b.com · WhatsApp +974 4140 4004
+              Driver enquiries: drivers@ajilb2b.com · WhatsApp +974 7151 0274
             </p>
           </div>
           <ul className="cl rv">
