@@ -12,11 +12,11 @@ export const threePlQatar: ServicePage = {
   summary:
     "Ajil Logistics Services is a 3PL in Qatar that combines warehousing, order fulfillment and last-mile delivery with directly employed riders. Storage, dark stores, fulfillment, delivery and the warehouse and dispatch software sit under one agreement, monitored from a 24/7 command centre in Doha.",
   serviceType: "Third-party logistics (3PL)",
-  dateModified: "2026-12-05",
+  dateModified: "2026-12-24",
   body: [
     {
       type: "p",
-      text: "Choosing a 3PL in Qatar usually means stitching together a warehouse, a fulfillment team, a delivery company and the software that connects them. Ajil Logistics Services runs those pieces as one operation: storage in Ajil's warehouse network or a footprint reserved for you, fulfillment, and delivery by our own riders in Doha, Lusail and Al Wakra. This page explains what that covers and how it works.",
+      text: "Choosing a 3PL in Qatar usually means stitching together a warehouse, a fulfillment team, a delivery company and the software that connects them. Ajil Logistics Services runs those pieces as one operation: storage in Ajil's warehouse network or a footprint reserved for you, fulfillment, and delivery by our own riders in Doha, Lusail, Al Wakra and Al Khor. This page explains what that covers and how it works.",
     },
     { type: "h2", text: "What does a 3PL in Qatar do?" },
     {
@@ -26,7 +26,7 @@ export const threePlQatar: ServicePage = {
     { type: "h2", text: "How do storage and dark stores work with Ajil?" },
     {
       type: "p",
-      text: "Ajil runs 4 logistics hubs in Qatar and operates in Doha, Lusail and Al Wakra. On-demand clients use Ajil's shared warehouse network, while dedicated clients get a warehouse footprint and dark stores reserved for them. Dark stores are closed to the public and laid out for fast picking and dispatch.",
+      text: "Ajil runs 4 logistics hubs in Qatar and operates in Doha, Lusail, Al Wakra and Al Khor. On-demand clients use Ajil's shared warehouse network, while dedicated clients get a warehouse footprint and dark stores reserved for them. Dark stores are closed to the public and laid out for fast picking and dispatch.",
     },
     {
       type: "ul",

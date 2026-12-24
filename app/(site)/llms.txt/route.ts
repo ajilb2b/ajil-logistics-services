@@ -1,4 +1,5 @@
 import { COMPANY, LIVE_MARKETS, LIVE_MARKETS_LABEL, TOTAL_HUBS } from "@/lib/company";
+import { publishedServicePages } from "@/lib/content/service-pages";
 import { absoluteUrl } from "@/lib/site";
 
 // llms.txt (llmstxt.org): a plain-markdown map of the site for AI assistants and answer
@@ -31,6 +32,7 @@ ${link("Ajil Dispatch", "/products/dispatch", "delivery management software with
 
 ## Markets
 ${LIVE_MARKETS.map((m) => link(m.name, `/${m.slug}`, `coverage zones and services in ${m.name}`)).join("\n")}
+${publishedServicePages().map((p) => link(p.h1, p.path, p.description)).join("\n")}
 
 ## Company
 ${link("About", "/about", "history, operating model and leadership")}

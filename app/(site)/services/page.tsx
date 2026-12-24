@@ -9,7 +9,7 @@ export const metadata: Metadata = pageMetadata({
   path: "/services",
   title: "Last-Mile Delivery & Logistics Services in Qatar",
   description:
-    "Four ways to work with Ajil in Qatar: on-demand delivery, a dedicated fleet, managed services where we build your app or website and run every order, or our logistics software.",
+    "Four ways to work with Ajil in Qatar: on-demand delivery, a dedicated fleet, managed services that include your app or website, or our logistics software.",
 });
 
 // The four models shown in the services deck, in the same order.

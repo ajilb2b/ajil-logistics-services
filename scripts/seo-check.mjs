@@ -1,7 +1,8 @@
 #!/usr/bin/env node
 // SEO regression check. Crawls every URL in the sitemap of a running build and fails on the
 // mistakes that cost rankings silently: non-200s, wrong canonicals, bad titles/descriptions,
-// missing OG images, H1 problems, and noindex pages listed in the sitemap.
+// missing OG images, H1 problems, noindex pages listed in the sitemap, and sitemap pages that
+// cannot be reached by following links from the homepage.
 //
 // Usage: node scripts/seo-check.mjs [baseUrl]   (default http://localhost:3000)
 // The sitemap holds production URLs; they are rewritten onto baseUrl for the crawl.
@@ -33,6 +34,7 @@ const urls = [...sitemap.body.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1])
 if (urls.length === 0) fail("/sitemap.xml", "no URLs");
 
 const titles = new Map();
+const linksFrom = new Map();
 for (const url of urls) {
   if (!url.startsWith(SITE)) {
     fail(url, `sitemap URL is not on ${SITE}`);
@@ -44,6 +46,9 @@ for (const url of urls) {
     fail(path, `status ${status}`);
     continue;
   }
+
+  const hrefs = [...body.matchAll(/<a\s[^>]*?href="(\/[^"/][^"]*|\/)"/g)].map((m) => m[1].split(/[?#]/)[0]);
+  linksFrom.set(path, new Set(hrefs));
 
   const canonical = body.match(/<link rel="canonical" href="([^"]+)"/)?.[1];
   if (canonical !== url) fail(path, `canonical ${canonical ?? "missing"} != ${url}`);
@@ -72,6 +77,11 @@ for (const url of urls) {
     }
   }
 }
+
+// Follow links from the homepage. Pages that only link to each other still count as orphans.
+const reached = new Set(["/"]);
+for (const path of reached) for (const href of linksFrom.get(path) ?? []) reached.add(href);
+for (const path of linksFrom.keys()) if (!reached.has(path)) fail(path, "not reachable by links from the homepage");
 
 for (const path of ["/robots.txt", "/llms.txt"]) {
   const { status } = await get(BASE + path);
