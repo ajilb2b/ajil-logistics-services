@@ -1153,6 +1153,11 @@ export default function HomeView() {
               Compare the four service models
             </Link>
           </div>
+          <p className="nr rv">
+            <Link className="lnk" href="/last-mile-delivery-qatar">
+              How last-mile delivery in Qatar works and what drives the price
+            </Link>
+          </p>
         </div>
       </section>
       <section className="sec" id="s-journey">

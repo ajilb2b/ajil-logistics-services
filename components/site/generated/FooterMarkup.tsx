@@ -1,5 +1,6 @@
 // Converted from the approved HTML prototype (ajil-website-final.html). Hand-edited since; not regenerated.
 import Link from "next/link";
+import { publishedServicePages } from "@/lib/content/service-pages";
 
 export default function FooterMarkup() {
   return (
@@ -108,6 +109,11 @@ export default function FooterMarkup() {
                   </Link>
                 </li>
                 <li>
+                  <Link href="/team">
+                    Leadership
+                  </Link>
+                </li>
+                <li>
                   <Link href="/why">
                     Why Ajil
                   </Link>
@@ -162,6 +168,26 @@ export default function FooterMarkup() {
               </ul>
             </div>
           </div>
+          {/* These pages target the Qatar searches, so every page links to them; the redesign had left them several clicks deep. */}
+          <nav className="f-q sm" aria-label="Delivery in Qatar">
+            <p className="lb">
+              Delivery in Qatar
+            </p>
+            <ul>
+              <li>
+                <Link href="/qatar">
+                  Logistics company in Qatar
+                </Link>
+              </li>
+              {publishedServicePages().map((p) => (
+                <li key={p.path}>
+                  <Link href={p.path}>
+                    {p.h1}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </nav>
           <div className="f-l sm">
             <p>
               <span>

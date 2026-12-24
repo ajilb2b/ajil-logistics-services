@@ -44,7 +44,7 @@ export const sameDayDeliveryDoha: ServicePage = {
     { type: "h2", text: "Which areas of Doha and Qatar are covered?" },
     {
       type: "p",
-      text: "Ajil runs four logistics hubs in Qatar, in Doha, Lusail and Al Wakra, with every route planned and monitored from the 24/7 command centre in Doha. Which areas qualify for same-day delivery for your store is agreed during onboarding, after Ajil reviews your pickup points and where your customers are.",
+      text: "Ajil runs four logistics hubs in Qatar, in Doha, Lusail, Al Wakra and Al Khor, with every route planned and monitored from the 24/7 command centre in Doha. Which areas qualify for same-day delivery for your store is agreed during onboarding, after Ajil reviews your pickup points and where your customers are.",
     },
     {
       type: "p",
@@ -142,6 +142,6 @@ export const sameDayDeliveryDoha: ServicePage = {
       a: "For orders to flow automatically, a developer connects your store or order management system to the Ajil Dispatch REST API and webhooks, or uses a pre-built connector where one fits your system. Ajil's solutions engineering team supports the integration through go-live, so ask the team early which route suits your setup.",
     },
   ],
-  dateModified: "2026-12-05",
+  dateModified: "2026-12-24",
   reviewNotes: [],
 };

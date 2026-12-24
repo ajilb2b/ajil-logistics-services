@@ -10,9 +10,9 @@ export const lastMileDeliveryQatar: ServicePage = {
   status: "published",
   h1: "Last-mile delivery in Qatar",
   summary:
-    "Last mile delivery in Qatar is the final leg of an order, from a hub or store to the customer's door. Ajil Logistics Services runs it in Doha, Lusail and Al Wakra with directly employed riders, 4 Qatar hubs and a 24/7 command centre in Doha, on a pay-per-delivery or dedicated basis.",
+    "Last mile delivery in Qatar is the final leg of an order, from a hub or store to the customer's door. Ajil Logistics Services runs it in Doha, Lusail, Al Wakra and Al Khor with directly employed riders, 4 Qatar hubs and a 24/7 command centre in Doha, on a pay-per-delivery or dedicated basis.",
   serviceType: "Last-mile delivery",
-  dateModified: "2026-12-05",
+  dateModified: "2026-12-24",
   body: [
     { type: "h2", text: "What is last-mile delivery?" },
     {
@@ -44,7 +44,7 @@ export const lastMileDeliveryQatar: ServicePage = {
     { type: "h2", text: "Which areas of Qatar does Ajil cover?" },
     {
       type: "p",
-      text: "Ajil runs live operations in Qatar from 4 logistics hubs and delivers in Doha, Lusail and Al Wakra, with every route planned and monitored from the 24/7 command centre in Doha. If your customers are elsewhere in Qatar, the team checks your addresses and confirms coverage before you launch.",
+      text: "Ajil runs live operations in Qatar from 4 logistics hubs and delivers in Doha, Lusail, Al Wakra and Al Khor, with every route planned and monitored from the 24/7 command centre in Doha. If your customers are elsewhere in Qatar, the team checks your addresses and confirms coverage before you launch.",
     },
     {
       type: "table",

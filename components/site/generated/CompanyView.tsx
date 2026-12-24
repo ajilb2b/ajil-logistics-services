@@ -99,7 +99,9 @@ export default function CompanyView() {
                 UK
               </div>
               <h3>
-                Umair Naseem Khan
+                <Link href="/team/umair-naseem-khan">
+                  Umair Naseem Khan
+                </Link>
               </h3>
               <p className="lb">
                 Founder and chief executive officer
